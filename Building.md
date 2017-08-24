@@ -2,20 +2,22 @@
 
 ## VisualC++
 
-`cd src`
+    cd src
+    nmake -f MakefileVisual build
+    nmake -f MakefileVisual link
 
-`nmake -f MakefileVisual build`
-
-`nmake -f MakefileVisual link`
+This will generate the `libmodworks.lib` library under the src/ directory.
 
 ## MingW
 
-`cd src`
+    cd src
+    mingw32-exe -f MakefileMingW
 
-`mingw32-exe -f MakefileMingW`
+This will generate the `libmodworks.a` library under the src/ directory.
 
 # Linux
 
-`cd src`
+    cd src
+    make
 
-`make`
+This will generate the `libmodworks.lib` library under the src/ directory.
