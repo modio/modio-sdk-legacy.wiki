@@ -43,4 +43,4 @@ Install the following dependencies:
     cd src
     make
 
-This will generate the `libmodworks.lib` library under the src/ directory.
+This will generate the `libmodworks.a` library under the src/ directory.
