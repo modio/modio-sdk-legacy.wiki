@@ -1,12 +1,10 @@
-# Windows
-
-## Step 1: Linking the Libraries
+# Step 1: Linking the Libraries
 
 ModworksSDK is built on the top of LibCurl, LibZip, Minizip and Pthread. In order to use ModworksSDK on your project you will need to link the libraries depending on your compiler.
 
-### Visual C++
+## Windows Visual C++
 
-If you are using Visual C++ compiler, link all the `.lib` files provided by the SDK under the `/lib` subdirectory.
+Link all the `.lib` files provided by the SDK under the `/lib` subdirectory.
 
     libcurl.a
     libcurldll.a
@@ -15,24 +13,38 @@ If you are using Visual C++ compiler, link all the `.lib` files provided by the 
     pthreadVC2.lib
     libmodworks.lib
 
-### MinGW
+## Windows MinGW
 
-If you are using Visual C++ compiler, link the the `libmodworks.a` files provided by the SDK under the `/lib` subdirectory.
+Link the the libraries provided by the SDK under the `/lib` subdirectory.
 
+    libcurl.a
+    libcurldll.a
+    libz.a
     libmodworks.a
 
-Also add the following compiler flags in order to compile using c++11 and the libraries that should be already present inside your MinGW 
+Also add the following compiler flags in order to compile using c++11 and using pthread.
+
+    -std=c++11
+    -pthread
+
+## Linux GCC
+
+ModworksSDK uses LibCurl, LibZip, Minizip and Pthread. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
+
+    apt-get install libcurl4-openssl-dev libzip-dev libpthread-stubs0-dev
+
+Link the the `libmodworks.a` library provided by the SDK under the `/lib` subdirectory. And add the flags and dependencies needed.
 
     -std=c++11
     -lcurl
     -pthread
     -lz
 
-## Step 2: Including the Headers
+# Step 2: Including the Headers
 
-Add the `include/` directory to your include path.
+Add the provided `include/` directory to your include path.
 
-## Step 3: Initializing ModworksSDK
+# Step 3: Initializing ModworksSDK
 
 That's it! You should be able to use the ModworksSDK on your project.
 
@@ -43,20 +55,16 @@ That's it! You should be able to use the ModworksSDK on your project.
       return 0;
     }
 
-## Example Makefiles
+# Example Makefiles
 
-### MinGW
+## Visual C++
 
-https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileMingW
+Makefile sample executable with the `nmake -f MakefileVisual` command provided by Visual C++: [MakefileVisual](https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileVisual)
 
-### Visual C++
+## MinGW
 
-https://github.com/DBolical/modworksSDK/blob/master/src/MakefileVisual
+Makefile sample executable with the `MinGW32-make.exe -f MakefileMingW` command: [MakefileMingW](https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileMingW)
 
-# Linux
+## GCC
 
-## Step 1: Linking the Libraries
-
-## Step 2: Including the Headers
-
-## Step 3: Initializing ModworksSDK
+Makefile sample executable with the `make` command provided by the GNU GCC: [Makefile](https://github.com/DBolical/modworksSDK/blob/master/examples/Makefile)
