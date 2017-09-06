@@ -1,6 +1,8 @@
 # Initialization
 
-    modworks::SDK::SDK(int game_id, string api_key)
+```c++
+modworks::SDK::SDK(int game_id, string api_key)
+```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -11,13 +13,17 @@ SDK constructor, initializes a modworks::SDK object to access API functionality.
 
 **Example:**
 
-    modworks::SDK mworks = new modworks::SDK(7, "e91c01b8882f4affeddd56c96111977b");
+```c++
+modworks::SDK mworks = new modworks::SDK(7, "e91c01b8882f4affeddd56c96111977b");
+```
 
 # Authtentication
 
 ## Email Request
 
-    void SDK::emailRequest(string email, function< void(int response) > callback)
+```c++
+void SDK::emailRequest(string email, function< void(int response) > callback)
+```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -28,21 +34,25 @@ Requests a 5-digit security code to be sent via email. Once the user inserts the
 
 **Example:**
 
-    void onEmailRequest(int result)
-    {
-      if(result == 200)
-      {
-        //Email requested successfully
-      }
-    }
+```c++
+void onEmailRequest(int result)
+{
+  if(result == 200)
+  {
+    //Email requested successfully
+  }
+}
 
-    [...]
+[...]
 
-    mworks->emailRequest("ahmed.hn.43@gmail.com",&onEmailRequest);
+mworks->emailRequest("example@mail.com",&onEmailRequest);
+```
 
 ## Email Exchange
 
-    void SDK::emailExchange(string security_code, function< void(int) > callback)
+```c++
+void SDK::emailExchange(string security_code, function< void(int) > callback)
+```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -53,25 +63,29 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 
 **Example:**
 
-    void onExchange(int result)
-    {
-      if(result == 200)
-      {
-        //Email exchanged successfully
-      }
-    }
+```c++
+void onExchange(int result)
+{
+  if(result == 200)
+  {
+    //Email exchanged successfully
+  }
+}
 
-    [...]
+[...]
 
-    mworks->emailExchange("50AD4",&onExchange);
+mworks->emailExchange("50AD4",&onExchange);
+```
 
 # Mods
 
 ## Add
 
-    void SDK::addMod(string name, string homepage, string summary, string logo_path,
-                     string directory_path, string version, string changelog,
-                     function<void(int, Mod*)> callback)
+```c++
+void SDK::addMod(string name, string homepage, string summary, string logo_path,
+                 string directory_path, string version, string changelog,
+                 function<void(int, Mod*)> callback)
+```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -86,21 +100,23 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 
 **Example:**
 
-    void onModAdded(int result, modworks::Mod* mod)
-    {
-      if(result == 200)
-      {
-        cout<<"Mod added with id: "<<mod->id<<endl;
-      }
-    }
+```c++
+void onModAdded(int result, modworks::Mod* mod)
+{
+  if(result == 200)
+  {
+    cout<<"Mod added with id: "<<mod->id<<endl;
+  }
+}
 
-    [...]
+[...]
 
-    mworks->addMod( "test22",
-                  "http://hello.com",
-                  "test test test test test test test test test test test test test test test",
-                  "logo.png",
-                  "dir/moddir",
-                  "0.0.1",
-                  "This is a changelog text",
-                  &onModAdded);
+mworks->addMod( "test22",
+                "http://hello.com",
+                "test test test test test test test test test test test test test test test",
+                "logo.png",
+                "dir/moddir",
+                "0.0.1",
+                "This is a changelog text",
+                &onModAdded);
+```
