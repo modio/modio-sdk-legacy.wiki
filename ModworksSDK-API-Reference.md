@@ -47,7 +47,7 @@ Requests a 5-digit security code to be sent via email. Once the user inserts the
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | security_code | string | 5-digit code sent to users via email when `emailRequest` was called |
-| callback | function< void(int) > | Function called once the process finished |
+| callback | function<void(int)> | Function called once the process finished |
 
 Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
 
