@@ -1,6 +1,8 @@
+Before starting this guide, download the [TODO: ModworksSDK](#), it provides all the files needed to integrate Modworks into your game or modding tool. MinGW and Visual C++ are supported for Windows and GCC for Linux. This page explains how to link, include and initialize the SDK.
+
 # Step 1: Linking the Libraries
 
-ModworksSDK is built on the top of LibCurl, LibZip, Minizip and Pthread. In order to use ModworksSDK on your project you will need to link the libraries depending on your compiler.
+ModworksSDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/), [Minizip](http://www.winimage.com/zLibDll/minizip.html) and [Pthread](http://www.gnu.org/software/hurd/libpthread.html). In order to use it on your project you will need to link the libraries depending on your compiler.
 
 ## Windows Visual C++
 
