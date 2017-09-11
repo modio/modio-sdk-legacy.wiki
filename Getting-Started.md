@@ -2,32 +2,15 @@ Before starting this guide, download the [TODO: ModworksSDK](#), it provides all
 
 # Step 1: Linking the Libraries
 
-ModworksSDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/), [Minizip](http://www.winimage.com/zLibDll/minizip.html) and [Pthread](http://www.gnu.org/software/hurd/libpthread.html). In order to use it on your project you will need to link the libraries depending on your compiler.
-
 ## Windows Visual C++
 
-Link all the `.lib` files provided by the SDK under the `/lib` subdirectory.
-
-    libcurl.a
-    libcurldll.a
-    zlib.lib
-    zdll.lib
-    pthreadVC2.lib
-    libmodworks.lib
+Link the import library `modworks.lib` located in the `lib/visual` directory and place `modworks.dll` located at `bin/visual` next to your executable.
 
 ## Windows MinGW
 
-Link the the libraries provided by the SDK under the `/lib` subdirectory.
+Link the import library `modworks.a` located in the `lib/mingw` directory and place `modworks.dll` located at `bin/mingw` next to your executable.
 
-    libcurl.a
-    libcurldll.a
-    libz.a
-    libmodworks.a
-
-Also add the following compiler flags in order to compile using c++11 and using pthread.
-
-    -std=c++11
-    -pthread
+**Note:** Modworks is built on top of C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## Linux GCC
 
@@ -35,12 +18,9 @@ ModworksSDK uses LibCurl, LibZip, Minizip and Pthread. Usually, they are already
 
     apt-get install libcurl4-openssl-dev libzip-dev libpthread-stubs0-dev
 
-Link the the `libmodworks.a` library provided by the SDK under the `/lib` subdirectory. And add the flags and dependencies needed.
+Link the the `libmodworks.so` library provided by the SDK under the `/lib/linux` directory.
 
-    -std=c++11
-    -lcurl
-    -pthread
-    -lz
+**Note:** Modworks is built on top of C++11 so you will need to add the `-std=c++11` compiler flag.
 
 # Step 2: Including the Headers
 
