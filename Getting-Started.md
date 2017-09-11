@@ -4,12 +4,12 @@ Before starting this guide, download the [ModworksSDK](https://apps.mod.works/sd
 
 ## Windows Visual C++
 
-Link the provided import library `modworks.lib` and place `modworks.dll` and all the DLL dependencies next to your executable.
+Link the provided import library `modworks.lib` and place `modworks.dll` and all the DLL files next to your executable.
 The import library is located at `/lib/visualc++` and the DLLs at `/bin/visualc++`.
 
 ## Windows MinGW
 
-Link the provided import library `modworks.a` and place `modworks.dll` and all the DLL dependencies next to your executable.
+Link the provided import library `modworks.a` and place `modworks.dll` and all the DLL files next to your executable.
 The import library is located at `/lib/mingw` and the DLLs at `/bin/mingw`.
 
 **Note:** Modworks is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
