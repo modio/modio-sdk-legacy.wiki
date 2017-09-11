@@ -35,7 +35,7 @@ That's it! You should be able to use the ModworksSDK on your project.
     #include <ModworksSDK.h>
     int main()
     {
-      modworks::SDK mworks = new modworks::SDK(/*your game id*/7, "YOUR-API-KEY");
+      modworks::init(/*your game id*/7, "YOUR-API-KEY");
       return 0;
     }
 
