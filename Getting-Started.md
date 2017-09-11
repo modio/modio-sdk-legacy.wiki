@@ -4,13 +4,15 @@ Before starting this guide, download the [TODO: ModworksSDK](#), it provides all
 
 ## Windows Visual C++
 
-Link the import library `modworks.lib` located in the `lib/visual` directory and place `modworks.dll` located at `bin/visual` next to your executable.
+Link the provided import library `modworks.lib` and place `modworks.dll` and all the DLL dependencies next to your executable.
+The import library is located at `/lib/visualc++` and the DLLs at `/bin/visualc++`.
 
 ## Windows MinGW
 
-Link the import library `modworks.a` located in the `lib/mingw` directory and place `modworks.dll` located at `bin/mingw` next to your executable.
+Link the provided import library `modworks.a` and place `modworks.dll` and all the DLL dependencies next to your executable.
+The import library is located at `/lib/mingw` and the DLLs at `/bin/mingw`.
 
-**Note:** Modworks is built on top of C++11 so you will need to add the `-std=c++11` compiler flag.
+**Note:** Modworks is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## Linux GCC
 
@@ -18,13 +20,13 @@ ModworksSDK uses LibCurl, LibZip, Minizip and Pthread. Usually, they are already
 
     apt-get install libcurl4-openssl-dev libzip-dev libpthread-stubs0-dev
 
-Link the the `libmodworks.so` library provided by the SDK under the `/lib/linux` directory.
+Link the the provided shared library `libmodworks.so` provided by the SDK located in the `/lib/linux` directory.
 
-**Note:** Modworks is built on top of C++11 so you will need to add the `-std=c++11` compiler flag.
+**Note:** Modworks is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 # Step 2: Including the Headers
 
-Add the provided `include/` directory to your include path.
+Add the provided `/include/` directory to your include path.
 
 # Step 3: Initializing ModworksSDK
 
@@ -37,16 +39,16 @@ That's it! You should be able to use the ModworksSDK on your project.
       return 0;
     }
 
-# Example Makefiles
+# Makefiles Examples
 
 ## Visual C++
 
-Makefile sample executable with the `nmake -f MakefileVisual` command provided by Visual C++: [MakefileVisual](https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileVisual)
+The following file is executable with the `nmake` command (e.g. `nmake -f MakefileVisual`): [MakefileVisual](https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileVisual)
 
 ## MinGW
 
-Makefile sample executable with the `MinGW32-make.exe -f MakefileMingW` command: [MakefileMingW](https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileMingW)
+The following file is executable with the `MinGW32-make.exe` (e.g. `MinGW32-make.exe -f MakefileMingW`): [MakefileMingW](https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileMingW)
 
 ## GCC
 
-Makefile sample executable with the `make` command provided by the GNU GCC: [Makefile](https://github.com/DBolical/modworksSDK/blob/master/examples/Makefile)
+The following is executable with the `make` command: [Makefile](https://github.com/DBolical/modworksSDK/blob/master/examples/Makefile)
