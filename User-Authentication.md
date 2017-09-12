@@ -1,6 +1,6 @@
 If users want to upload, edit or delete content, they will have to authenticate via [Email](#email-auhentication-flow) or by [Creating an Access Token Manually](#manually-generated-tokens). We encourage you to implement both. Notice, however, that the Email Autentication Flow should be implemented because it's more convenient to users while the Manually Generated Token Flow it's a nice to have feature intended for users who want more control of their tokens.
 
-# Email Auhentication Flow
+# Email auhentication flow
 
 To authenticate an user, you will have to ask for their email and then for the 5-digit security code sent to their email. To do so, first call [emailRequest](#emailrequest) to send the mail and then [emailExchange](#emailexchange) to exchange the security code for an access token that will be handled internally by the SDK so you won't need to deal with it.
 
@@ -64,7 +64,7 @@ void onExchange(int result)
 modworks::emailExchange("50AD4",&onExchange);
 ```
 
-# Manually generated tokens
+# Manually generated access tokens
 
 ## setAcessToken
 
