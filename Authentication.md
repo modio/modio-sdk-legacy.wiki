@@ -1,3 +1,5 @@
+![](https://static.mod.works/v1/images/home/email.png)
+
 # Email Request
 
 ```c++
@@ -24,7 +26,7 @@ void onEmailRequest(int result)
 
 [...]
 
-mworks->emailRequest("example@mail.com",&onEmailRequest);
+modworks::emailRequest("example@mail.com",&onEmailRequest);
 ```
 
 # Email Exchange
@@ -53,5 +55,5 @@ void onExchange(int result)
 
 [...]
 
-mworks->emailExchange("50AD4",&onExchange);
+modworks::emailExchange("50AD4",&onExchange);
 ```
