@@ -18,9 +18,9 @@ The import library is located at `/lib/mingw` and the DLLs at `/bin/mingw`.
 
 ## Linux GCC
 
-ModworksSDK uses LibCurl, LibZip, Minizip and Pthread. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
+ModworksSDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
 
-    apt-get install libcurl4-openssl-dev libzip-dev libpthread-stubs0-dev
+    apt-get install libcurl4-openssl-dev zlib1g-dev libpthread-stubs0-dev
 
 Link the the provided shared library `libmodworks.so` provided by the SDK located in the `/lib/linux` directory.
 
@@ -43,16 +43,64 @@ That's it! You should be able to use the ModworksSDK on your project.
 
 # Compliation Examples
 
-The following are complete Makefile examples.
+The following are complete Makefile examples that shows how to implement.
 
 ## Visual C++
 
-The following file is executable with the `nmake` command (e.g. `nmake -f MakefileVisual`): [MakefileVisual](https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileVisual)
+```Makefile
+#Makefile
+#run with the 'nmake' command
+
+CC = cl.exe
+CFLAGS = /EHsc /MD
+SOURCES = Example.cpp
+LIBRARIES = ../src/modworks.lib
+
+build:
+ $(CC) $(CFLAGS) $(SOURCES) /I ../include /link $(LIBRARIES) /SUBSYSTEM:CONSOLE
+```
 
 ## MinGW
 
-The following file is executable with the `MinGW32-make.exe` (e.g. `MinGW32-make.exe -f MakefileMingW`): [MakefileMingW](https://github.com/DBolical/modworksSDK/blob/master/examples/MakefileMingW)
+```Makefile
+#Makefile
+#run with the 'MinGW32-make.exe' command
+
+CC=g++
+CFLAGS=-c -Wall -std=c++11
+SOURCES=Example.cpp
+OBJECTS=$(SOURCES:.cpp=.o)
+EXECUTABLE=Example
+LIBRARIES=../src/modworks.a
+
+all: $(SOURCES) $(EXECUTABLE)
+
+$(EXECUTABLE): $(OBJECTS)
+	$(CC) $(OBJECTS) $(LIBRARIES) -o $@
+
+.cpp.o:
+	$(CC) $(CFLAGS) $< -o $@ -I ../include
+```
 
 ## GCC
 
-The following is executable with the `make` command: [Makefile](https://github.com/DBolical/modworksSDK/blob/master/examples/Makefile)
+```Makefile
+#Makefile
+#run with the 'make' command
+
+CC=g++
+CFLAGS=-c -Wall -std=c++11
+LDFLAGS=-lcurl -pthread -lz
+SOURCES=Example.cpp
+OBJECTS=$(SOURCES:.cpp=.o)
+EXECUTABLE=Example
+LIBRARIES=../src/libmodworks.so
+
+all: $(SOURCES) $(EXECUTABLE)
+
+$(EXECUTABLE): $(OBJECTS)
+	$(CC) $(LDFLAGS) $(OBJECTS) $(LIBRARIES) -o $@
+
+.cpp.o:
+	$(CC) $(CFLAGS) $< -o $@ -I ../include
+```
