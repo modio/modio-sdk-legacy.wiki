@@ -43,7 +43,7 @@ That's it! You should be able to use the ModworksSDK on your project.
 
 # Compliation Examples
 
-The following are complete Makefile examples that shows how to implement.
+The following are complete Makefile examples that shows how to link and import ModworksSDK into your project.
 
 ## Visual C++
 
