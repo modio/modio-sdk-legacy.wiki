@@ -1,8 +1,8 @@
-If users want to upload, edit or delete content, they will have to authenticate via [Email](#email-auhentication-flow) or by [Creating an Access Token Manually](#manually-generated-tokens). We encourage you to implement both. Notice, however, that the Email Autentication Flow should be implemented because it's more convenient to users while the Manually Generated Token Flow it's a nice to have feature intended for users who want more control of their tokens.
+If users want to upload, edit or delete content, they will have to authenticate via [email](#email-auhentication-flow) or by [creating an access token manually](#manually-generated-tokens). We encourage you to implement both. Notice, however, that the email authentication flow should be implemented because it's more convenient to users while the manually generated token flow it's a nice to have feature intended for users who want more control of their tokens.
 
-# Email auhentication flow
+# Email authentication flow
 
-To authenticate an user, you will have to ask for their email and then for the 5-digit security code sent to their email. To do so, first call [emailRequest](#emailrequest) to send the mail and then [emailExchange](#emailexchange) to exchange the security code for an access token that will be handled internally by the SDK so you won't need to deal with it.
+To authenticate an user, you will have to ask for their email and then for the 5-digit security code sent to their email. To do so, first call [emailRequest](#emailrequest) to send the email and then [emailExchange](#emailexchange) to exchange the security code for an access token that will be handled internally by the SDK so you won't need to deal with it.
 
 ![](https://static.mod.works/v1/images/home/email.png)
 
