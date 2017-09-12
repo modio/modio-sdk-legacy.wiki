@@ -1,22 +1,24 @@
+# Getting started
+
 This page explains how to link, include and initialize the SDK.
 
 Before starting this guide, download the [ModworksSDK](https://apps.mod.works/sdk), it provides all the files needed to integrate Modworks into your game or modding tool. MinGW and Visual C++ are supported for Windows and GCC for Linux.
 
-# Step 1: Linking the Libraries
+## Step 1: Linking the Libraries
 
-## Windows Visual C++
+### Windows Visual C++
 
 Link the provided import library `modworks.lib` and place all the provided DLL files next to your executable.
 The import library is located at `/lib/visualc++` and the DLLs at `/bin/visualc++`.
 
-## Windows MinGW
+### Windows MinGW
 
 Link the provided import library `modworks.a` and place all the provided DLL files next to your executable.
 The import library is located at `/lib/mingw` and the DLLs at `/bin/mingw`.
 
 **Note:** Modworks is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
 
-## Linux GCC
+### Linux GCC
 
 ModworksSDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
 
@@ -26,11 +28,11 @@ Link the the provided shared library `libmodworks.so` provided by the SDK locate
 
 **Note:** Modworks is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
-# Step 2: Including the Headers
+## Step 2: Including the Headers
 
 Add the provided `/include/` directory to your compiler's include path.
 
-# Step 3: Initializing ModworksSDK
+## Step 3: Initializing ModworksSDK
 
 That's it! You should be able to use the ModworksSDK on your project.
 
@@ -41,11 +43,11 @@ That's it! You should be able to use the ModworksSDK on your project.
       return 0;
     }
 
-# Compliation Examples
+## Compliation Examples
 
 The following are complete Makefile examples that shows how to link and import ModworksSDK into your project.
 
-## Visual C++
+### Visual C++
 
 ```Makefile
 #Makefile
@@ -60,7 +62,7 @@ build:
  $(CC) $(CFLAGS) $(SOURCES) /I ModworksSDK/include /link $(LIBRARIES) /SUBSYSTEM:CONSOLE
 ```
 
-## MinGW
+### MinGW
 
 ```Makefile
 #Makefile
@@ -82,7 +84,7 @@ $(EXECUTABLE): $(OBJECTS)
 	$(CC) $(CFLAGS) $< -o $@ -I ModworksSDK/include
 ```
 
-## GCC
+### GCC
 
 ```Makefile
 #Makefile
