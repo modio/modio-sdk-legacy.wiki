@@ -1,4 +1,4 @@
-ModworksSDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/), [Minizip](http://www.winimage.com/zLibDll/minizip.html) and [Pthread](http://www.gnu.org/software/hurd/libpthread.html). VisualC++, MinGW and GCC are supported. In order to build Modworks run the makefile compatible with your compiler.
+mod.works SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/), [Minizip](http://www.winimage.com/zLibDll/minizip.html) and [Pthread](http://www.gnu.org/software/hurd/libpthread.html). VisualC++, MinGW and GCC are supported. In order to build it run the makefile compatible with your compiler.
 
 # Windows
 
