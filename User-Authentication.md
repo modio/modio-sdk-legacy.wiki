@@ -94,4 +94,4 @@ Returns true if the user is logged in, otherwise returns false.
 bool modworks::logout()
 ```
 
-Logs out the user from Modworks.
+Logs out the user from mod.works.
