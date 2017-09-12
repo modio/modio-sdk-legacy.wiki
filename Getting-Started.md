@@ -28,7 +28,7 @@ Link the the provided shared library `libmodworks.so` provided by the SDK locate
 
 # Step 2: Including the Headers
 
-Add the provided `/include/` directory to your include path.
+Add the provided `/include/` directory to your compiler's include path.
 
 # Step 3: Initializing ModworksSDK
 
