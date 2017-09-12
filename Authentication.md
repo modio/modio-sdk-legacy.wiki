@@ -1,6 +1,6 @@
 ![](https://static.mod.works/v1/images/home/email.png)
 
-# Email Request
+# emailRequest
 
 ```c++
 void modworks::emailRequest(string email, function< void(int response) > callback)
@@ -8,10 +8,10 @@ void modworks::emailRequest(string email, function< void(int response) > callbac
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| email | string | User's email for login |
-| callback | function< void(int response) > | Function to be called once the process finished |
+| email | string | User's email |
+| callback | function< void(int response) > | Function called once the process finished |
 
-Requests a 5-digit security code to be sent via email. Once the user inserts the code `emailExchange` function should be called after to complete the authentication process.
+Requests a 5-digit security code to be sent via email. [emailExchange](#email-exchange) should be called after to complete the authentication process.
 
 **Example:**
 
@@ -29,7 +29,7 @@ void onEmailRequest(int result)
 modworks::emailRequest("example@mail.com",&onEmailRequest);
 ```
 
-# Email Exchange
+# emailExchange
 
 ```c++
 void modworks::emailExchange(string security_code, function< void(int) > callback)
@@ -57,3 +57,19 @@ void onExchange(int result)
 
 modworks::emailExchange("50AD4",&onExchange);
 ```
+
+# isLoggedIn
+
+```c++
+bool modworks::isLoggedIn()
+```
+
+Returns true if the user is logged in, otherwise returns false.
+
+# logout
+
+```c++
+bool modworks::logout()
+```
+
+Logs out the user from Modworks. In order to authenticate again, [emailRequest](#emailRequest) and [emailExchange](#emailExchange) should be called.
