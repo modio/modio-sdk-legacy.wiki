@@ -1,4 +1,4 @@
-If users want to upload, edit or delete content, they will have to authenticate via [email](#email-auhentication-flow) or by [creating an access token manually](#manually-generated-tokens). We encourage you to implement both. Notice, however, that the email authentication flow should be implemented because it's more convenient to users while the manually generated token flow it's a nice to have feature intended for users who want more control of their tokens.
+If users want to upload, edit or delete content, they will have to authenticate via [email](#email-auhentication-flow) or by [creating an access token manually](#manually-generated-tokens). We encourage you to implement both. Notice, however, that the email authentication flow should be implemented because it's more convenient to users while the manually generated token flow it's a non mandatory feature intended for users who want more control of their tokens.
 
 # Email authentication flow
 
