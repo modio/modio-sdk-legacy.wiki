@@ -54,10 +54,10 @@ The following are complete Makefile examples that shows how to link and import M
 CC = cl.exe
 CFLAGS = /EHsc /MD
 SOURCES = Example.cpp
-LIBRARIES = ../src/modworks.lib
+LIBRARIES = modworks.lib
 
 build:
- $(CC) $(CFLAGS) $(SOURCES) /I ../include /link $(LIBRARIES) /SUBSYSTEM:CONSOLE
+ $(CC) $(CFLAGS) $(SOURCES) /I ModworksSDK/include /link $(LIBRARIES) /SUBSYSTEM:CONSOLE
 ```
 
 ## MinGW
@@ -71,7 +71,7 @@ CFLAGS=-c -Wall -std=c++11
 SOURCES=Example.cpp
 OBJECTS=$(SOURCES:.cpp=.o)
 EXECUTABLE=Example
-LIBRARIES=../src/modworks.a
+LIBRARIES=modworks.a
 
 all: $(SOURCES) $(EXECUTABLE)
 
@@ -79,7 +79,7 @@ $(EXECUTABLE): $(OBJECTS)
 	$(CC) $(OBJECTS) $(LIBRARIES) -o $@
 
 .cpp.o:
-	$(CC) $(CFLAGS) $< -o $@ -I ../include
+	$(CC) $(CFLAGS) $< -o $@ -I ModworksSDK/include
 ```
 
 ## GCC
@@ -94,7 +94,7 @@ LDFLAGS=-lcurl -pthread -lz
 SOURCES=Example.cpp
 OBJECTS=$(SOURCES:.cpp=.o)
 EXECUTABLE=Example
-LIBRARIES=../src/libmodworks.so
+LIBRARIES=libmodworks.so
 
 all: $(SOURCES) $(EXECUTABLE)
 
@@ -102,5 +102,5 @@ $(EXECUTABLE): $(OBJECTS)
 	$(CC) $(LDFLAGS) $(OBJECTS) $(LIBRARIES) -o $@
 
 .cpp.o:
-	$(CC) $(CFLAGS) $< -o $@ -I ../include
+	$(CC) $(CFLAGS) $< -o $@ -I ModworksSDK/include
 ```
