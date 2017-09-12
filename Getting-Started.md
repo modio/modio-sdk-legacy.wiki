@@ -1,4 +1,6 @@
-Before starting this guide, download the [ModworksSDK](https://apps.mod.works/sdk), it provides all the files needed to integrate Modworks into your game or modding tool. MinGW and Visual C++ are supported for Windows and GCC for Linux. This page explains how to link, include and initialize the SDK.
+This page explains how to link, include and initialize the SDK.
+
+Before starting this guide, download the [ModworksSDK](https://apps.mod.works/sdk), it provides all the files needed to integrate Modworks into your game or modding tool. MinGW and Visual C++ are supported for Windows and GCC for Linux.
 
 # Step 1: Linking the Libraries
 
@@ -39,7 +41,9 @@ That's it! You should be able to use the ModworksSDK on your project.
       return 0;
     }
 
-# Makefiles Examples
+# Compliation Examples
+
+The following are complete Makefile examples.
 
 ## Visual C++
 
