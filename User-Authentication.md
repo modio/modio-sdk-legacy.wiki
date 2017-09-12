@@ -1,6 +1,10 @@
+Users can authenticate via [Email Authentication Flow](#email-auhentication-flow) or by [Creating an Access Token Manually](#manually-generated-tokens). We encourage you to implement both, however notice that the Email Autentication Flow should be implemented because it's more convenient to users while the Manually Generated Token Flow it's a nice to have feature intended for users who want more control of their tokens.
+
+# Email Auhentication Flow
+
 ![](https://static.mod.works/v1/images/home/email.png)
 
-# emailRequest
+## emailRequest
 
 ```c++
 void modworks::emailRequest(string email, function< void(int response) > callback)
@@ -29,7 +33,7 @@ void onEmailRequest(int result)
 modworks::emailRequest("example@mail.com",&onEmailRequest);
 ```
 
-# emailExchange
+## emailExchange
 
 ```c++
 void modworks::emailExchange(string security_code, function< void(int) > callback)
@@ -58,7 +62,7 @@ void onExchange(int result)
 modworks::emailExchange("50AD4",&onExchange);
 ```
 
-# isLoggedIn
+## isLoggedIn
 
 ```c++
 bool modworks::isLoggedIn()
@@ -66,10 +70,18 @@ bool modworks::isLoggedIn()
 
 Returns true if the user is logged in, otherwise returns false.
 
-# logout
+## logout
 
 ```c++
 bool modworks::logout()
 ```
 
 Logs out the user from Modworks. In order to authenticate again, [emailRequest](#emailrequest) and [emailExchange](#emailexchange) should be called.
+
+# Manually generated tokens
+
+```c++
+void modworks::setAcessToken(string access_token)
+```
+
+Users can generate their own access token manually using our [OAuth widget](https://mod.works/oauth/widget) and then copy-paste them into your game or modding tool.
