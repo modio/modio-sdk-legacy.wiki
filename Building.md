@@ -1,3 +1,5 @@
+ModworksSDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/), [Minizip](http://www.winimage.com/zLibDll/minizip.html) and [Pthread](http://www.gnu.org/software/hurd/libpthread.html). VisualC++, MinGW and GCC are supported. In order to build Modworks run the makefile compatible with your compiler.
+
 # Windows
 
 ## VisualC++
@@ -9,10 +11,9 @@ In order to compile using the [Visual C++ Redistributable](https://www.microsoft
 ### Build
 
     cd src
-    nmake -f MakefileVisual build
-    nmake -f MakefileVisual link
+    nmake -f MakefileVisual
 
-This will generate the `libmodworks.lib` library under the src/ directory.
+This will generate the import library `modworks.lib` and the dynamic library `modworks.dll` under the src/ directory.
 
 ## MinGW
 
@@ -24,7 +25,7 @@ Download and install the [MinGW](http://www.mingw.org/) with MinGW32-Make suppor
     cd src
     mingw32-make -f MakefileMingW
 
-This will generate the `libmodworks.a` library under the src/ directory.
+This will generate the import library `modworks.a` and the dynamic library `modworks.dll` under the src/ directory.
 
 # Linux
 
@@ -43,4 +44,4 @@ Install the following dependencies:
     cd src
     make
 
-This will generate the `libmodworks.a` library under the src/ directory.
+This will generate the shared library `modworks.so` library under the src/ directory.
