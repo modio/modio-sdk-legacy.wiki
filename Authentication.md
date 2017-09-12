@@ -11,7 +11,7 @@ void modworks::emailRequest(string email, function< void(int response) > callbac
 | email | string | User's email |
 | callback | function< void(int response) > | Function called once the process finished |
 
-Requests a 5-digit security code to be sent via email. [emailExchange](#email-exchange) should be called after to complete the authentication process.
+Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
 
 **Example:**
 
@@ -72,4 +72,4 @@ Returns true if the user is logged in, otherwise returns false.
 bool modworks::logout()
 ```
 
-Logs out the user from Modworks. In order to authenticate again, [emailRequest](#emailRequest) and [emailExchange](#emailExchange) should be called.
+Logs out the user from Modworks. In order to authenticate again, [emailRequest](#emailrequest) and [emailExchange](#emailexchange) should be called.
