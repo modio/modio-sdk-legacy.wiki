@@ -6,7 +6,7 @@ This page explains how to setup mod.works SDK into your game. Visual C++ and Min
 
 ## Step 1: Download the SDK
 
-First, download the latest version of [mod.works SDK](https://apps.mod.works/sdk), it provides all the files needed to integrate mod.works into your game or modding tool.
+Download the latest version of the SDK from [the github releases page](https://github.com/DBolical/modworksSDK/releases) or from the [mod.works website](https://apps.mod.works/sdk), it provides all the files needed to integrate mod.works into your game or modding tool.
 
 ## Step 2: Link the Libraries
 
