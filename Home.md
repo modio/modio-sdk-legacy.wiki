@@ -1,6 +1,6 @@
 # Getting started
 
-This page explains how to setup mod.works SDK in your game. Visual C++ and MinGW are supported for Windows and GCC for Linux.
+This page explains how to setup mod.works SDK into your game. Visual C++ and MinGW are supported for Windows and GCC for Linux.
 
 ![](https://static.mod.works/v1/images/home/sdk-setup-color.png)
 
