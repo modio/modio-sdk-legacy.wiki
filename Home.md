@@ -1,10 +1,14 @@
 # Getting started
 
-This page explains how to link, include and initialize the SDK.
+This page explains how to setup mod.works SDK in your game. Visual C++ and MinGW are supported for Windows and GCC for Linux.
 
-Before starting this guide, download the [mod.works SDK](https://apps.mod.works/sdk), it provides all the files needed to integrate mod.works into your game or modding tool. MinGW and Visual C++ are supported for Windows and GCC for Linux.
+![](https://static.mod.works/v1/images/home/sdk-setup-color.png)
 
-## Step 1: Linking the Libraries
+## Step 1: Download the SDK
+
+First, download the latest version of [mod.works SDK](https://apps.mod.works/sdk), it provides all the files needed to integrate mod.works into your game or modding tool.
+
+## Step 2: Link the Libraries
 
 ### Windows Visual C++
 
@@ -28,11 +32,11 @@ Link the the provided shared library `libmodworks.so` provided by the SDK locate
 
 **Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
-## Step 2: Including the Headers
+## Step 3: Include the Headers
 
 Add the provided `/include/` directory to your compiler's include path.
 
-## Step 3: Initializing mod.works SDK
+## Step 4: Initialize mod.works SDK
 
 That's it! You should be able to use the mod.works SDK on your project.
 
