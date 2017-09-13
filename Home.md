@@ -1,6 +1,6 @@
 # Getting started
 
-This page explains how to setup mod.works SDK into your game. Visual C++ and MinGW are supported for Windows and GCC for Linux.
+This page explains how to setup mod.works SDK into your game. Visual C++ and MinGW are supported for Windows and GCC for Linux. Osx support coming soon.
 
 ![](https://static.mod.works/v1/images/home/sdk-setup-color.png)
 
@@ -31,6 +31,10 @@ mod.works SDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already
 Link the the provided shared library `libmodworks.so` provided by the SDK located in the `/lib/linux` directory.
 
 **Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
+
+### Osx
+
+Coming soon.
 
 ## Step 3: Include the Headers
 
