@@ -1,6 +1,28 @@
+Response Codes indicates your last request result. They inform you if there was an error or everything worked fine. You can find them on your callbacks as an integer paramter.
+
+**Example:**
+```c++
+void onEmailRequest(int response_code)
+{
+  if(response_code == 200)
+  {
+    //Code sent!
+  }else
+  {
+    //An error occurred
+  }
+}
+
+[...]
+
+modworks::emailRequest("ahmed.hn.43@gmail.com",&onEmailRequest);
+```
+
+Most mod.works SDK response codes are the standard HTTP just as [the API](https://docs.mod.works/#response-codes).
+
 | Response | Code | Meaning |
 | -------- | ---- | ------- |
-| 0 | Generic Error | bla |
+| 0 | Generic Error | Errors not listed above, checking the [[log file|Logs]] is recommended |
 |200 | OK | Your request was successful. |
 |201 | Created | Resource created, inspect Location header for newly created resource URL. |
 |204 | No Content | Request was successful and there was no data to be returned. |
