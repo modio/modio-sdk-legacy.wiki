@@ -15,7 +15,7 @@ void onEmailRequest(int response_code)
 
 [...]
 
-modworks::emailRequest("ahmed.hn.43@gmail.com",&onEmailRequest);
+modworks::emailRequest("example@email.com",&onEmailRequest);
 ```
 
 Most mod.works SDK response codes are standard HTTP just as [the mod.works API](https://docs.mod.works/#response-codes).
