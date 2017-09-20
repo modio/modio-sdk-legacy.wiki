@@ -8,7 +8,7 @@ void modworks::setDebugMode(DebugMode debug_mode)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| debug_mode | DebugMode | Accepts the `modworks::error` or `modworks::debug` filter |
+| debug_mode | DebugMode | Accepts the `modworks::error` or `modworks::verbose` filter |
 
 Sets the logs debug level written on the `log` file located at the mod.works SDK root directory. The default level is set to `error`.
 
