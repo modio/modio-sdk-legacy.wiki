@@ -1,6 +1,6 @@
 # Getting started
 
-This page explains how to setup mod.works SDK into your game. Visual C++ and MinGW are supported for Windows and GCC for Linux. Osx support coming soon.
+This page explains how to setup mod.works SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for OS X.
 
 ![](https://static.mod.works/v1/images/home/sdk-setup-color.png)
 
@@ -32,9 +32,13 @@ Link the the provided shared library `libmodworks.so` provided by the SDK locate
 
 **Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
-### Osx
+### OS X
 
-Coming soon.
+All mod.works dependencies are already installed on OS X, just make sure you have installed the C++ compiler Clang shipped with the XCode build essentials.
+
+Link the the provided shared library `libmodworks.dylib` provided by the SDK located in the `/lib/linux` directory.
+
+**Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## Step 3: Include the Headers
 
