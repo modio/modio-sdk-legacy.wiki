@@ -122,6 +122,9 @@ $(EXECUTABLE): $(OBJECTS)
 ### Clang
 
 ```Makefile
+#Makefile
+#run with the 'make' command
+
 CC=clang++
 CFLAGS=-c -Wall -std=c++11
 LDFLAGS=-lcurl -lz
