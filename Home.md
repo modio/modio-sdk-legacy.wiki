@@ -34,7 +34,7 @@ Link the the provided shared library `modworks.so` provided by the SDK located i
 
 ### OS X
 
-All mod.works dependencies are already installed on OS X, just make sure you have installed the C++ compiler Clang shipped with the XCode build essentials.
+Install Clang shipped with the XCode build essentials. All mod.works SDK dependencies are already installed on OS X so no additional setup is required.
 
 Link the the provided shared library `modworks.dylib` provided by the SDK located in the `/lib/linux` directory.
 
