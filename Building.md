@@ -45,3 +45,16 @@ Install the following dependencies:
     make
 
 This will generate the shared library `modworks.so` library under the src/ directory.
+
+# OSX
+
+### Setup
+
+Install the build essentials shipped with XCode.
+
+### Build
+
+    cd src
+    make -f MakefileClang
+
+This will generate the shared library `modworks.dylib` library under the src/ directory.
