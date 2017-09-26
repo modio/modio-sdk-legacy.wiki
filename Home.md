@@ -28,7 +28,7 @@ mod.works SDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already
 
     apt-get install libcurl4-openssl-dev zlib1g-dev libpthread-stubs0-dev
 
-Link the the provided shared library `libmodworks.so` provided by the SDK located in the `/lib/linux` directory.
+Link the the provided shared library `modworks.so` provided by the SDK located in the `/lib/linux` directory.
 
 **Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
@@ -36,7 +36,7 @@ Link the the provided shared library `libmodworks.so` provided by the SDK locate
 
 All mod.works dependencies are already installed on OS X, just make sure you have installed the C++ compiler Clang shipped with the XCode build essentials.
 
-Link the the provided shared library `libmodworks.dylib` provided by the SDK located in the `/lib/linux` directory.
+Link the the provided shared library `modworks.dylib` provided by the SDK located in the `/lib/linux` directory.
 
 **Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
@@ -108,7 +108,7 @@ LDFLAGS=-lcurl -pthread -lz
 SOURCES=Example.cpp
 OBJECTS=$(SOURCES:.cpp=.o)
 EXECUTABLE=Example
-LIBRARIES=libmodworks.so
+LIBRARIES=modworks.so
 
 all: $(SOURCES) $(EXECUTABLE)
 
@@ -117,4 +117,24 @@ $(EXECUTABLE): $(OBJECTS)
 
 .cpp.o:
 	$(CC) $(CFLAGS) $< -o $@ -I ModworksSDK/include
+```
+
+### Clang
+
+```Makefile
+CC=clang++
+CFLAGS=-c -Wall -std=c++11
+LDFLAGS=-lcurl -lz
+SOURCES=Example.cpp
+OBJECTS=$(SOURCES:.cpp=.o)
+EXECUTABLE=Example
+LIBRARIES=modworks.dylib
+
+all: $(SOURCES) $(EXECUTABLE)
+
+$(EXECUTABLE): $(OBJECTS)
+	$(CC) $(LDFLAGS) $(OBJECTS) $(LIBRARIES) -o $@
+
+.cpp.o:
+	$(CC) $(CFLAGS) $< -o $@ -I ../include
 ```
