@@ -13,12 +13,12 @@ Download the latest version of the SDK from [the github releases page](https://g
 ### Windows Visual C++
 
 Link the provided import library `modworks.lib` and place all the provided DLL files next to your executable.
-The import library is located at `/lib/visualc++` and the DLLs at `/bin/visualc++`.
+The import library is located at `lib/visualc++/` and the DLLs at `bin/visualc++/`.
 
 ### Windows MinGW
 
 Link the provided import library `modworks.a` and place all the provided DLL files next to your executable.
-The import library is located at `/lib/mingw` and the DLLs at `/bin/mingw`.
+The import library is located at `lib/mingw/` and the DLLs at `bin/mingw/`.
 
 **Note:** Mod.works is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
 
@@ -28,7 +28,7 @@ mod.works SDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already
 
     apt-get install libcurl4-openssl-dev zlib1g-dev libpthread-stubs0-dev
 
-Link the the provided shared library `modworks.so` provided by the SDK located in the `/lib/linux` directory.
+Link the the provided shared library `modworks.so` located in the `lib/linux/` directory.
 
 **Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
@@ -36,13 +36,13 @@ Link the the provided shared library `modworks.so` provided by the SDK located i
 
 Install Clang shipped with the XCode build essentials. This will install all mod.works SDK dependencies so no additional setup is required.
 
-Link the the provided shared library `modworks.dylib` provided by the SDK located in the `/lib/linux` directory.
+Link the the provided shared library `modworks.dylib` located in the `lib/osx/` directory.
 
 **Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## Step 3: Include the Headers
 
-Add the provided `/include/` directory to your compiler's include path.
+Add the provided `include/` directory to your compiler's include path.
 
 ## Step 4: Initialize mod.works SDK
 
