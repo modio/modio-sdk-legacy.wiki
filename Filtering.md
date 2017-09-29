@@ -70,7 +70,7 @@ void addFilterLikeField(Filter* filter, string field, string value)
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
 | field | string | Filtered column |
-| value | string | Value searched on the given column |
+| value | string | Filter value |
 
 Where the string supplied matches the preceding column value. This is the equivalent to SQL's LIKE.
 
@@ -83,8 +83,8 @@ void addFilterNotLikeField(Filter* filter, string field, string value)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string |  |
-| value | string |  |
+| field | string | Filtered column |
+| value | string | Filter value |
 
 Where the string supplied does not match the preceding column value. This is the equivalent to SQL's NOT LIKE.
 
@@ -97,8 +97,8 @@ void addFilterInField(Filter* filter, string field, string value)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string |  |
-| value | string |  |
+| field | string | Filtered column |
+| value | string | Filter value |
 
 Where the supplied list of values appears in the preceding column value. This is the equivalent to SQL's IN.
 
@@ -111,8 +111,8 @@ void addFilterNotInField(Filter* filter, string field, string value)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string |  |
-| value | string |  |
+| field | string | Filtered column |
+| value | string | Filter value |
 
 Where the supplied list of values does not in the preceding column value. This is the equivalent to SQL's NOT IN
 
@@ -125,8 +125,8 @@ void addFilterMinField(Filter* filter, string field, double value)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string |  |
-| value | double |  |
+| field | string | Filtered column |
+| value | double | Filter value |
 
 Where the preceding column value is greater than or equal to the value specified.
 
@@ -139,8 +139,8 @@ void addFilterMaxField(Filter* filter, string field, double value)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string |  |
-| value | double |  |
+| field | string | Filtered column |
+| value | double | Filter value |
 
 Where the preceding column value is smaller than or equal to the value specified.
 
@@ -153,8 +153,8 @@ void addFilterSmallerThanField(Filter* filter, string field, double value)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string |  |
-| value | double |  |
+| field | string | Filtered column |
+| value | double | Filter value |
 
 Where the preceding column value is smaller than the value specified.
 
@@ -167,8 +167,8 @@ void addFilterGreaterThanField(Filter* filter, string field, double value)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string |  |
-| value | double |  |
+| field | string | Filtered column |
+| value | double | Filter value |
 
 Where the preceding column value is greater than the value specified.
 
@@ -181,7 +181,7 @@ void addFilterNotEqualField(Filter* filter, string field, string value)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string |  |
-| value | string |  |
+| field | string | Filtered column |
+| value | string | Filter value |
 
 Where the preceding column value does not equal the value specified.
