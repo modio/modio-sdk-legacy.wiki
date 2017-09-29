@@ -70,9 +70,9 @@ void addFilterLikeField(Filter* filter, string field, string value)
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
 | field | string | Filtered column |
-| value | string | Filter value |
+| value | string | String filter value. Supports the * wildcard. |
 
-Where the string supplied matches the preceding column value. This is the equivalent to SQL's LIKE.
+Where the string supplied matches the preceding column value. This is the equivalent to SQL's LIKE. The * wildcard is supported e.g. `addFilterLikeField(filter, "name", "The world of *")`.
 
 # addFilterNotLikeField
 
@@ -84,9 +84,9 @@ void addFilterNotLikeField(Filter* filter, string field, string value)
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
 | field | string | Filtered column |
-| value | string | Filter value |
+| value | string | String filter value. Supports the * wildcard. |
 
-Where the string supplied does not match the preceding column value. This is the equivalent to SQL's NOT LIKE.
+Where the string supplied does not match the preceding column value. This is the equivalent to SQL's NOT LIKE. The * wildcard is supported e.g. `addFilterNotLikeField(filter, "name", "The world of *")`.
 
 # addFilterInField
 
