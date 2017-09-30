@@ -49,7 +49,7 @@ void setFilterCursor(Filter* filter, int cursor)
 | filter | Filter* | Filter handler |
 | cursor | int | Cursor value |
 
-Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setfilteroffset](#setfilteroffset) which offers a simpler interface.
+Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterOffset](#setfilteroffset) which offers a simpler interface.
 
 # setFilterFullTextSearch
 
