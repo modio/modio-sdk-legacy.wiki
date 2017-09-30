@@ -36,7 +36,7 @@ void setFilterOffset(Filter* filter, int offset)
 | filter | Filter* | Filter handler |
 | offset | int | Amount to registers to be excluded from the result ordered by id |
 
-Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [setFilterLimit](#setFilterLimit). Alternatively, use [setFilterCursor](#setFilterCursor) which offers a better performance.
+Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterCursor](#setfiltercursor) which offers a better performance.
 
 # setFilterCursor
 
@@ -49,7 +49,7 @@ void setFilterCursor(Filter* filter, int cursor)
 | filter | Filter* | Filter handler |
 | cursor | int | Cursor value |
 
-Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setFilterLimit](#setFilterLimit). Alternatively, use [setFilterOffset](#setFilterOffset) which offers a simpler interface.
+Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setfilteroffset](#setfilteroffset) which offers a simpler interface.
 
 # setFilterFullTextSearch
 
