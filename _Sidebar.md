@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Getting Started]]
 * [[Initialization and Shutdown]]
 * SDK Methods
