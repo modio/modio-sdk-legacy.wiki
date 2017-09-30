@@ -10,7 +10,7 @@ void setFilterSort(Filter* filter, string field, bool ascending)
 | field | string | Column where the sorting is applied |
 | ascending | bool | If set to true the result will be sorted on ascending order, otherwise on descending order |
 
-Sort by a column, and ascending or descending order.
+Sort by a column, on ascending or descending order.
 
 # setFilterLimit
 
