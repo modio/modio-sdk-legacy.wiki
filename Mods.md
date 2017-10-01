@@ -27,3 +27,26 @@ modworks::addFilterLikeField(filter, "name", "The world of *");
 modworks::setFilterLimit(filter, 5);
 modworks::getMods(filter, &onModsGet);
 ```
+
+# downloadModLogoThumbnail
+
+```c++
+void downloadModLogoThumbnail(Mod *mod, function< void(int, Mod*, string) > callback);
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod | Mod* |  |
+| callback | function< void(int, Mod*, string) > |  |
+
+# installMod
+
+```c++
+void installMod(Mod *mod, string destination_path, function< void(int, Mod*, string) > callback);
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod | Mod* |  |
+| destination_path | string |  |
+| callback | function< void(int, Mod*, string) > |  |
