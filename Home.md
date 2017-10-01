@@ -13,5 +13,5 @@ This wiki explains how to setup, use and build [mod.works SDK](https://sdk.mod.w
 * Debugging
   * [[Response Codes]]: Learn about the different server reponses to ensure your requests were successfull.
   * [[Logs]]: In case of errors, enable the logs to keep track of the modworks internal processes.
-* [[Root Directory]]: 
+* [[Root Directory]]: Mod.works SDK handles all the data under a `modworks/` directory.
 * [[Building]]: Learn how to build modworks dynamic libraries in different platforms.
