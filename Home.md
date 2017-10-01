@@ -1,4 +1,8 @@
-This wiki explains how to use mod.works SDK in your projects.
+This wiki explains how to setup, use and build [mod.works SDK](https://sdk.mod.works) in your game or modding tool.
+
+![](https://static.mod.works/v1/images/home/sdk.png)
+
+# Contents
 
 * [[Getting Started]]: Setup mod.works SDK into your game or modding tool.
 * [[Initialization and Shutdown]]: Initialize the SDK to access the API functionality.
@@ -7,7 +11,7 @@ This wiki explains how to use mod.works SDK in your projects.
   * [[Mods]]: Download, create, update and delete mods.
 * [[Filtering]]: Filter your requests using our powerful filter interface.
 * Debugging
-  * [[Response Codes]]
-  * [[Logs]]
-* [[Root Directory]]
-* [[Building]]
+  * [[Response Codes]]: Learn about the different server reponses to ensure your requests were successfull.
+  * [[Logs]]: In case of errors, enable the logs to keep track of the modworks internal processes.
+* [[Root Directory]]: 
+* [[Building]]: Learn how to build modworks dynamic libraries in different platforms.
