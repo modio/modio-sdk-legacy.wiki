@@ -8,5 +8,6 @@
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
+  * [[Downloads]]
 * [[Root Directory]]
 * [[Building]]
