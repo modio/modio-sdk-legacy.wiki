@@ -1,7 +1,5 @@
 # getMods
 
-[[Mod|Data Structures#class mod]]
-
 ```c++
 void modworks::getMods(Filter* filter, function< void(int, vector<Mod*>) > callback);
 ```
