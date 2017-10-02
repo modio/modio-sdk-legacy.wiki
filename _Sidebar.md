@@ -4,10 +4,11 @@
 * SDK Methods
   * [[User Authentication]]
   * [[Mods]]
+  * [[Downloads]]
 * [[Filtering]]
+* [[Data Structures]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
-  * [[Downloads]]
 * [[Root Directory]]
 * [[Building]]
