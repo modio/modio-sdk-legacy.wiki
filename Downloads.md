@@ -14,4 +14,4 @@ Returns a CurrentDownloadInfo that contains information about the current downlo
 void modworks::pauseCurrentDownload();
 ```
 
-Pauses the current download. In order to resume, just make the same download call you did before pausing and the download will be resumed automatically. Progress is stored persistently so it's safe to pause, close the game and resume later. This function is called by the modworks::shutdown().
+Pauses the current download. In order to resume, just make the same download call you did before pausing and the download will be resumed automatically. Progress is stored persistently so it's safe to pause, close the game and resume later. This function is called by modworks::shutdown().
