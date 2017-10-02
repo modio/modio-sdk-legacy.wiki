@@ -6,7 +6,7 @@ In some cases, mod files can get quite large. We recommend to implement the foll
 CurrentDownloadInfo modworks::getCurrentDownloadInfo();
 ```
 
-Returns a CurrentDownloadInfo object that contains information about the current download such as progress and url target.
+Returns a [[CurrentDownloadInfo|Data Structures#currentdownloadinfo]] object that contains information about the current download such as progress and url target.
 
 # pauseCurrentDownload
 
