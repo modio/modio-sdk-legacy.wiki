@@ -36,7 +36,7 @@
 | ratings | Ratings* |  |
 | tag | Tag* |  |
 
-#class Modfile
+# class Modfile
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
