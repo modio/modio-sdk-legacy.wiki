@@ -1,5 +1,7 @@
 # getMods
 
+[[Mod|Data Structures#class mod]]
+
 ```c++
 void modworks::getMods(Filter* filter, function< void(int, vector<Mod*>) > callback);
 ```
@@ -7,7 +9,7 @@ void modworks::getMods(Filter* filter, function< void(int, vector<Mod*>) > callb
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | [[Filter handle|Filtering]] |
-| callback | function< void(int, vector<Mod*>) > | Function called once the process finished |
+| callback | function< void(int, vector<[[Mod|Data Structures#class mod]]*>) > | Function called once the process finished |
 
 **Example:**
 
@@ -36,8 +38,8 @@ void downloadModLogoThumbnail(Mod *mod, function< void(int, Mod*, string) > call
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod | Mod* |  |
-| callback | function< void(int, Mod*, string) > |  |
+| mod | [[Mod|Data Structures#class mod]]* |  |
+| callback | function< void(int, [[Mod|Data Structures#class mod]]*, string) > |  |
 
 # installMod
 
@@ -47,6 +49,6 @@ void installMod(Mod *mod, string destination_path, function< void(int, Mod*, str
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod | Mod* |  |
+| mod | [[Mod|Data Structures#class mod]]* |  |
 | destination_path | string |  |
-| callback | function< void(int, Mod*, string) > |  |
+| callback | function< void(int, [[Mod|Data Structures#class mod]]*, string) > |  |
