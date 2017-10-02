@@ -1,3 +1,11 @@
+# struct CurrentDownloadInfo
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| url | string |  |
+| download_total | int |  |
+| download_progress | int |  |
+
 # class Image
 
 | Name | Type | Description |
