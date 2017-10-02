@@ -1,4 +1,4 @@
-Mod files might get big in some cases. In order to offer a better user experience we added the following functions.
+In some cases, mod files can get quite large. We recommend to implement the following functions to offer a better user experience.
 
 # getCurrentDownloadInfo
 
@@ -6,7 +6,7 @@ Mod files might get big in some cases. In order to offer a better user experienc
 CurrentDownloadInfo modworks::getCurrentDownloadInfo();
 ```
 
-Returns a CurrentDownloadInfo that contains information about the current download such as progress and url target.
+Returns a CurrentDownloadInfo object that contains information about the current download such as progress and url target.
 
 # pauseCurrentDownload
 
