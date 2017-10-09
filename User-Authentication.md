@@ -1,15 +1,15 @@
-We authenticate users, via a simple email verification flow - which is used to generate OAuth 2 access tokens. A user can manage the tokens they have been issued via their [OAuth 2 token page](https://mod.works/oauth/widget).
+We authenticate users, via a simple email verification flow - which is used to generate OAuth 2 access tokens. A user can manage the tokens they have been issued via their [OAuth 2 token page](https://mod.io/oauth/widget).
 
 # Email authentication flow
 
 To authenticate an user, you will have to ask for their email and then for the 5-digit security code sent to their email. To do so, first call [emailRequest](#emailrequest) to send the email and then [emailExchange](#emailexchange) to exchange the security code for an access token that will be handled internally by the SDK so you won't need to deal with it.
 
-![](https://static.mod.works/v1/images/home/email.png)
+![](https://static.mod.io/v1/images/home/email.png)
 
 ## emailRequest
 
 ```c++
-void modworks::emailRequest(string email, function< void(int response) > callback)
+void modio::emailRequest(string email, function< void(int response) > callback)
 ```
 
 | Name | Type | Description |
@@ -32,13 +32,13 @@ void onEmailRequest(int result)
 
 [...]
 
-modworks::emailRequest("example@mail.com",&onEmailRequest);
+modio::emailRequest("example@mail.com",&onEmailRequest);
 ```
 
 ## emailExchange
 
 ```c++
-void modworks::emailExchange(string security_code, function< void(int) > callback)
+void modio::emailExchange(string security_code, function< void(int) > callback)
 ```
 
 | Name | Type | Description |
@@ -61,13 +61,13 @@ void onExchange(int result)
 
 [...]
 
-modworks::emailExchange("50AD4",&onExchange);
+modio::emailExchange("50AD4",&onExchange);
 ```
 
 ## isLoggedIn
 
 ```c++
-bool modworks::isLoggedIn()
+bool modio::isLoggedIn()
 ```
 
 Returns true if the user is logged in, otherwise returns false.
@@ -75,7 +75,7 @@ Returns true if the user is logged in, otherwise returns false.
 ## logout
 
 ```c++
-bool modworks::logout()
+bool modio::logout()
 ```
 
-Logs out the user from mod.works.
+Logs out the user from mod.io.
