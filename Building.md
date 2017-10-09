@@ -1,6 +1,6 @@
-This page shows how to compile the mod.works SDK shared library. If you are a Game Developer seeking to add mod.works functionality to your project please refer to the [[Getting Started Guide|Home]] instead.
+This page shows how to compile the mod.io SDK shared library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started Guide|Home]] instead.
 
-Mod.works SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/), [Minizip](http://www.winimage.com/zLibDll/minizip.html) and [Pthread](http://www.gnu.org/software/hurd/libpthread.html). VisualC++, MinGW, GCC and Clang are supported. In order to build it run the makefile compatible with your compiler.
+Mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/), [Minizip](http://www.winimage.com/zLibDll/minizip.html) and [Pthread](http://www.gnu.org/software/hurd/libpthread.html). VisualC++, MinGW, GCC and Clang are supported. In order to build it run the makefile compatible with your compiler.
 
 # Windows
 
@@ -15,7 +15,7 @@ In order to compile using the [Visual C++ Redistributable](https://www.microsoft
     cd src
     nmake -f MakefileVisual
 
-This will generate the import library `modworks.lib` and the dynamic library `modworks.dll` under the src/ directory.
+This will generate the import library `modio.lib` and the dynamic library `modio.dll` under the src/ directory.
 
 ## MinGW
 
@@ -27,7 +27,7 @@ Download and install the [MinGW](http://www.mingw.org/) with MinGW32-Make suppor
     cd src
     mingw32-make -f MakefileMingW
 
-This will generate the import library `modworks.a` and the dynamic library `modworks.dll` under the src/ directory.
+This will generate the import library `modio.a` and the dynamic library `modio.dll` under the src/ directory.
 
 # Linux
 
@@ -46,7 +46,7 @@ Install the following dependencies:
     cd src
     make
 
-This will generate the shared library `modworks.so` library under the src/ directory.
+This will generate the shared library `modio.so` library under the src/ directory.
 
 # OSX
 
@@ -59,4 +59,4 @@ Install the build essentials shipped with XCode.
     cd src
     make -f MakefileClang
 
-This will generate the shared library `modworks.dylib` library under the src/ directory.
+This will generate the shared library `modio.dylib` library under the src/ directory.
