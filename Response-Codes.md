@@ -15,10 +15,10 @@ void onEmailRequest(int response_code)
 
 [...]
 
-modworks::emailRequest("example@email.com",&onEmailRequest);
+modio::emailRequest("example@email.com",&onEmailRequest);
 ```
 
-Most mod.works SDK response codes are standard HTTP just as [the mod.works API](https://docs.mod.works/#response-codes).
+Most mod.io SDK response codes are standard HTTP just as [the mod.io API](https://docs.mod.io/#response-codes).
 
 | Response | Code | Meaning |
 | -------- | ---- | ------- |
