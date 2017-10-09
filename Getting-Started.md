@@ -1,61 +1,61 @@
-This page explains how to setup mod.works SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for OS X.
+This page explains how to setup mod.io SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for OS X.
 
-![](https://static.mod.works/v1/images/home/sdk-setup-color.png)
+![](https://static.mod.io/v1/images/home/sdk-setup-color.png)
 
 # Step 1: Download the SDK
 
-Download the latest version of the SDK from [the github releases page](https://github.com/DBolical/modworksSDK/releases) or from the [mod.works website](https://apps.mod.works/sdk), it provides all the files needed to integrate mod.works into your game or modding tool.
+Download the latest version of the SDK from [the github releases page](https://github.com/DBolical/modioSDK/releases) or from the [mod.io website](https://apps.mod.io/sdk), it provides all the files needed to integrate mod.io into your game or modding tool.
 
 # Step 2: Link the Libraries
 
 ## Windows Visual C++
 
-Link the provided import library `modworks.lib` and place all the provided DLL files next to your executable.
+Link the provided import library `modio.lib` and place all the provided DLL files next to your executable.
 The import library is located at `lib/visualc++/` and the DLLs at `bin/visualc++/`.
 
 ## Windows MinGW
 
-Link the provided import library `modworks.a` and place all the provided DLL files next to your executable.
+Link the provided import library `modio.a` and place all the provided DLL files next to your executable.
 The import library is located at `lib/mingw/` and the DLLs at `bin/mingw/`.
 
-**Note:** Mod.works is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
+**Note:** Mod.io is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## Linux GCC
 
-mod.works SDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
+mod.io SDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
 
     apt-get install libcurl4-openssl-dev zlib1g-dev libpthread-stubs0-dev
 
-Link the the provided shared library `modworks.so` located in the `lib/linux/` directory.
+Link the the provided shared library `modio.so` located in the `lib/linux/` directory.
 
-**Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
+**Note:** Mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## OS X
 
-Install Clang shipped with the XCode build essentials. This will install all mod.works SDK dependencies so no additional setup is required.
+Install Clang shipped with the XCode build essentials. This will install all mod.io SDK dependencies so no additional setup is required.
 
-Link the the provided shared library `modworks.dylib` located in the `lib/osx/` directory.
+Link the the provided shared library `modio.dylib` located in the `lib/osx/` directory.
 
-**Note:** Mod.works SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
+**Note:** Mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 # Step 3: Include the Headers
 
 Add the provided `include/` directory to your compiler's include path.
 
-# Step 4: Initialize mod.works SDK
+# Step 4: Initialize mod.io SDK
 
-That's it! You should be able to use the mod.works SDK on your project.
+That's it! You should be able to use the mod.io SDK on your project.
 
-    #include <ModworksSDK.h>
+    #include <ModioSDK.h>
     int main()
     {
-      modworks::init(/*your game id*/7, "YOUR-API-KEY");
+      modio::init(/*your game id*/7, "YOUR-API-KEY");
       return 0;
     }
 
 # Compliation Examples
 
-The following are complete Makefile examples that shows how to link and import mod.works SDK into your project.
+The following are complete Makefile examples that shows how to link and import mod.io SDK into your project.
 
 ## Visual C++
 
@@ -66,10 +66,10 @@ The following are complete Makefile examples that shows how to link and import m
 CC = cl.exe
 CFLAGS = /EHsc /MD
 SOURCES = Example.cpp
-LIBRARIES = modworks.lib
+LIBRARIES = modio.lib
 
 build:
- $(CC) $(CFLAGS) $(SOURCES) /I ModworksSDK/include /link $(LIBRARIES) /SUBSYSTEM:CONSOLE
+ $(CC) $(CFLAGS) $(SOURCES) /I ModIOSDK/include /link $(LIBRARIES) /SUBSYSTEM:CONSOLE
 ```
 
 ## MinGW
@@ -83,7 +83,7 @@ CFLAGS=-c -Wall -std=c++11
 SOURCES=Example.cpp
 OBJECTS=$(SOURCES:.cpp=.o)
 EXECUTABLE=Example
-LIBRARIES=modworks.a
+LIBRARIES=modio.a
 
 all: $(SOURCES) $(EXECUTABLE)
 
@@ -91,7 +91,7 @@ $(EXECUTABLE): $(OBJECTS)
 	$(CC) $(OBJECTS) $(LIBRARIES) -o $@
 
 .cpp.o:
-	$(CC) $(CFLAGS) $< -o $@ -I ModworksSDK/include
+	$(CC) $(CFLAGS) $< -o $@ -I ModIOSDK/include
 ```
 
 ## GCC
@@ -106,7 +106,7 @@ LDFLAGS=-lcurl -pthread -lz
 SOURCES=Example.cpp
 OBJECTS=$(SOURCES:.cpp=.o)
 EXECUTABLE=Example
-LIBRARIES=modworks.so
+LIBRARIES=modio.so
 
 all: $(SOURCES) $(EXECUTABLE)
 
@@ -114,7 +114,7 @@ $(EXECUTABLE): $(OBJECTS)
 	$(CC) $(LDFLAGS) $(OBJECTS) $(LIBRARIES) -o $@
 
 .cpp.o:
-	$(CC) $(CFLAGS) $< -o $@ -I ModworksSDK/include
+	$(CC) $(CFLAGS) $< -o $@ -I ModIOSDK/include
 ```
 
 ## Clang
@@ -129,7 +129,7 @@ LDFLAGS=-lcurl -lz
 SOURCES=Example.cpp
 OBJECTS=$(SOURCES:.cpp=.o)
 EXECUTABLE=Example
-LIBRARIES=modworks.dylib
+LIBRARIES=modio.dylib
 
 all: $(SOURCES) $(EXECUTABLE)
 
