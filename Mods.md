@@ -1,7 +1,7 @@
 # getMods
 
 ```c++
-void modworks::getMods(Filter* filter, function< void(int, vector<Mod*>) > callback);
+void modio::getMods(Filter* filter, function< void(int, vector<Mod*>) > callback);
 ```
 
 | Name | Type | Description |
@@ -12,7 +12,7 @@ void modworks::getMods(Filter* filter, function< void(int, vector<Mod*>) > callb
 **Example:**
 
 ```c++
-void onModsGet(int response_code, vector<modworks::Mod*> mods)
+void onModsGet(int response_code, vector<modio::Mod*> mods)
 {
   if(response_code == 200)
   {
@@ -22,10 +22,10 @@ void onModsGet(int response_code, vector<modworks::Mod*> mods)
 
 [...]
 
-modworks::Filter* filter = new modworks::Filter;
-modworks::addFilterLikeField(filter, "name", "The world of *");
-modworks::setFilterLimit(filter, 5);
-modworks::getMods(filter, &onModsGet);
+modio::Filter* filter = new modio::Filter;
+modio::addFilterLikeField(filter, "name", "The world of *");
+modio::setFilterLimit(filter, 5);
+modio::getMods(filter, &onModsGet);
 ```
 
 # downloadModLogoThumbnail
