@@ -15,7 +15,7 @@ void modio::emailRequest(string email, function< void(int response_code, string 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | email | string | User's email |
-| callback | function< void(int response) > | Function called once the process finished |
+| callback | function< void(int response_code, string message) > | Function called once the process finished |
 
 Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
 
@@ -44,7 +44,7 @@ void modio::emailExchange(string security_code, function< void(int response_code
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | security_code | string | 5-digit code sent to users via email when `emailRequest` was called |
-| callback | function<void(int)> | Function called once the process finished |
+| callback | function<void(int response_code, string message)> | Function called once the process finished |
 
 Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
 
