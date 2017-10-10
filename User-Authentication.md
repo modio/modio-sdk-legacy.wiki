@@ -9,7 +9,7 @@ To authenticate an user, you will have to ask for their email and then for the 5
 ## emailRequest
 
 ```c++
-void modio::emailRequest(string email, function< void(int response) > callback)
+void modio::emailRequest(string email, function< void(int response_code, string message) > callback)
 ```
 
 | Name | Type | Description |
@@ -38,7 +38,7 @@ modio::emailRequest("example@mail.com",&onEmailRequest);
 ## emailExchange
 
 ```c++
-void modio::emailExchange(string security_code, function< void(int) > callback)
+void modio::emailExchange(string security_code, function< void(int response_code, string message) > callback)
 ```
 
 | Name | Type | Description |
