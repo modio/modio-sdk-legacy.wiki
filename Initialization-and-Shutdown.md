@@ -20,7 +20,7 @@ modioInit(7, "e91c01b8882f4affeddd56c96111977b");
 # Shutdown
 
 ```c++
-modioShutdown()
+void modioShutdown()
 ```
 
 Call this to close and release mod.io SDK resources. No further SDK calls should be made after this.
