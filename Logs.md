@@ -3,17 +3,17 @@ Logs let you track the progress and output from the core libraries used by mod.i
 ## setDebugMode
 
 ```c++
-void modio::setDebugMode(DebugMode debug_mode)
+void modioSetDebugLevel(unsigned int debug_level)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| debug_mode | DebugMode | Accepts the `modio::error` or `modio::verbose` filter |
+| debug_mode | DebugMode | TODO |
 
 Sets the logs debug level written on the `log` file located at the mod.io SDK root directory. The default level is set to `error`.
 
 **Example:**
 
 ```c++
-modio::setDebugMode(modio::verbose);
+TODO
 ```
