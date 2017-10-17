@@ -9,22 +9,22 @@ To authenticate an user, you will have to ask for their email and then for the 5
 ## emailRequest
 
 ```c++
-void modio::emailRequest(string email, function< void(int response_code, string message) > callback)
+void modioEmailRequest(char* email, void (*callback)(int response_code, char* message))
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| email | string | User's email |
-| callback | function< void(int response_code, string message) > | Function called once the process finished |
+| email | char* | User's email |
+| callback | void (*callback)(int response_code, char* message) | Function called once the process finished |
 
 Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
 
 **Example:**
 
 ```c++
-void onEmailRequest(int result)
+void onEmailRequest(int response_code, char* message)
 {
-  if(result == 200)
+  if(response_code == 200)
   {
     //Email requested successfully
   }
@@ -32,28 +32,29 @@ void onEmailRequest(int result)
 
 [...]
 
-modio::emailRequest("example@mail.com",&onEmailRequest);
+modioEmailRequest("example@mail.com",&onEmailRequest);
 ```
 
 ## emailExchange
 
 ```c++
 void modio::emailExchange(string security_code, function< void(int response_code, string message) > callback)
+void modioEmailExchange(char* security_code, void (*callback)(int response_code, char* message))
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| security_code | string | 5-digit code sent to users via email when `emailRequest` was called |
-| callback | function<void(int response_code, string message)> | Function called once the process finished |
+| security_code | char* | 5-digit code sent to users via email when `emailRequest` was called |
+| callback | void (*callback)(int response_code, char* message) | Function called once the process finished |
 
 Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
 
 **Example:**
 
 ```c++
-void onExchange(int result)
+void onExchange(int response_code, char* message)
 {
-  if(result == 200)
+  if(response_code == 200)
   {
     //Email exchanged successfully
   }
@@ -61,13 +62,13 @@ void onExchange(int result)
 
 [...]
 
-modio::emailExchange("50AD4",&onExchange);
+modioEmailExchange("50AD4",&onExchange);
 ```
 
 ## isLoggedIn
 
 ```c++
-bool modio::isLoggedIn()
+bool modioIsLoggedIn()
 ```
 
 Returns true if the user is logged in, otherwise returns false.
@@ -75,7 +76,7 @@ Returns true if the user is logged in, otherwise returns false.
 ## logout
 
 ```c++
-bool modio::logout()
+bool modioLogout()
 ```
 
 Logs out the user from mod.io.
