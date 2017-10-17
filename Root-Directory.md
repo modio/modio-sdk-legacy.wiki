@@ -1,6 +1,6 @@
 All the files needed by the SDK are written in the `.modio/` directory located in your project path. You can choose a different directory by using the `init` overloaded function called on startup that accepts the `root_directory` parameter. Use this functionality in case your project path has not write permission.
 
-## init
+## init TODO
 
 ```c++
 modio::init(int game_id, string api_key, string root_directory)
