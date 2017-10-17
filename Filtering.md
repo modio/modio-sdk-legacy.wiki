@@ -1,7 +1,7 @@
 # modioSetFilterSort
 
 ```c++
-void modioSetFilterSort(Filter* filter, char* field, bool ascending)
+void modioSetFilterSort(ModioFilter* filter, char* field, bool ascending);
 ```
 
 | Name | Type | Description |
@@ -12,10 +12,11 @@ void modioSetFilterSort(Filter* filter, char* field, bool ascending)
 
 Sort by a column, on ascending or descending order.
 
-# setFilterLimit
+# modioSetFilterLimit
 
 ```c++
 void modioSetFilterLimit(Filter* filter, int limit)
+void modioSetFilterLimit(ModioFilter* filter, int limit)
 ```
 
 | Name | Type | Description |
@@ -25,10 +26,10 @@ void modioSetFilterLimit(Filter* filter, int limit)
 
 Limit the number of results for a request.
 
-# setFilterOffset
+# modioSetFilterOffset
 
 ```c++
-void modioSetFilterOffset(Filter* filter, int offset)
+void modioSetFilterOffset(ModioFilter* filter, int offset)
 ```
 
 | Name | Type | Description |
@@ -38,10 +39,10 @@ void modioSetFilterOffset(Filter* filter, int offset)
 
 Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterCursor](#setfiltercursor) which offers a better performance.
 
-# setFilterCursor
+# modioSetFilterCursor
 
 ```c++
-void modioSetFilterCursor(Filter* filter, int cursor)
+void modioSetFilterCursor(ModioFilter* filter, int cursor)
 ```
 
 | Name | Type | Description |
@@ -51,10 +52,10 @@ void modioSetFilterCursor(Filter* filter, int cursor)
 
 Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterOffset](#setfilteroffset) which offers a simpler interface.
 
-# setFilterFullTextSearch
+# modioSetFilterFullTextSearch
 
 ```c++
-void modioSetFilterFullTextSearch(Filter* filter, char* text)
+void modioSetFilterFullTextSearch(ModioFilter* filter, char* text)
 ```
 
 | Name | Type | Description |
@@ -64,7 +65,7 @@ void modioSetFilterFullTextSearch(Filter* filter, char* text)
 
 Full-text search is a lenient search filter that is only available if the object you are querying contains a name column.
 
-# addFilterLikeField
+# addFilterLikeField TODO
 
 ```c++
 void modioAddFilterLikeField(Filter* filter, char* field, char* value)
@@ -78,7 +79,7 @@ void modioAddFilterLikeField(Filter* filter, char* field, char* value)
 
 Where the string supplied matches the preceding column value. This is the equivalent to SQL's LIKE. The * wildcard is supported e.g. `addFilterLikeField(filter, "name", "The world of *")`.
 
-# addFilterNotLikeField
+# addFilterNotLikeField TODO
 
 ```c++
 void modioAddFilterNotLikeField(Filter* filter, char* field, char* value)
@@ -92,7 +93,7 @@ void modioAddFilterNotLikeField(Filter* filter, char* field, char* value)
 
 Where the string supplied does not match the preceding column value. This is the equivalent to SQL's NOT LIKE. The * wildcard is supported e.g. `addFilterNotLikeField(filter, "name", "The world of *")`.
 
-# addFilterInField
+# addFilterInField TODO
 
 ```c++
 void modioAddFilterInField(Filter* filter, char* field, char* value)
@@ -106,7 +107,7 @@ void modioAddFilterInField(Filter* filter, char* field, char* value)
 
 Where the supplied list of values appears in the preceding column value. This is the equivalent to SQL's IN.
 
-# addFilterNotInField
+# addFilterNotInField TODO
 
 ```c++
 void modioAddFilterNotInField(Filter* filter, char* field, char* value)
@@ -120,7 +121,7 @@ void modioAddFilterNotInField(Filter* filter, char* field, char* value)
 
 Where the supplied list of values does not in the preceding column value. This is the equivalent to SQL's NOT IN
 
-# addFilterMinField
+# addFilterMinField TODO
 
 ```c++
 void modioAddFilterMinField(Filter* filter, char* field, double value)
@@ -134,7 +135,7 @@ void modioAddFilterMinField(Filter* filter, char* field, double value)
 
 Where the preceding column value is greater than or equal to the value specified.
 
-# addFilterMaxField
+# addFilterMaxField TODO
 
 ```c++
 void modioAddFilterMaxField(Filter* filter, char* field, double value)
@@ -148,7 +149,7 @@ void modioAddFilterMaxField(Filter* filter, char* field, double value)
 
 Where the preceding column value is smaller than or equal to the value specified.
 
-# addFilterSmallerThanField
+# addFilterSmallerThanField TODO
 
 ```c++
 void modioAddFilterSmallerThanField(Filter* filter, char* field, double value)
@@ -162,7 +163,7 @@ void modioAddFilterSmallerThanField(Filter* filter, char* field, double value)
 
 Where the preceding column value is smaller than the value specified.
 
-# addFilterGreaterThanField
+# addFilterGreaterThanField TODO
 
 ```c++
 void modioAddFilterGreaterThanField(Filter* filter, char* field, double value)
@@ -176,7 +177,7 @@ void modioAddFilterGreaterThanField(Filter* filter, char* field, double value)
 
 Where the preceding column value is greater than the value specified.
 
-# addFilterNotEqualField
+# addFilterNotEqualField TODO
 
 ```c++
 void modioAddFilterNotEqualField(Filter* filter, char* field, char* value)
