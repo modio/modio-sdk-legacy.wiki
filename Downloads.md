@@ -1,6 +1,6 @@
 In some cases, mod files can get quite large. We recommend to implement the following functions to offer a better user experience.
 
-# getCurrentDownloadInfo
+# getCurrentDownloadInfo TODO
 
 ```c++
 CurrentDownloadInfo modio::getCurrentDownloadInfo();
@@ -8,7 +8,7 @@ CurrentDownloadInfo modio::getCurrentDownloadInfo();
 
 Returns a [[CurrentDownloadInfo|Data Structures#struct-currentdownloadinfo]] object that contains information about the current download such as progress and url target.
 
-# pauseCurrentDownload
+# pauseCurrentDownload TODO
 
 ```c++
 void modio::pauseCurrentDownload();
