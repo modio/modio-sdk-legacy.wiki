@@ -1,13 +1,13 @@
-# setFilterSort
+# modioSetFilterSort
 
 ```c++
-void setFilterSort(Filter* filter, string field, bool ascending)
+void modioSetFilterSort(Filter* filter, char* field, bool ascending)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Column where the sorting is applied |
+| field | char* | Column where the sorting is applied |
 | ascending | bool | If set to true the result will be sorted on ascending order, otherwise on descending order |
 
 Sort by a column, on ascending or descending order.
@@ -15,7 +15,7 @@ Sort by a column, on ascending or descending order.
 # setFilterLimit
 
 ```c++
-void setFilterLimit(Filter* filter, int limit)
+void modioSetFilterLimit(Filter* filter, int limit)
 ```
 
 | Name | Type | Description |
@@ -28,7 +28,7 @@ Limit the number of results for a request.
 # setFilterOffset
 
 ```c++
-void setFilterOffset(Filter* filter, int offset)
+void modioSetFilterOffset(Filter* filter, int offset)
 ```
 
 | Name | Type | Description |
@@ -41,7 +41,7 @@ Excludes a given amount of registers ordered by id. Use this to paginate your re
 # setFilterCursor
 
 ```c++
-void setFilterCursor(Filter* filter, int cursor)
+void modioSetFilterCursor(Filter* filter, int cursor)
 ```
 
 | Name | Type | Description |
@@ -54,82 +54,82 @@ Excludes registers with an id lesser that the cursor value. Use this to paginate
 # setFilterFullTextSearch
 
 ```c++
-void setFilterFullTextSearch(Filter* filter, string text)
+void modioSetFilterFullTextSearch(Filter* filter, char* text)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| text | string | Searched text |
+| text | char* | Searched text |
 
 Full-text search is a lenient search filter that is only available if the object you are querying contains a name column.
 
 # addFilterLikeField
 
 ```c++
-void addFilterLikeField(Filter* filter, string field, string value)
+void modioAddFilterLikeField(Filter* filter, char* field, char* value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
-| value | string | String filter value. Supports the * wildcard. |
+| field | char* | Filtered column |
+| value | char* | String filter value. Supports the * wildcard. |
 
 Where the string supplied matches the preceding column value. This is the equivalent to SQL's LIKE. The * wildcard is supported e.g. `addFilterLikeField(filter, "name", "The world of *")`.
 
 # addFilterNotLikeField
 
 ```c++
-void addFilterNotLikeField(Filter* filter, string field, string value)
+void modioAddFilterNotLikeField(Filter* filter, char* field, char* value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
-| value | string | String filter value. Supports the * wildcard. |
+| field | char* | Filtered column |
+| value | char* | String filter value. Supports the * wildcard. |
 
 Where the string supplied does not match the preceding column value. This is the equivalent to SQL's NOT LIKE. The * wildcard is supported e.g. `addFilterNotLikeField(filter, "name", "The world of *")`.
 
 # addFilterInField
 
 ```c++
-void addFilterInField(Filter* filter, string field, string value)
+void modioAddFilterInField(Filter* filter, char* field, char* value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
-| value | string | Filter value |
+| field | char* | Filtered column |
+| value | char* | Filter value |
 
 Where the supplied list of values appears in the preceding column value. This is the equivalent to SQL's IN.
 
 # addFilterNotInField
 
 ```c++
-void addFilterNotInField(Filter* filter, string field, string value)
+void modioAddFilterNotInField(Filter* filter, char* field, char* value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
-| value | string | Filter value |
+| field | char* | Filtered column |
+| value | char* | Filter value |
 
 Where the supplied list of values does not in the preceding column value. This is the equivalent to SQL's NOT IN
 
 # addFilterMinField
 
 ```c++
-void addFilterMinField(Filter* filter, string field, double value)
+void modioAddFilterMinField(Filter* filter, char* field, double value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
+| field | char* | Filtered column |
 | value | double | Filter value |
 
 Where the preceding column value is greater than or equal to the value specified.
@@ -137,13 +137,13 @@ Where the preceding column value is greater than or equal to the value specified
 # addFilterMaxField
 
 ```c++
-void addFilterMaxField(Filter* filter, string field, double value)
+void modioAddFilterMaxField(Filter* filter, char* field, double value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
+| field | char* | Filtered column |
 | value | double | Filter value |
 
 Where the preceding column value is smaller than or equal to the value specified.
@@ -151,13 +151,13 @@ Where the preceding column value is smaller than or equal to the value specified
 # addFilterSmallerThanField
 
 ```c++
-void addFilterSmallerThanField(Filter* filter, string field, double value)
+void modioAddFilterSmallerThanField(Filter* filter, char* field, double value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
+| field | char* | Filtered column |
 | value | double | Filter value |
 
 Where the preceding column value is smaller than the value specified.
@@ -165,13 +165,13 @@ Where the preceding column value is smaller than the value specified.
 # addFilterGreaterThanField
 
 ```c++
-void addFilterGreaterThanField(Filter* filter, string field, double value)
+void modioAddFilterGreaterThanField(Filter* filter, char* field, double value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
+| field | char* | Filtered column |
 | value | double | Filter value |
 
 Where the preceding column value is greater than the value specified.
@@ -179,13 +179,13 @@ Where the preceding column value is greater than the value specified.
 # addFilterNotEqualField
 
 ```c++
-void addFilterNotEqualField(Filter* filter, string field, string value)
+void modioAddFilterNotEqualField(Filter* filter, char* field, char* value)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | Filter handler |
-| field | string | Filtered column |
-| value | string | Filter value |
+| field | char* | Filtered column |
+| value | char* | Filter value |
 
 Where the preceding column value does not equal the value specified.
