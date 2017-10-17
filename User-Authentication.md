@@ -38,7 +38,6 @@ modioEmailRequest("example@mail.com",&onEmailRequest);
 ## emailExchange
 
 ```c++
-void modio::emailExchange(string security_code, function< void(int response_code, string message) > callback)
 void modioEmailExchange(char* security_code, void (*callback)(int response_code, char* message))
 ```
 
