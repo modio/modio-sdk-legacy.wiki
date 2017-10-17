@@ -1,4 +1,4 @@
-# struct CurrentDownloadInfo
+# struct CurrentDownloadInfo TODO
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -6,7 +6,7 @@
 | download_total | int |  |
 | download_progress | int |  |
 
-# class Image
+# class Image TODO
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -14,7 +14,7 @@
 | thumbnail | string |  |
 | filename | string |  |
 
-# class Media
+# class Media TODO
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -22,7 +22,7 @@
 | sketchfab | std::vector<string> |  |
 | images | std::vector<Image*> |  |
 
-# class Mod
+# class ModioMod
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -44,7 +44,7 @@
 | ratings | Ratings* |  |
 | tag | Tag* |  |
 
-# class Modfile
+# class Modfile TODO
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -62,7 +62,7 @@
 | changelog | string |  |
 | download | string |  |
 
-# class Ratings
+# class Ratings TODO
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -74,7 +74,7 @@
 | stars | int |  |
 | text | string |  |
 
-# class Tag
+# class Tag TODO
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
