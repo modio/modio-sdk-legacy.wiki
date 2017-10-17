@@ -1,18 +1,18 @@
 # getMods
 
 ```c++
-void modio::getMods(Filter* filter, function< void(int response_code, string message, vector<Mod*> mods) > callback);
+void getMods(Filter* filter, void (*callback)(int response_code, char* message, ModioMod* mods, int mods_size))
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | Filter* | [[Filter handle|Filtering]] |
-| callback | function< void(int response_code, string message, vector<[[Mod|Data Structures#class mod]]*> mods) > | Function called once the process finished |
+| callback | void (*callback)(int response_code, char* message, ModioMod* mods, int mods_size) | Function called once the process finished |
 
 **Example:**
 
 ```c++
-void onModsGet(int response_code, vector<modio::Mod*> mods)
+void onModsGet(int response_code, char* message, ModioMod* mods, int mods_size)
 {
   if(response_code == 200)
   {
@@ -22,13 +22,12 @@ void onModsGet(int response_code, vector<modio::Mod*> mods)
 
 [...]
 
-modio::Filter* filter = new modio::Filter;
-modio::addFilterLikeField(filter, "name", "The world of *");
-modio::setFilterLimit(filter, 5);
-modio::getMods(filter, &onModsGet);
+ModioFilter* filter = new ModioFilter;
+modioSetFilterLimit(filter, 5);
+modioGetMods(filter, &onModsGet);
 ```
 
-# downloadModLogoThumbnail
+# downloadModLogoThumbnail TODO
 
 ```c++
 void downloadModLogoThumbnail(Mod *mod, function< void(int response_code, string message, Mod* mod, string path) > callback);
@@ -39,7 +38,7 @@ void downloadModLogoThumbnail(Mod *mod, function< void(int response_code, string
 | mod | [[Mod|Data Structures#class mod]]* |  |
 | callback | function< void(int response_code, string message, [[Mod|Data Structures#class mod]]* mod, string path) > |  |
 
-# installMod
+# installMod TODO
 
 ```c++
 void installMod(Mod *mod, string destination_path, function< void(int response_code, string message, Mod* mod, string path) > callback);
