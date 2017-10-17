@@ -1,7 +1,7 @@
 # Initialization
 
 ```c++
-void modio::init(int game_id, string api_key)
+void modioInit(int game_id, string api_key)
 ```
 
 | Name | Type | Description |
@@ -14,13 +14,13 @@ Initializes mod.io SDK on your project to access API functionality. This will se
 **Example:**
 
 ```c++
-TODO
+modioInit(7, "e91c01b8882f4affeddd56c96111977b");
 ```
 
 # Shutdown
 
 ```c++
-modio::shutdown()
+modioShutdown()
 ```
 
 Call this to close and release mod.io SDK resources. No further SDK calls should be made after this.
