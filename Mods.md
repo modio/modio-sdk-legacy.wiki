@@ -6,7 +6,7 @@ void getMods(Filter* filter, void (*callback)(int response_code, char* message, 
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter | Filter* | [[Filter handle|Filtering]] |
+| filter  | Filter\* | Filter handle, see [[Filtering]] |
 | callback | void (\*callback)(int response_code, char\* message, ModioMod\* mods, int mods_size) | Function called once the process finished |
 
 **Example:**
