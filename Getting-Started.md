@@ -49,7 +49,7 @@ That's it! You should be able to use the mod.io SDK on your project.
     #include <ModioSDK.h>
     int main()
     {
-      modio::init(/*your game id*/7, "YOUR-API-KEY");
+      modioInit(/*your game id*/7, "YOUR-API-KEY");
       return 0;
     }
 
