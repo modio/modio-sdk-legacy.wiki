@@ -76,7 +76,7 @@ Returns true if the user is logged in, otherwise returns false.
 ## logout
 
 ```c++
-bool modioLogout()
+void modioLogout()
 ```
 
 Logs out the user from mod.io.
