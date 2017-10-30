@@ -35,7 +35,7 @@ void modioAddMod(ModioModHandler* mod_handler, void (*callback)(ModioResponse* r
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter  | ModioFilter\* | Filter handle, see [[Filtering]] |
+| mod_handler  | ModioModHandler* |  |
 | callback | void (\*callback)(<a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioresponse">ModioResponse</a>\* response, ModioMod\* mod) | Function called once the process finished |
 
 **Example:**
