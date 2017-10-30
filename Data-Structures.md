@@ -3,7 +3,7 @@
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | code | int |  |
-| error | ModioError |  |
+| error | [[ModioError|Data-Structures#struct-modioerror-todo]] |  |
 | cursor_id | int |  |
 | prev_id | int |  |
 | next_id | int |  |
