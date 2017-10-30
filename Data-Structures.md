@@ -13,10 +13,10 @@
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| code | int |  |
-| message | char* |  |
-| errors_array | char** |  |
-| errors_array_size | int |  |
+| code | int | Error code returned by the server. See TODO. |
+| message | char\* | Error message returned by the server. |
+| errors_array | char\*\* | String array containing the error messages returned by the server. |
+| errors_array_size | int | Size of the errors array. |
 
 # struct CurrentDownloadInfo TODO
 
@@ -46,16 +46,16 @@
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id | int |  |
-| game | int |  |
-| member | int |  |
-| price | double |  |
-| datereg | int |  |
-| dateup | int |  |
-| logo | Image* |  |
-| homepage | string |  |
-| name | string |  |
-| nameid | string |  |
+| id | int | Unique mod identifier. |
+| game | int | Game identifier that is associated with this mod. |
+| member | int | User identifier that is associated with this mod. |
+| price | double | Mod price. TODO |
+| datereg | int | Date where this mod was created. |
+| dateup | int | Date where this mod was last updated. |
+| logo | ModioImage* | Mod's logo |
+| homepage | string | Mod official website. |
+| name | string | Mod's name |
+| nameid | string | Mod's unique string identifier. Can be choosen by the mod creator. |
 | summary | string |  |
 | description | string |  |
 | metadata | string |  |
