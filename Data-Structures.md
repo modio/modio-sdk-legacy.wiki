@@ -1,15 +1,15 @@
-# struct ModioResponse TODO
+# struct ModioResponse
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | code | int |  |
-| error | <a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioerror-todo">ModioError</a> |  |
+| error | <a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioerror">ModioError</a> |  |
 | cursor_id | int |  |
 | prev_id | int |  |
 | next_id | int |  |
 | result_count | int |  |
 
-# struct ModioError TODO
+# struct ModioError
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
