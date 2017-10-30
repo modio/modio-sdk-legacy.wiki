@@ -1,3 +1,23 @@
+# struct ModioResponse TODO
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| code | int |  |
+| error | ModioError |  |
+| cursor_id | int |  |
+| prev_id | int |  |
+| next_id | int |  |
+| result_count | int |  |
+
+# struct ModioError TODO
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| code | int |  |
+| message | char* |  |
+| errors_array | char** |  |
+| errors_array_size | int |  |
+
 # struct CurrentDownloadInfo TODO
 
 | Name | Type | Description |
