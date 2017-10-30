@@ -3,7 +3,7 @@
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | code | int |  |
-| error | [[ModioError|Data-Structures#struct-modioerror-todo]] |  |
+| error | <a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioerror-todo">ModioError</a> |  |
 | cursor_id | int |  |
 | prev_id | int |  |
 | next_id | int |  |
