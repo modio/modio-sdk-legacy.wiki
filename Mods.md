@@ -7,7 +7,7 @@ void getMods(ModioFilter* filter, void (*callback)(int response_code, char* mess
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter  | ModioFilter\* | Filter handle, see [[Filtering]] |
-| callback | void (\*callback)(int response_code, char\* message, ModioMod\* mods, int mods_size) | Function called once the process finished |
+| callback | void (\*callback)(<a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioresponse-todo">ModioResponse</a>, ModioMod\* mods, int mods_size) | Function called once the process finished |
 
 **Example:**
 
