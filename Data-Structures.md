@@ -9,6 +9,8 @@
 | next_id | int |  |
 | result_count | int |  |
 
+[[ModioError|Data-Structures#struct-modioerror-todo]]
+
 # struct ModioError TODO
 
 | Name | Type | Description |
