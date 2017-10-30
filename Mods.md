@@ -1,13 +1,13 @@
-# getMods
+# modioGetMods
 
 ```c++
-void getMods(ModioFilter* filter, void (*callback)(int response_code, char* message, ModioMod* mods, int mods_size))
+void modioGetMods(ModioFilter* filter, void (*callback)(ModioResponse* response, ModioMod* mods, int mods_size))
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter  | ModioFilter\* | Filter handle, see [[Filtering]] |
-| callback | void (\*callback)(<a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioresponse">ModioResponse</a>, ModioMod\* mods, int mods_size) | Function called once the process finished |
+| callback | void (\*callback)(<a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioresponse">ModioResponse</a>\* response, ModioMod\* mods, int mods_size) | Function called once the process finished |
 
 **Example:**
 
@@ -27,25 +27,23 @@ modioSetFilterLimit(filter, 5);
 modioGetMods(filter, &onModsGet);
 ```
 
-# downloadModLogoThumbnail TODO
+# modioAddMod
 
 ```c++
-void downloadModLogoThumbnail(Mod *mod, function< void(int response_code, string message, Mod* mod, string path) > callback);
+void modioAddMod(ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod))
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod | [[Mod|Data Structures#class mod]]* |  |
-| callback | function< void(int response_code, string message, [[Mod|Data Structures#class mod]]* mod, string path) > |  |
+| filter  | ModioFilter\* | Filter handle, see [[Filtering]] |
+| callback void modioAddMod(ModioModHandler\* mod_handler, void (\*callback)(<a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioresponse">ModioResponse</a>\* response, ModioMod\* mod)) | Function called once the process finished |
 
-# installMod TODO
+**Example:**
 
 ```c++
-void installMod(Mod *mod, string destination_path, function< void(int response_code, string message, Mod* mod, string path) > callback);
-```
+TODO CALLBACK
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| mod | [[Mod|Data Structures#class mod]]* |  |
-| destination_path | string |  |
-| callback | function< void(int response_code, string message, [[Mod|Data Structures#class mod]]* mod, string path) > |  |
+[...]
+
+TODO CALL
+```
