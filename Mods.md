@@ -35,8 +35,51 @@ void modioAddMod(ModioModHandler* mod_handler, void (*callback)(ModioResponse* r
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_handler  | ModioModHandler* |  |
+| mod_handler  | ModioModHandler\* |  |
 | callback | void (\*callback)(<a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioresponse">ModioResponse</a>\* response, ModioMod\* mod) | Function called once the process finished |
+
+**Example:**
+
+```c++
+TODO CALLBACK
+
+[...]
+
+TODO CALL
+```
+
+# modioEditMod
+
+```c++
+void modioEditMod(ModioMod* mod, ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod));
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod | ModioMod\* |  |
+| mod_handler | ModioModHandler\* | |
+| callback | void (\*callback)(ModioResponse\* response, ModioMod\* mod) | |
+
+**Example:**
+
+```c++
+TODO CALLBACK
+
+[...]
+
+TODO CALL
+```
+
+# modioDeleteMod
+
+```c++
+void modioDeleteMod(ModioMod* mod, void (*callback)(ModioResponse* response, ModioMod* mod))
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod | ModioMod\* |  |
+| callback | void (\*callback)(ModioResponse\* response, ModioMod\* mod) | |
 
 **Example:**
 
