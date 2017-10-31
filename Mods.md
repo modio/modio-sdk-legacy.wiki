@@ -12,9 +12,9 @@ void modioGetMods(ModioFilter* filter, void (*callback)(ModioResponse* response,
 **Example:**
 
 ```c++
-void onModsGet(int response_code, char* message, ModioMod* mods, int mods_size)
+void onModsGet(ModioResponse* response, ModioMod* mods, int mods_size)
 {
-  if(response_code == 200)
+  if(response->code == 200)
   {
     //Mod data retrieved on the mods std::vector
   }
@@ -23,7 +23,11 @@ void onModsGet(int response_code, char* message, ModioMod* mods, int mods_size)
 [...]
 
 ModioFilter* filter = new ModioFilter;
-modioSetFilterLimit(filter, 5);
+modioInitFilter(filter);
+modioSetFilterLimit(filter,3);
+modioAddFilterLikeField(filter, (char*)"name", (char*)"Example Mod");
+modioAddFilterLikeField(filter, (char*)"description", (char*)"This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
+
 modioGetMods(filter, &onModsGet);
 ```
 
