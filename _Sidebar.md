@@ -6,6 +6,7 @@
 * SDK Methods
   * [[User Authentication]]
   * [[Mods]]
+  * [[Modfiles]]
   * [[Tags]]
   * [[Downloads]]
 * [[Filtering]]
