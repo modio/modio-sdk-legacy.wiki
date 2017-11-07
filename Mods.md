@@ -4,6 +4,10 @@
 void modioGetMods(ModioFilter* filter, void (*callback)(ModioResponse* response, ModioMod* mods, int mods_size))
 ```
 
+API endpoint used: [Browse Mods](https://docs.mod.io/#browse-mods)
+
+Browse mods on mod.io, can be filtered using the [[Filtering]] handle.
+
 ## Function parameters
 
 | Name | Type | Description |
@@ -48,6 +52,10 @@ modioGetMods(filter, &onModsGet);
 ```c++
 void modioAddMod(ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod))
 ```
+
+API endpoint used: [Add Mod](https://docs.mod.io/#add-mod)
+
+Adds a new Mod to mod.io. Use the [[ModioModHandler]] to set the mods fields before uploading.
 
 ## Function parameters
 
@@ -101,6 +109,8 @@ modioAddMod(mod_handler, &onModAdded);
 ```c++
 void modioEditMod(int mod_id, ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod))
 ```
+
+API endpoint used: [Edit Mod](https://docs.mod.io/#edit-mod)
 
 Updates the details of a corresponding mod. TODO explain the media functions
 
@@ -156,6 +166,10 @@ modioEditMod(mod_id, mod_handler, &onModEdited);
 ```c++
 void modioDeleteMod(int mod_id, void (*callback)(ModioResponse* response, ModioMod* mod))
 ```
+
+API endpoint used: [Edit Mod](https://docs.mod.io/#delete-mod)
+
+Deletes a mod profile.
 
 ## Function parameters
 
