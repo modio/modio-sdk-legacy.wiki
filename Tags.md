@@ -102,7 +102,7 @@ void modioDeleteTags(int mod_id, char** tags_array, int tags_array_size, void (*
 
 API endpoint used: [Delete Mod Tag](https://docs.mod.io/#delete-mod-tag)
 
-Adds one or more tags to a mod. Tags are supplied as a char* array.
+Deletes one or more tags to a mod. Tags are supplied as a char* array.
 
 ## Function parameters
 
