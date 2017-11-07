@@ -97,3 +97,42 @@ modioSetModfileChangelog(modfile_handler,(char*)"Stuff was changed on this mod v
 
 modioEditModfile(mod_id, modfile_id, modfile_handler, &onModfileEdited);
 ```
+
+# modioInstallModfile
+
+```c++
+void modioInstallModfile(ModioModfile *modfile, char* destination_path, void (*callback)(ModioResponse* response, char* path))
+```
+
+Downloads and decompress a mod file into a provided directory.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modfile | `ModioModfile*` | `ModioModfile*` to be downloaded |
+| destination_path | `char*` | Directory where the modfile will be installed |
+| callback | `void (*callback)(ModioResponse* response, char* path)` | Function called once the process finished |
+
+## Callback parameteres
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| path | `char*` | Path where the modfile was installed |
+
+## Examples
+
+```c++
+void onModfileInstalled(ModioResponse* response, char* path)
+{
+  if(response->code == 200)
+  {
+    //Modfile successfully installed
+  }
+}
+
+[...]
+
+modioInstallModfile(modfile, "mods_directory/example_mod/", &onModfileInstalled);
+```
