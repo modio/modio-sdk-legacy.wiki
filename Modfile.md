@@ -14,7 +14,7 @@ Returns all the tags corresponding a mod.
 | ---- | ---- | ----------- |
 | mod_id | `int` | Mod's unique identifier |
 | modfile_handler | `ModioModfileHandler*` | ModioModfileHandler object containing the data that will be  |
-| callback | void (*callback)(ModioResponse* response, ModioModfile* modfile) | Function called once the process finished |
+| callback | `void (*callback)(ModioResponse* response, ModioModfile* modfile)` | Function called once the process finished |
 
 ## Callback parameters
 
@@ -22,8 +22,8 @@ void (*callback)(ModioResponse* response, ModioModfile* modfile)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | ModioResponse* |  |
-| modfile | ModioModfile |  |
+| response | ModioResponse* | ModioResponse object that contains the mod.io response status |
+| modfile | ModioModfile | Resulting ModioModfile object  |
 
 
 ## Example:
@@ -43,9 +43,9 @@ void onModfileAdded(ModioResponse* response, ModioModfile* modfile)
 ModioModfileHandler* modfile_handler = new ModioModfileHandler();
 modioInitModfileHandler(modfile_handler);
 //Required
-modioSetModfilePath(modfile_handler, (char*)modfile_path.c_str());
-modioSetModfileVersion(modfile_handler, (char*)modfile_version.c_str());
-modioSetModfileChangelog(modfile_handler, (char*)modfile_changelog.c_str());
+modioSetModfilePath(modfile_handler, (char*)"ModExample/modfile/");
+modioSetModfileVersion(modfile_handler, (char*)"v1.0.0");
+modioSetModfileChangelog(modfile_handler, (char*)"This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
 //Optional
 modioSetModfileActive(modfile_handler, true);
 
