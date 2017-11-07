@@ -62,8 +62,6 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 
 ## Function parameters
 
-int mod_id, int modfile_id, ModioModfileHandler* modfile_handler, void (*callback)(ModioResponse* response, int modfile_id)
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id | `int` | Mod's uinique identifier |
