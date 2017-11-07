@@ -69,6 +69,8 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 | tags_array | `ModioTag*` | Array containing the resulting ModioTag objects |
 | tags_array_size | `int` | The number of tags returned |
 
+## Example
+
 ```c++
 
 void onTagsAdded(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size)
@@ -120,7 +122,7 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 | tags_array | `ModioTag*` | Array containing the resulting ModioTag objects |
 | tags_array_size | `int` | The number of tags returned |
 
-## Examples
+## Example
 
 ```c++
 void onTagsDeleted(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size)
