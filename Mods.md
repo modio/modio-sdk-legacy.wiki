@@ -68,8 +68,6 @@ void modioAddMod(ModioModHandler* mod_handler, void (*callback)(ModioResponse* r
 ```c++
 void onModAdded(ModioResponse* response, ModioMod* mod)
 {
-  cout<<"Add Mod Response code: "<<response->code<<endl;
-
   if(response->code == 201)
   {
     //Mod successfully added
@@ -163,7 +161,7 @@ void modioDeleteMod(int mod_id, void (*callback)(ModioResponse* response, ModioM
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | int | Mod's unique identifier |
+| mod_id | `int` | Mod's unique identifier |
 | callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
 
 ## Callback parameters
