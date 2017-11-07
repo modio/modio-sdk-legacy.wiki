@@ -13,7 +13,7 @@ Uploads a file to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id | `int` | Mod's unique identifier |
-| modfile_handler | `ModioModfileHandler*` | ModioModfileHandler object containing the data that will be  |
+| modfile_handler | `ModioModfileHandler*` | ModioModfileHandler object containing the data that will be added  |
 | callback | `void (*callback)(ModioResponse* response, ModioModfile* modfile)` | Function called once the process finished |
 
 ## Callback parameters
@@ -48,4 +48,54 @@ modioSetModfileChangelog(modfile_handler, (char*)"This is a change log, this is 
 modioSetModfileActive(modfile_handler, true);
 
 modioAddModfile(mod_id, modfile_handler, &onModfileAdded);
+```
+
+# modioEditModfile
+
+```c++
+void modioEditModfile(int mod_id, int modfile_id, ModioModfileHandler* modfile_handler, void (*callback)(ModioResponse* response, int modfile_id))
+```
+
+API endpoint used: [Edit Mod File](https://docs.mod.io/#edit-mod-file)
+
+Updates the details of a corresponding modfile. Only the `changelog` and `active` fields are editable. If you want to update another field, you should [add a new modfile](#modioAddModfile) instead.
+
+## Function parameters
+
+int mod_id, int modfile_id, ModioModfileHandler* modfile_handler, void (*callback)(ModioResponse* response, int modfile_id)
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `int` | Mod's uinique identifier |
+| modfile_id | `int` | Modfile's unique identifier |
+| modfile_handler | `ModioModfileHandler*` | ModioModfileHandler object containing the data that will be edited |
+| callback | `void (*callback)(ModioResponse* response, int modfile_id)` | Function called once the process finished |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| modfile_id | `int` | Resulting ModioModfile object |
+
+
+## Example
+
+```c++
+void onModfileEdited(ModioResponse* response, int modfile_id)
+{
+  if(response->code == 200)
+  {
+    //Modfile successfully edited
+  }
+}
+
+[...]
+
+ModioModfileHandler* modfile_handler = new ModioModfileHandler;
+modioInitModfileHandler(modfile_handler);
+modioSetModfileActive(modfile_handler,false);
+modioSetModfileChangelog(modfile_handler,(char*)"Stuff was changed on this mod via the examples.");
+
+modioEditModfile(mod_id, modfile_id, modfile_handler, &onModfileEdited);
 ```
