@@ -11,7 +11,7 @@ void modioGetTags(int mod_id, void (*callback)(ModioResponse* response, int mod_
 
 API endpoint: [Browse Mod Tags](https://docs.mod.io/#browse-mod-tags)
 
-Returns all the tags corresponding to the mod with the id provided.
+Returns all the tags corresponding to the mod.
 
 # modioAddTags
 
