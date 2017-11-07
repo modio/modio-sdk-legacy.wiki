@@ -6,7 +6,7 @@ void modioAddModfile(int mod_id, ModioModfileHandler* modfile_handler, void (*ca
 
 API endpoint used: [Add Mod File](https://docs.mod.io/#add-mod-file)
 
-Returns all the tags corresponding a mod.
+Uploads a file to a corresponding mod.
 
 ## Function parameters
 
@@ -18,12 +18,10 @@ Returns all the tags corresponding a mod.
 
 ## Callback parameters
 
-void (*callback)(ModioResponse* response, ModioModfile* modfile)
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | ModioResponse* | ModioResponse object that contains the mod.io response status |
-| modfile | ModioModfile | Resulting ModioModfile object  |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| modfile | `ModioModfile*` | Resulting ModioModfile object  |
 
 
 ## Example:
