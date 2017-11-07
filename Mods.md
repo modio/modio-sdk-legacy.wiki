@@ -4,19 +4,31 @@
 void modioGetMods(ModioFilter* filter, void (*callback)(ModioResponse* response, ModioMod* mods, int mods_size))
 ```
 
+## Function parameters
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter  | ModioFilter\* | Filter handle, see [[Filtering]] |
-| callback | void (\*callback)(<a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioresponse">ModioResponse</a>\* response, ModioMod\* mods, int mods_size) | Function called once the process finished |
+| filter  | `ModioFilter*` | Filter handle, see [[Filtering]] |
+| callback | `void (*callback)(ModioResponse* response, ModioMod* mods, int mods_size)` | Function called once the process finished |
 
-**Example:**
+## Callback parameters
+
+ModioResponse* response, ModioMod* mods, int mods_size)
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| mods | `ModioMod*` | Array containing the returned mods |
+| mods_size | `int` | Number of mods returned |
+
+## Example
 
 ```c++
 void onModsGet(ModioResponse* response, ModioMod* mods, int mods_size)
 {
   if(response->code == 200)
   {
-    //Mod data retrieved on the mods std::vector
+    //Mod data successfully retrieved
   }
 }
 
@@ -37,60 +49,142 @@ modioGetMods(filter, &onModsGet);
 void modioAddMod(ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod))
 ```
 
+## Function parameters
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_handler  | ModioModHandler\* |  |
-| callback | void (\*callback)(<a href="/DBolical/modioSDK/wiki/Data-Structures#struct-modioresponse">ModioResponse</a>\* response, ModioMod\* mod) | Function called once the process finished |
+| mod_handler  | `ModioModHandler*` | ModioModfileHandler object containing the data that will be added |
+| callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
 
-**Example:**
+## Calback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| mod | `ModioMod*` | Resulting ModioMod object |
+
+## Example
 
 ```c++
-TODO CALLBACK
+void onModAdded(ModioResponse* response, ModioMod* mod)
+{
+  cout<<"Add Mod Response code: "<<response->code<<endl;
+
+  if(response->code == 201)
+  {
+    //Mod successfully added
+  }
+}
 
 [...]
 
-TODO CALL
+ModioModHandler* mod_handler = new ModioModHandler;
+modioInitModHandler(mod_handler);
+//Required fields
+modioSetLogoPath(mod_handler, (char*)"ModExample/logo.png");
+modioSetName(mod_handler, (char*)"Example Mod Test30");
+modioSetHomepage(mod_handler, (char*)"http://www.webpage.com");
+modioSetSummary(mod_handler, (char*)"Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples.");
+modioAddTag(mod_handler, (char*)"Easy");
+modioAddTag(mod_handler, (char*)"Medium");
+//Optional fields
+modioSetPrice(mod_handler, 1.99);
+modioSetStock(mod_handler, 25);
+modioSetDescription(mod_handler, (char*)"This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
+modioSetMetadata(mod_handler, (char*)"Optional metadata");
+//setNameid(mod_handler, "my-example-mod"); //Name id must be unique
+//setModfile(mod_handler, int modfile); //Modfile should exist
+
+modioAddMod(mod_handler, &onModAdded);
 ```
 
 # modioEditMod
 
 ```c++
-void modioEditMod(ModioMod* mod, ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod));
+void modioEditMod(int mod_id, ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod))
 ```
+
+Updates the details of a corresponding mod. TODO explain the media functions
+
+## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod | ModioMod\* |  |
-| mod_handler | ModioModHandler\* | |
-| callback | void (\*callback)(ModioResponse\* response, ModioMod\* mod) | |
+| mod_id | `int` | Mod's unique identifier |
+| mod_handler | `ModioModHandler*` | ModioModfileHandler object containing the data that will be edited |
+| callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
 
-**Example:**
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| mod | `ModioMod*` | Resulting ModioMod object |
+
+## Example
 
 ```c++
-TODO CALLBACK
+void onModEdited(ModioResponse* response, ModioMod* mod)
+{
+  if(response->code == 200)
+  {
+    //Mod edited successfully
+  }
+}
 
 [...]
 
-TODO CALL
+ModioModHandler* mod_handler = new ModioModHandler;
+modioInitModHandler(mod_handler);
+//Required fields
+modioSetLogoPath(mod_handler, (char*)"ModExample/logo.png");
+modioSetName(mod_handler, (char*)"Update Example");
+modioSetHomepage(mod_handler, (char*)"http://www.updated.com");
+modioSetSummary(mod_handler, (char*)"Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples.");
+modioAddTag(mod_handler, (char*)"Easy");
+//Optional fields
+modioSetPrice(mod_handler, 2.99);
+//setStock(mod_handler, 50);//The developer should allow mods to control mod supply and scarcity
+modioSetDescription(mod_handler, (char*)"This mod description was updated via the SDK examples. This mod description was updated via the SDK examples.");
+modioSetMetadata(mod_handler, (char*)"Optional updated metadata");
+//setNameid(mod_handler, "my-example-mod"); //Name id must be unique
+//setModfile(mod_handler, int modfile); //Modfile should exist
+
+modioEditMod(mod_id, mod_handler, &onModEdited);
 ```
 
 # modioDeleteMod
 
 ```c++
-void modioDeleteMod(ModioMod* mod, void (*callback)(ModioResponse* response, ModioMod* mod))
+void modioDeleteMod(int mod_id, void (*callback)(ModioResponse* response, ModioMod* mod))
 ```
+
+## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod | ModioMod\* |  |
-| callback | void (\*callback)(ModioResponse\* response, ModioMod\* mod) | |
+| mod_id | int | Mod's unique identifier |
+| callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
 
-**Example:**
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| mod | `ModioMod*` | Resulting ModioMod object |
+
+## Example
 
 ```c++
-TODO CALLBACK
+void onModDeleted(ModioResponse* response, ModioMod* mod)
+{
+  if(response->code == 204)
+  {
+    //Mod deleted successfully
+  }
+}
 
 [...]
 
-TODO CALL
+modioDeleteMod(mods_id, &onModDeleted);
 ```
