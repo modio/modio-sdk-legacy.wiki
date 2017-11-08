@@ -10,7 +10,8 @@
   * [[Tags]]
   * [[Downloads]]
 * [[Filtering]]
-* [[Data Structures]]
+* Data Structures
+  * [[ModioResponse]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
