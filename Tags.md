@@ -20,7 +20,7 @@ TODO: Apply filters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | mod_id | `int` | Mod's unique identifier |
 | tags_array | `ModioTag*` | Array containing the ModioTag objects returned |
 | tags_array_size | `int` | The number of tags returned |
@@ -64,7 +64,7 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | mod_id | `int` | Mod's unique identifier |
 | tags_array | `ModioTag*` | Array containing the resulting ModioTag objects |
 | tags_array_size | `int` | The number of tags returned |
@@ -117,7 +117,7 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | mod_id | `int` | Mod's unique identifier |
 | tags_array | `ModioTag*` | Array containing the resulting ModioTag objects |
 | tags_array_size | `int` | The number of tags returned |
