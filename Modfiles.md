@@ -20,7 +20,7 @@ Uploads a file to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | modfile | `ModioModfile*` | Resulting ModioModfile object  |
 
 
@@ -73,7 +73,7 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | modfile_id | `int` | Resulting ModioModfile object |
 
 
@@ -118,7 +118,7 @@ Downloads and decompress a mod file into a provided directory.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | path | `char*` | Path where the modfile was installed |
 
 ## Examples
