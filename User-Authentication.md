@@ -6,27 +6,38 @@ To authenticate an user, you will have to ask for their email and then for the 5
 
 ![](https://static.mod.io/v1/images/home/email.png)
 
-## emailRequest
+# emailRequest
 
 ```c++
-void modioEmailRequest(char* email, void (*callback)(int response_code, char* message))
+void modioEmailRequest(char* email, void (*callback)(ModioResponse* response, char* message))
 ```
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| email | char\* | User's email |
-| callback | void (\*callback)(int response_code, char\* message) | Function called once the process finished |
+API endpoint used: [Email Request](https://docs.mod.io/#step-1-requesting-a-security-code)
 
 Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
 
-**Example:**
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| email | `char*` | User's email |
+| callback | `void (*callback)(ModioResponse* response, char* message)` | Function called once the process finished |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| message | `char*` | Message string returned from mod.io |
+
+## Example
 
 ```c++
-void onEmailRequest(int response_code, char* message)
+void onEmailRequest(ModioResponse* response, char* message)
 {
-  if(response_code == 200)
+  if(response->code == 200)
   {
-    //Email requested successfully
+    //Authentication code successfully requested
   }
 }
 
@@ -35,20 +46,30 @@ void onEmailRequest(int response_code, char* message)
 modioEmailRequest("example@mail.com",&onEmailRequest);
 ```
 
-## emailExchange
+# emailExchange
 
 ```c++
-void modioEmailExchange(char* security_code, void (*callback)(int response_code, char* message))
+void modioEmailExchange(char* security_code, void (*callback)(ModioResponse* response))
 ```
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| security_code | char\* | 5-digit code sent to users via email when `emailRequest` was called |
-| callback | void (\*callback)(int response_code, char\* message) | Function called once the process finished |
+API endpoint used: [Email Exchange](https://docs.mod.io/#step-2-exchanging-security-code-for-access-token)
 
 Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
 
-**Example:**
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| security_code | `char*` | 5-digit code sent to users via email when `emailRequest` was called |
+| callback | `void (*callback)(ModioResponse* response)` | Function called once the process finished |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+
+## Example
 
 ```c++
 void onExchange(int response_code, char* message)
@@ -66,16 +87,16 @@ modioEmailExchange("50AD4",&onExchange);
 
 ## isLoggedIn
 
+Returns true if the user is logged in, otherwise returns false.
+
 ```c++
 bool modioIsLoggedIn()
 ```
 
-Returns true if the user is logged in, otherwise returns false.
-
 ## logout
+
+Logs out the user from mod.io.
 
 ```c++
 void modioLogout()
 ```
-
-Logs out the user from mod.io.
