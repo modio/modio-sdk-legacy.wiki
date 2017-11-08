@@ -27,7 +27,7 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | message | `char*` | Message string returned from mod.io |
 
 ## Example
@@ -67,7 +67,7 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 
 ## Example
 
