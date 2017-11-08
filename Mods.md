@@ -21,7 +21,7 @@ ModioResponse* response, ModioMod* mods, int mods_size)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | mods | `ModioMod*` | Array containing the returned mods |
 | mods_size | `int` | Number of mods returned |
 
@@ -68,7 +68,7 @@ Adds a new Mod to mod.io. Use the [[ModioModHandler]] to set the mods fields bef
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | mod | `ModioMod*` | Resulting ModioMod object |
 
 ## Example
@@ -126,7 +126,7 @@ Updates the details of a corresponding mod. TODO explain the media functions
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | mod | `ModioMod*` | Resulting ModioMod object |
 
 ## Example
@@ -182,7 +182,7 @@ Deletes a mod profile.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | ModioResponse object that contains the mod.io response status |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
 | mod | `ModioMod*` | Resulting ModioMod object |
 
 ## Example
