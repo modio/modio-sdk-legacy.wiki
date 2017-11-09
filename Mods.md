@@ -167,7 +167,7 @@ modioEditMod(mod_id, mod_handler, &onModEdited);
 void modioDeleteMod(int mod_id, void (*callback)(ModioResponse* response, ModioMod* mod))
 ```
 
-API endpoint used: [Edit Mod](https://docs.mod.io/#delete-mod)
+API endpoint used: [Delete Mod](https://docs.mod.io/#delete-mod)
 
 Deletes a mod profile.
 
