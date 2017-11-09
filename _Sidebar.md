@@ -14,7 +14,7 @@
   * [[ModioResponse]]
   * [[ModioModfileHandler]]
   * [[ModioMod]]
-  * [[ModioTags]]
+  * [[ModioTag]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
