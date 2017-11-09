@@ -61,7 +61,7 @@ Adds a new Mod to mod.io. Use the [[ModioModHandler]] to set the mods fields bef
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_handler  | `ModioModHandler*` | ModioModfileHandler object containing the data that will be added |
+| mod_handler  | `ModioModHandler*` | [[ModioModfileHandler]] object containing the data that will be added |
 | callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
 
 ## Calback parameters
@@ -69,7 +69,7 @@ Adds a new Mod to mod.io. Use the [[ModioModHandler]] to set the mods fields bef
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod | `ModioMod*` | Resulting ModioMod object |
+| mod | `ModioMod*` | Resulting [[ModioMod]] object |
 
 ## Example
 
@@ -119,7 +119,7 @@ Updates the details of a corresponding mod. TODO explain the media functions
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id | `int` | Mod's unique identifier |
-| mod_handler | `ModioModHandler*` | ModioModfileHandler object containing the data that will be edited |
+| mod_handler | `ModioModHandler*` | [[ModioModfileHandler]] object containing the data that will be edited |
 | callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
 
 ## Callback parameters
@@ -127,7 +127,7 @@ Updates the details of a corresponding mod. TODO explain the media functions
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod | `ModioMod*` | Resulting ModioMod object |
+| mod | `ModioMod*` | Resulting [[ModioMod]] object |
 
 ## Example
 
@@ -183,7 +183,7 @@ Deletes a mod profile.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod | `ModioMod*` | Resulting ModioMod object |
+| mod | `ModioMod*` | Resulting [[ModioMod]] object |
 
 ## Example
 
