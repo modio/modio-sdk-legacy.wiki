@@ -13,7 +13,7 @@ Uploads a file to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id | `int` | Mod's unique identifier |
-| modfile_handler | `ModioModfileHandler*` | ModioModfileHandler object containing the data that will be added  |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be added  |
 | callback | `void (*callback)(ModioResponse* response, ModioModfile* modfile)` | Function called once the process finished |
 
 ## Callback parameters
@@ -21,7 +21,7 @@ Uploads a file to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| modfile | `ModioModfile*` | Resulting ModioModfile object  |
+| modfile | `ModioModfile*` | Resulting [[ModioModfile]] object  |
 
 
 ## Example:
@@ -66,7 +66,7 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 | ---- | ---- | ----------- |
 | mod_id | `int` | Mod's uinique identifier |
 | modfile_id | `int` | Modfile's unique identifier |
-| modfile_handler | `ModioModfileHandler*` | ModioModfileHandler object containing the data that will be edited |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be edited |
 | callback | `void (*callback)(ModioResponse* response, int modfile_id)` | Function called once the process finished |
 
 ## Callback parameters
@@ -74,7 +74,7 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| modfile_id | `int` | Resulting ModioModfile object |
+| modfile_id | `int` | Resulting [[ModioModfile]] object |
 
 
 ## Example
@@ -110,7 +110,7 @@ Downloads and decompress a mod file into a provided directory.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile | `ModioModfile*` | `ModioModfile*` to be downloaded |
+| modfile | `ModioModfile*` | [[ModioModfile]] object to be downloaded |
 | destination_path | `char*` | Directory where the modfile will be installed |
 | callback | `void (*callback)(ModioResponse* response, char* path)` | Function called once the process finished |
 
