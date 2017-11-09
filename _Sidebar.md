@@ -13,6 +13,7 @@
 * Data Structures
   * [[ModioResponse]]
   * [[ModioModfileHandler]]
+  * [[ModioMod]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
