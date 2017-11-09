@@ -12,6 +12,7 @@
 * [[Filtering]]
 * Data Structures
   * [[ModioResponse]]
+  * [[ModioModfileHandler]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
