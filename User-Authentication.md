@@ -72,9 +72,9 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 ## Example
 
 ```c++
-void onExchange(int response_code, char* message)
+void onExchange(ModioResponse* response, char* message)
 {
-  if(response_code == 200)
+  if(response->code == 200)
   {
     //Email exchanged successfully
   }
