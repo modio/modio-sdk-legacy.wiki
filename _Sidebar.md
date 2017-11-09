@@ -11,9 +11,11 @@
   * [[Tags]]
   * [[Downloads]]
 * [[Filtering]]
+* Handlers
+  * [[ModioModfileHandler]]
+  * [[ModioModHandler]]
 * Data Structures
   * [[ModioResponse]]
-  * [[ModioModfileHandler]]
   * [[ModioMod]]
   * [[ModioTag]]
   * [[ModioError]]
