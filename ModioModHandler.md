@@ -15,6 +15,8 @@ struct ModioModHandler
 };
 ```
 
+Object to be customized and uploaded used to create and update [[Mods]]. Instead of editing the struct directly, we recomend you using the [Customization functions](#Customization-Functions).
+
 # Struct attributes
 
 | Name | Type | Description |
