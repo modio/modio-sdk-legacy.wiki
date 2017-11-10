@@ -24,6 +24,8 @@ struct ModioMod
 
 API schema: [Mod Object](https://docs.mod.io/#mod-object)
 
+The ModioMod structure is returned by the [[Mods]] functions. They represent mods created by the mod.io users.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id | `int` | Unique mod identifier |
