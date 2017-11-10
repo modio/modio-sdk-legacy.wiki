@@ -8,9 +8,9 @@ struct ModioTag
 };
 ```
 
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
+API schema: [Mod Tag Object](https://docs.mod.io/#mod-tag-object)
 
-The ModioMod structure is returned by the [[Mods]] functions. They represent mods created by the mod.io users.
+The ModioTag object is returned by the [[Mods]] and [[Tags]] functions. They represent tags corresponding to the mods.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
