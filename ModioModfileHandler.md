@@ -8,6 +8,10 @@ struct ModioModfileHandler
 };
 ```
 
+Object needed to create and update [[Modsfiles]]. Instead of editing the struct directly, we recommend you customize it using the [Customization functions](#Customization-Functions).
+
+# Struct attributes
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | path | `char*` | Local modfile path |
@@ -15,7 +19,9 @@ struct ModioModfileHandler
 | changelog | `char*` | List of all changes in this file release |
 | active | `char*` | Indicates if the file is accessible to public |
 
-# modioInitModfileHandler
+# Functions
+
+## modioInitModfileHandler
 
 ```c++
 void modioInitModfileHandler(ModioModfileHandler* modfile_handler)
@@ -25,7 +31,7 @@ void modioInitModfileHandler(ModioModfileHandler* modfile_handler)
 | ---- | ---- | ----------- |
 | modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 
-# modioSetModfilePath
+## modioSetModfilePath
 
 ```c++
 void modioSetModfilePath(ModioModfileHandler* modfile_handler, char* path)
@@ -36,7 +42,7 @@ void modioSetModfilePath(ModioModfileHandler* modfile_handler, char* path)
 | modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 | path | `char*` | Local modfile path |
 
-# modioSetModfileVersion
+## modioSetModfileVersion
 
 ```c++
 void modioSetModfileVersion(ModioModfileHandler* modfile_handler, char* version)
@@ -47,7 +53,7 @@ void modioSetModfileVersion(ModioModfileHandler* modfile_handler, char* version)
 | modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 | version | `char*` | The release version this file represents |
 
-# modioSetModfileChangelog
+## modioSetModfileChangelog
 
 ```c++
 void modioSetModfileChangelog(ModioModfileHandler* modfile_handler, char* changelog)
@@ -58,7 +64,7 @@ void modioSetModfileChangelog(ModioModfileHandler* modfile_handler, char* change
 | modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 | changelog | `char*` | List of all changes in this file release |
 
-# modioSetModfileActive
+## modioSetModfileActive
 
 ```c++
 void modioSetModfileActive(ModioModfileHandler* modfile_handler, bool active)
@@ -69,7 +75,7 @@ void modioSetModfileActive(ModioModfileHandler* modfile_handler, bool active)
 | modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 | active | `bool` | Indicates if the file is accessible to public |
 
-# modioDeleteModfileHandler
+## modioDeleteModfileHandler
 
 ```c++
 void modioDeleteModfileHandler(ModioModfileHandler* modfile_handler)
