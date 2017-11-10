@@ -20,6 +20,7 @@
   * [[ModioTag]]
   * [[ModioError]]
   * [[ModioMedia]]
+  * [[ModioMember]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
