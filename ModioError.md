@@ -12,7 +12,7 @@ The ModioError object is part of the [[ModioResponse]] object returned on every 
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| code | `int` | Http response code returned by mod.io. See [[ResponseCodes]] |
+| code | `int` | Http response code returned by mod.io. See [[Response Codes]] |
 | message | `char*` | General error message |
 | errors_array_size | `char**` | Error details |
 | errors_array_size | `int` | Error array size |
