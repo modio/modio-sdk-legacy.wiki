@@ -26,21 +26,22 @@ API schema: [Mod Object](https://docs.mod.io/#mod-object)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id | `int` |  |
-| game | `int` |  |
-| member | `ModioMember*` | [[ModioMember]] |
-| price | `double` |  |
-| datereg | `int` |  |
-| dateup | `int` |  |
-| logo | `ModioImage*` | [[ModioImage]] |
-| homepage | `char*` |  |
-| name | `char*` |  |
-| nameid | `char*` |  |
-| summary | `char*` |  |
-| description | `char*` |  |
-| metadata | `char*` |  |
-| media | `ModioMedia*` | [[ModioMedia]] |
-| modfile | `ModioModfile*` | [[ModioModfile]] |
-| ratings | `ModioRatings*` | [[ModioRatings]] |
-| tags_array | `ModioTag*` | [[ModioTag]] |
-| tags_array_size | `int` |  |
+| id | `int` | Unique mod identifier |
+| game | `int` | Unique game identifier |
+| member | `ModioMember*` | [[ModioMember]] object containing member data |
+| price | `double` | Sale price if applicable, in USD |
+| datereg | `int` | Unix timestamp of date registered |
+| dateup | `int` | Unix timestamp of date last updated |
+| logo | `ModioImage*` | [[ModioImage]] object containing logo data |
+| homepage | `char*` | Mod homepage URL |
+| name | `char*` | Name of the mod |
+| nameid | `char*` | Unique SEO-friendly mod uri |
+| summary | `char*` | Brief summary of the mod |
+| description | `char*` | Description of the mod |
+| metadata | `char*` | Metadata for the mod |
+| url | `char*` | Official website url for the mod |
+| media | `ModioMedia*` | [[ModioMedia]] object containing media data |
+| modfile | `ModioModfile*` | [[ModioModfile]] object containing file data |
+| ratings | `ModioRatings*` | [[ModioRatings]] object containing rating data |
+| tags_array | `ModioTag*` | [[ModioTag]] object containing tags data |
+| tags_array_size | `int` | Size of the tags_array |
