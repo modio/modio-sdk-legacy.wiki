@@ -21,6 +21,7 @@
   * [[ModioError]]
   * [[ModioMedia]]
   * [[ModioMember]]
+  * [[ModioImage]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
