@@ -23,7 +23,7 @@ void modioInitModfileHandler(ModioModfileHandler* modfile_handler)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 
 # modioSetModfilePath
 
@@ -33,7 +33,7 @@ void modioSetModfilePath(ModioModfileHandler* modfile_handler, char* path)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 | path | `char*` | Local modfile path |
 
 # modioSetModfileVersion
@@ -44,7 +44,7 @@ void modioSetModfileVersion(ModioModfileHandler* modfile_handler, char* version)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 | version | `char*` | The release version this file represents |
 
 # modioSetModfileChangelog
@@ -55,7 +55,7 @@ void modioSetModfileChangelog(ModioModfileHandler* modfile_handler, char* change
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 | changelog | `char*` | List of all changes in this file release |
 
 # modioSetModfileActive
@@ -66,7 +66,7 @@ void modioSetModfileActive(ModioModfileHandler* modfile_handler, bool active)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
 | active | `bool` | Indicates if the file is accessible to public |
 
 # modioDeleteModfileHandler
@@ -77,4 +77,4 @@ void modioDeleteModfileHandler(ModioModfileHandler* modfile_handler)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
