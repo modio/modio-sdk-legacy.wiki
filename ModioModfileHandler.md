@@ -10,10 +10,10 @@ struct ModioModfileHandler
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | `char*` |  |
-| version | `char*` |  |
-| changelog | `char*` |  |
-| active | `char*` |  |
+| path | `char*` | Local modfile path |
+| version | `char*` | The release version this file represents |
+| changelog | `char*` | List of all changes in this file release |
+| active | `char*` | Indicates if the file is accessible to public |
 
 # modioInitModfileHandler
 
@@ -34,7 +34,7 @@ void modioSetModfilePath(ModioModfileHandler* modfile_handler, char* path)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_handler | `ModioModfileHandler*` |  |
-| path | `char*` |  |
+| path | `char*` | Local modfile path |
 
 # modioSetModfileVersion
 
@@ -45,7 +45,7 @@ void modioSetModfileVersion(ModioModfileHandler* modfile_handler, char* version)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_handler | `ModioModfileHandler*` |  |
-| version | `char*` |  |
+| version | `char*` | The release version this file represents |
 
 # modioSetModfileChangelog
 
@@ -56,7 +56,7 @@ void modioSetModfileChangelog(ModioModfileHandler* modfile_handler, char* change
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_handler | `ModioModfileHandler*` |  |
-| changelog | `char*` |  |
+| changelog | `char*` | List of all changes in this file release |
 
 # modioSetModfileActive
 
@@ -67,7 +67,7 @@ void modioSetModfileActive(ModioModfileHandler* modfile_handler, bool active)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_handler | `ModioModfileHandler*` |  |
-| active | `bool` |  |
+| active | `bool` | Indicates if the file is accessible to public |
 
 # modioDeleteModfileHandler
 
