@@ -22,6 +22,7 @@
   * [[ModioMedia]]
   * [[ModioMember]]
   * [[ModioImage]]
+  * [[ModioRatings]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
