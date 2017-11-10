@@ -23,7 +23,7 @@ void modioInitModHandler(ModioModHandler* mod_handler)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 
 # modioSetLogoPath
 
@@ -33,7 +33,7 @@ void modioSetLogoPath(ModioModHandler* mod_handler, char* logo_path)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | logo_path | `char*` | Logo local path |
 
 # modioSetName
@@ -44,7 +44,7 @@ void modioSetName(ModioModHandler* mod_handler, char* name)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | name | `char*` | Name of the mod |
 
 # modioSetHomepage
@@ -55,7 +55,7 @@ void modioSetHomepage(ModioModHandler* mod_handler, char* homepage)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | homepage | `char*` | Mod homepage URL |
 
 # modioSetSummary
@@ -66,7 +66,7 @@ void modioSetSummary(ModioModHandler* mod_handler, char* summary)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | summary | `char*` | Brief summary of the mod |
 
 # modioSetPrice
@@ -77,7 +77,7 @@ void modioSetPrice(ModioModHandler* mod_handler, double price)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | price | `double` | Sale price if applicable, in USD |
 
 # modioSetStock
@@ -88,7 +88,7 @@ void modioSetStock(ModioModHandler* mod_handler, int stock)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | stock | `int` | Artificially limit the amount of times the mod can be purchased |
 
 # modioSetDescription
@@ -99,7 +99,7 @@ void modioSetDescription(ModioModHandler* mod_handler, char* description)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | description | `char*` | Description of the mod |
 
 # modioSetMetadata
@@ -110,7 +110,7 @@ void modioSetMetadata(ModioModHandler* mod_handler, char* metadata)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | metadata | `char*` | Metadata for the mod |
 
 # modioSetNameid
@@ -121,7 +121,7 @@ void modioSetNameid(ModioModHandler* mod_handler, char* nameid)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | nameid | `char*` | Unique SEO-friendly mod uri |
 
 # modioSetModfile
@@ -132,7 +132,7 @@ void modioSetModfile(ModioModHandler* mod_handler, int modfile)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | modfile | `int` | Modfile unique identifier |
 
 # modioAddTag
@@ -143,7 +143,7 @@ void modioAddTag(ModioModHandler* mod_handler, char* tag)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | tag | `char*` | Add a tag to the mod |
 
 # modioFreeModHandler
@@ -154,4 +154,4 @@ void modioFreeModHandler(ModioModHandler* mod_handler)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` |  |
+| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
