@@ -23,7 +23,7 @@ void modioInitModHandler(ModioModHandler* mod_handler)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
+| modfile_handler | `ModioModHandler*` |  |
 
 # modioSetLogoPath
 
@@ -33,8 +33,8 @@ void modioSetLogoPath(ModioModHandler* mod_handler, char* logo_path)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| logo_path | `char*` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| logo_path | `char*` | Logo local path |
 
 # modioSetName
 
@@ -44,8 +44,8 @@ void modioSetName(ModioModHandler* mod_handler, char* name)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| name | `char*` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| name | `char*` | Name of the mod |
 
 # modioSetHomepage
 
@@ -55,8 +55,8 @@ void modioSetHomepage(ModioModHandler* mod_handler, char* homepage)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| homepage | `char*` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| homepage | `char*` | Mod homepage URL |
 
 # modioSetSummary
 
@@ -66,8 +66,8 @@ void modioSetSummary(ModioModHandler* mod_handler, char* summary)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| summary | `char*` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| summary | `char*` | Brief summary of the mod |
 
 # modioSetPrice
 
@@ -77,8 +77,8 @@ void modioSetPrice(ModioModHandler* mod_handler, double price)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| price | `double` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| price | `double` | Sale price if applicable, in USD |
 
 # modioSetStock
 
@@ -88,8 +88,8 @@ void modioSetStock(ModioModHandler* mod_handler, int stock)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| stock | `int` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| stock | `int` | Artificially limit the amount of times the mod can be purchased |
 
 # modioSetDescription
 
@@ -99,8 +99,8 @@ void modioSetDescription(ModioModHandler* mod_handler, char* description)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| description | `char*` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| description | `char*` | Description of the mod |
 
 # modioSetMetadata
 
@@ -110,8 +110,8 @@ void modioSetMetadata(ModioModHandler* mod_handler, char* metadata)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| metadata | `char*` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| metadata | `char*` | Metadata for the mod |
 
 # modioSetNameid
 
@@ -121,8 +121,8 @@ void modioSetNameid(ModioModHandler* mod_handler, char* nameid)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| nameid | `char*` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| nameid | `char*` | Unique SEO-friendly mod uri |
 
 # modioSetModfile
 
@@ -132,8 +132,8 @@ void modioSetModfile(ModioModHandler* mod_handler, int modfile)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| modfile | `int` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| modfile | `int` | Modfile unique identifier |
 
 # modioAddTag
 
@@ -143,8 +143,8 @@ void modioAddTag(ModioModHandler* mod_handler, char* tag)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
-| tag | `char*` |  |
+| modfile_handler | `ModioModHandler*` |  |
+| tag | `char*` | Add a tag to the mod |
 
 # modioFreeModHandler
 
@@ -154,4 +154,4 @@ void modioFreeModHandler(ModioModHandler* mod_handler)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` |  |
+| modfile_handler | `ModioModHandler*` |  |
