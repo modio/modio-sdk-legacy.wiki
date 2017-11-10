@@ -20,7 +20,7 @@ The ModioMod structure is returned by the [[Mods]] functions. They represent mod
 | total | int | Total ratings
 | positive | int | Positive ratings |
 | negative | int | Negative ratings |
-| weighted | float | Weighted Ratings |
+| weighted | float | Weighted ratings |
 | percentage | int | Rating percentage |
 | stars | int | Rating stars |
 | text | char* | Text representation of the rating total |
