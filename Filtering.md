@@ -1,30 +1,35 @@
+Filtering API documentation: [Filtering](https://docs.mod.io/#filtering)
+
 # modioSetFilterSort
 
 ```c++
 void modioSetFilterSort(ModioFilter* filter, char* field, bool ascending);
 ```
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
-| field | char* | Column where the sorting is applied |
-| ascending | bool | If set to true the result will be sorted on ascending order, otherwise on descending order |
+API filtering parameter: [_sort (Sort)](https://docs.mod.io/#_sort-sort)
 
 Sort by a column, on ascending or descending order.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
+| field | char* | Column where the sorting is applied |
+| ascending | bool | If set to true the result will be sorted on ascending order, otherwise on descending order |
 
 # modioSetFilterLimit
 
 ```c++
-void modioSetFilterLimit(Filter* filter, int limit)
 void modioSetFilterLimit(ModioFilter* filter, int limit)
 ```
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
-| limit | int | Number of results |
+API filtering parameter: [_limit (Limit)](https://docs.mod.io/#_limit-limit)
 
 Limit the number of results for a request.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
+| limit | int | Number of results |
 
 # modioSetFilterOffset
 
@@ -32,12 +37,12 @@ Limit the number of results for a request.
 void modioSetFilterOffset(ModioFilter* filter, int offset)
 ```
 
+Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterCursor](#setfiltercursor) which offers a better performance.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
 | offset | int | Amount to registers to be excluded from the result ordered by id |
-
-Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterCursor](#setfiltercursor) which offers a better performance.
 
 # modioSetFilterCursor
 
@@ -45,12 +50,12 @@ Excludes a given amount of registers ordered by id. Use this to paginate your re
 void modioSetFilterCursor(ModioFilter* filter, int cursor)
 ```
 
+Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterOffset](#setfilteroffset) which offers a simpler interface.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
 | cursor | int | Cursor value |
-
-Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterOffset](#setfilteroffset) which offers a simpler interface.
 
 # modioSetFilterFullTextSearch
 
@@ -58,135 +63,155 @@ Excludes registers with an id lesser that the cursor value. Use this to paginate
 void modioSetFilterFullTextSearch(ModioFilter* filter, char* text)
 ```
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
-| text | char* | Searched text |
+API filtering parameter: [_q (Full text search)](https://docs.mod.io/#_q-full-text-search)
 
 Full-text search is a lenient search filter that is only available if the object you are querying contains a name column.
 
-# addFilterLikeField TODO
-
-```c++
-void modioAddFilterLikeField(Filter* filter, char* field, char* value)
-```
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
-| field | char* | Filtered column |
-| value | char* | String filter value. Supports the * wildcard. |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
+| text | char* | Searched text |
+
+# modioAddFilterLikeField
+
+```c++
+void modioAddFilterLikeField(ModioFilter* filter, char* field, char* value)
+```
+
+API filtering parameter: [_lk (Like)](https://docs.mod.io/#lk-like)
 
 Where the string supplied matches the preceding column value. This is the equivalent to SQL's LIKE. The * wildcard is supported e.g. `addFilterLikeField(filter, "name", "The world of *")`.
 
-# addFilterNotLikeField TODO
-
-```c++
-void modioAddFilterNotLikeField(Filter* filter, char* field, char* value)
-```
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
 | field | char* | Filtered column |
 | value | char* | String filter value. Supports the * wildcard. |
 
-Where the string supplied does not match the preceding column value. This is the equivalent to SQL's NOT LIKE. The * wildcard is supported e.g. `addFilterNotLikeField(filter, "name", "The world of *")`.
-
-# addFilterInField TODO
+# modioAddFilterNotLikeField
 
 ```c++
-void modioAddFilterInField(Filter* filter, char* field, char* value)
+void modioAddFilterNotLikeField(ModioFilter* filter, char* field, char* value)
 ```
+
+API filtering parameter: [-not-lk (Not like)](https://docs.mod.io/#not-lk-not-like)
+
+Where the string supplied does not match the preceding column value. This is the equivalent to SQL's NOT LIKE. The * wildcard is supported e.g. `addFilterNotLikeField(filter, "name", "The world of *")`.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
 | field | char* | Filtered column |
-| value | char* | Filter value |
+| value | char* | String filter value. Supports the * wildcard. |
+
+# modioAddFilterInField
+
+```c++
+void modioAddFilterInField(ModioFilter* filter, char* field, char* value)
+```
+
+API filtering parameter: [-in (In)](https://docs.mod.io/#in-in)
 
 Where the supplied list of values appears in the preceding column value. This is the equivalent to SQL's IN.
 
-# addFilterNotInField TODO
-
-```c++
-void modioAddFilterNotInField(Filter* filter, char* field, char* value)
-```
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
 | field | char* | Filtered column |
 | value | char* | Filter value |
+
+# modioAddFilterNotInField
+
+```c++
+void modioAddFilterNotInField(ModioFilter* filter, char* field, char* value)
+```
+
+API filtering parameter: [-not-in (Not In)](https://docs.mod.io/#not-in-not-in)
 
 Where the supplied list of values does not in the preceding column value. This is the equivalent to SQL's NOT IN
 
-# addFilterMinField TODO
-
-```c++
-void modioAddFilterMinField(Filter* filter, char* field, double value)
-```
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
-| field | char* | Filtered column |
-| value | double | Filter value |
-
-Where the preceding column value is greater than or equal to the value specified.
-
-# addFilterMaxField TODO
-
-```c++
-void modioAddFilterMaxField(Filter* filter, char* field, double value)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
-| field | char* | Filtered column |
-| value | double | Filter value |
-
-Where the preceding column value is smaller than or equal to the value specified.
-
-# addFilterSmallerThanField TODO
-
-```c++
-void modioAddFilterSmallerThanField(Filter* filter, char* field, double value)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
-| field | char* | Filtered column |
-| value | double | Filter value |
-
-Where the preceding column value is smaller than the value specified.
-
-# addFilterGreaterThanField TODO
-
-```c++
-void modioAddFilterGreaterThanField(Filter* filter, char* field, double value)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
-| field | char* | Filtered column |
-| value | double | Filter value |
-
-Where the preceding column value is greater than the value specified.
-
-# addFilterNotEqualField TODO
-
-```c++
-void modioAddFilterNotEqualField(Filter* filter, char* field, char* value)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| filter | Filter* | Filter handler |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
 | field | char* | Filtered column |
 | value | char* | Filter value |
 
+# modioAddFilterMinField
+
+```c++
+void modioAddFilterMinField(ModioFilter* filter, char* field, double value)
+```
+
+API filtering parameter: [-min (Min)](https://docs.mod.io/#min-min)
+
+Where the preceding column value is greater than or equal to the value specified.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
+| field | char* | Filtered column |
+| value | double | Filter value |
+
+# modioAddFilterMaxField
+
+```c++
+void modioAddFilterMaxField(ModioFilter* filter, char* field, double value)
+```
+
+API filtering parameter: [-max (Max)](https://docs.mod.io/#max-max)
+
+Where the preceding column value is smaller than or equal to the value specified.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
+| field | char* | Filtered column |
+| value | double | Filter value |
+
+# modioAddFilterSmallerThanField
+
+```c++
+void modioAddFilterSmallerThanField(ModioFilter* filter, char* field, double value)
+```
+
+API filtering parameter: [-st (Smaller Than)](https://docs.mod.io/#st-smaller-than)
+
+Where the preceding column value is smaller than the value specified.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
+| field | char* | Filtered column |
+| value | double | Filter value |
+
+# modioAddFilterGreaterThanField
+
+```c++
+void modioAddFilterGreaterThanField(ModioFilter* filter, char* field, double value)
+```
+
+API filtering parameter: [-gt (Greater Than)](https://docs.mod.io/#gt-greater-than)
+
+Where the preceding column value is greater than the value specified.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
+| field | char* | Filtered column |
+| value | double | Filter value |
+
+# modioAddFilterNotEqualField
+
+```c++
+void modioAddFilterNotEqualField(ModioFilter* filter, char* field, char* value)
+```
+
+API filtering parameter: [-not (Not Equal To)](https://docs.mod.io/#not-not-equal-to)
+
 Where the preceding column value does not equal the value specified.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter | ModioFilter* | [[ModioFilter]] object to be customized |
+| field | char* | Filtered column |
+| value | char* | Filter value |
