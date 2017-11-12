@@ -9,7 +9,6 @@
   * [[Modfiles]]
   * [[Media]]
   * [[Tags]]
-  * [[Downloads]]
 * [[ModioFilter]]
 * Handlers
   * [[ModioModfileHandler]]
