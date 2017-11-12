@@ -151,7 +151,7 @@ Returns the current state of the downloads.
 | ---- | ---- | ----------- |
 | modfile_id | int | Modfile unique identifier |
 
-## Possible return values
+## Possible modfile states
 
 | Name | Value | Description |
 | ---- | ---- | ----------- |
