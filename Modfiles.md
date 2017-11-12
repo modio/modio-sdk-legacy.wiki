@@ -136,3 +136,39 @@ void onModfileInstalled(ModioResponse* response, char* path)
 
 modioInstallModfile(modfile, "mods_directory/example_mod/", &onModfileInstalled);
 ```
+
+# modioGetModfileState
+
+```c++
+int modioGetModfileState(int modfile_id)
+```
+
+Returns the current state of the downloads.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modfile_id | int | Modfile unique identifier |
+
+## Possible return values
+
+| Name | Value | Description |
+| ---- | ---- | ----------- |
+| `MODIO_MODFILE_NOT_INSTALLED` | 0 | The modfile is not installed |
+| `MODIO_MODFILE_INSTALLED` | 1 | The modfile is installed |
+| `MODIO_MODFILE_INSTALLING` | 2 | The modfile is being installed |
+
+# modioGetModfileDownloadPercentage
+
+```c++
+double modioGetModfileDownloadPercentage(int modfile_id)
+```
+
+Returns the current percentage of the modfile downloaded. Returns -1 if the modfile is not being currently downloaded.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modfile_id | int | Modfile unique identifier |
