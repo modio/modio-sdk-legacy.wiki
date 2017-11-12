@@ -10,7 +10,7 @@
   * [[Media]]
   * [[Tags]]
   * [[Downloads]]
-* [[Filtering]]
+* [[ModioFilter]]
 * Handlers
   * [[ModioModfileHandler]]
   * [[ModioModHandler]]
