@@ -1,4 +1,4 @@
-The [[ModioFilter]] is passed on [[Mods]] functions to filter the results.
+The [[ModioFilter]] is passed to [[Mods]] functions to filter the results.
 
 Filtering API documentation: [Filtering](https://docs.mod.io/#filtering)
 
