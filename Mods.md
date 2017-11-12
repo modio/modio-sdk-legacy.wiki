@@ -6,13 +6,13 @@ void modioGetMods(ModioFilter* filter, void (*callback)(ModioResponse* response,
 
 API endpoint used: [Browse Mods](https://docs.mod.io/#browse-mods)
 
-Browse mods on mod.io, can be filtered using the [[Filtering]] handle.
+Browse mods on mod.io, can be filtered using the [[ModioFilter]] handle.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter  | `ModioFilter*` | Filter handle, see [[Filtering]] |
+| filter  | `ModioFilter*` | [[ModioFilter]] object to be customized |
 | callback | `void (*callback)(ModioResponse* response, ModioMod* mods, int mods_size)` | Function called once the process finished |
 
 ## Callback parameters
