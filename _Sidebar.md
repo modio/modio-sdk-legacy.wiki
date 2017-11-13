@@ -25,5 +25,4 @@
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
-* [[Root Directory]]
 * [[Building]]
