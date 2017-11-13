@@ -30,5 +30,4 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 * **Debugging**
   * [[Response Codes]]: Learn about the different server reponses to ensure your requests were successful.
   * [[Logs]]: In case of errors, enable the logs to keep track of the mod.io internal processes.
-* [[Root Directory]]: Mod.io SDK handles all the data under a `mod.io/` directory.
 * [[Building]]: Learn how to build mod.io dynamic libraries in different platforms.
