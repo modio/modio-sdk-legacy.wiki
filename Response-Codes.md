@@ -1,4 +1,4 @@
-Response Codes indicates your last request result. They inform you if there was an error or everything worked fine. You can find them on your callbacks as an integer paramter.
+Response Codes indicates your last request result. They inform you if there was an error or everything worked fine. You can find them on your callbacks as an integer parameter.
 
 **Example:**
 ```c++
