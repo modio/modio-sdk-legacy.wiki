@@ -4,7 +4,7 @@
 void modioGetMods(ModioFilter* filter, void (*callback)(ModioResponse* response, ModioMod* mods, int mods_size))
 ```
 
-API endpoint used: [Browse Mods](https://docs.mod.io/#browse-mods)
+API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
 
 Browse mods on mod.io, can be filtered using the [[ModioFilter]] handle.
 
