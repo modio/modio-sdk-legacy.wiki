@@ -4,7 +4,7 @@
 void modioGetTags(int mod_id, void (*callback)(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size))
 ```
 
-API endpoint used: [Browse Mod Tags](https://docs.mod.io/#browse-mod-tags)
+API endpoint used: [Get All Mod Tags](https://docs.mod.io/#get-all-mod-tags)
 
 Returns all the tags corresponding a mod.
 TODO: Apply filters
