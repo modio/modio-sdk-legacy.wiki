@@ -58,7 +58,7 @@ void modioEditModfile(int mod_id, int modfile_id, ModioModfileHandler* modfile_h
 
 API endpoint used: [Edit Mod File](https://docs.mod.io/#edit-mod-file)
 
-Updates the details of a corresponding modfile. Only the `changelog` and `active` fields are editable. If you want to update another field, you should [add a new modfile](#modioAddModfile) instead.
+Updates the details of a corresponding modfile. Only the `changelog` and `active` fields are editable. If you want to update another field, you should [add a new modfile](#modioaddmodfile) instead.
 
 ## Function parameters
 
