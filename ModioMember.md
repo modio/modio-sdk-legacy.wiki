@@ -10,7 +10,7 @@ struct ModioMember
 };
 ```
 
-API schema: [Member Object](https://docs.mod.io/#member-object)
+API schema: [User Object](https://docs.mod.io/#user-object)
 
 The ModioMember object represent mod.io users associated with [[Mods]].
 
