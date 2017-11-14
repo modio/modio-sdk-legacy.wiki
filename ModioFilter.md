@@ -41,7 +41,7 @@ void modioSetFilterOffset(ModioFilter* filter, int offset)
 
 API filtering parameter: [_offset](https://docs.mod.io/#offset)
 
-Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterCursor](#setfiltercursor) which offers a better performance.
+Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [modioSetFilterLimit](#modiosetfilterlimit). Alternatively, use [modioSetFilterCursor](#modiosetfiltercursor) which offers a better performance.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -56,7 +56,7 @@ void modioSetFilterCursor(ModioFilter* filter, int cursor)
 
 API filtering parameter: [_cursor](https://docs.mod.io/#cursor)
 
-Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setFilterLimit](#setfilterlimit). Alternatively, use [setFilterOffset](#setfilteroffset) which offers a simpler interface.
+Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [modioSetFilterLimit](#modiosetfilterlimit). Alternatively, use [modioSetFilterOffset](#modiosetfilteroffset) which offers a simpler interface.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
