@@ -9,7 +9,7 @@ struct ModioImage
 };
 ```
 
-API schemas: [Logo Object](https://docs.mod.io/#logo-object) [Icon Object](https://docs.mod.io/#icon-object) [Header Object](https://docs.mod.io/#header-object) [Avatar Object](https://docs.mod.io/#avatar-object)
+API schemas: [Logo Object](https://docs.mod.io/#logo-object), [Icon Object](https://docs.mod.io/#icon-object), [Header Object](https://docs.mod.io/#header-object), [Avatar Object](https://docs.mod.io/#avatar-object)
 
 The ModioImage structure represents images hosted on mod.io.
 
