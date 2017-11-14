@@ -4,7 +4,7 @@
 void modioDownloadImage(char* image_url, char* path, void (*callback)(ModioResponse* response, char* path))
 ```
 
-Downloads and image to a desired path given the image url.
+Downloads an image to a desired path given the image url.
 
 ## Function parameters
 
