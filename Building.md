@@ -36,7 +36,7 @@ This will generate the import library `modio.a` and the dynamic library `modio.d
 Install the following dependencies:
 
     #Debian, Ubuntu
-    apt-get install g++
+    apt-get install g++ zlib1g-dev libcurl4-gnutls-dev
 
     #Fedora
     dnf install gcc-c++
