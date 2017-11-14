@@ -4,8 +4,6 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 
 # Contents
 
-# Contents
-
 * [[Getting Started]]: Setup mod.io SDK into your game or modding tool.
 * [[Initialization and Shutdown]]: Initialize the SDK before accessing the functionality.
 * **SDK Methods**
