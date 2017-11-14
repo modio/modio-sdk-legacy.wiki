@@ -15,7 +15,7 @@ struct ModioModHandler
 };
 ```
 
-Object needed to create and update [[Mods]]. Instead of editing the struct directly, we recommend you customize it using the [Customization functions](#Customization-Functions).
+Object needed to create and update [[Mods]]. Instead of editing the struct directly, we recommend you customize it using the [functions](#functions).
 
 # Struct attributes
 
@@ -33,7 +33,7 @@ Object needed to create and update [[Mods]]. Instead of editing the struct direc
 | modfile | `char*` | Modfile unique identifier |
 | tag | `Node*` | Add a tag to the mod |
 
-# Customization functions
+# Functions
 
 ## modioInitModHandler
 
