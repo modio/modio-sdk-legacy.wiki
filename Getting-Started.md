@@ -18,7 +18,7 @@ The import library is located at `lib/visualc++/` and the DLLs at `bin/visualc++
 Link the provided import library `modio.a` and place all the provided DLL files next to your executable.
 The import library is located at `lib/mingw/` and the DLLs at `bin/mingw/`.
 
-**Note:** Mod.io is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
+**Note:** mod.io is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## Linux GCC
 
@@ -28,7 +28,7 @@ mod.io SDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already pr
 
 Link the the provided shared library `modio.so` located in the `lib/linux/` directory.
 
-**Note:** Mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
+**Note:** mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## OS X
 
@@ -36,7 +36,7 @@ Install Clang shipped with the XCode build essentials. This will install all mod
 
 Link the the provided shared library `modio.dylib` located in the `lib/osx/` directory.
 
-**Note:** Mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
+**Note:** mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 # Step 3: Include the Headers
 
