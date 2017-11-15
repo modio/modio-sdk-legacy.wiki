@@ -21,7 +21,8 @@ This will generate the import library `modio.lib` and the dynamic library `modio
 
 ### Setup
 
-Download and install the [MinGW](http://www.mingw.org/) with MinGW32-Make support. Then add mingw32-make.exe to your environment path.
+* Download and install the [MinGW](http://www.mingw.org/) with MinGW32-Make support. Then add mingw32-make.exe to your environment path.
+* Install the [32 bits Microsoft Visual C++ Redistributable](http://www.microsoft.com/download/en/details.aspx?id=5555)
 
 ### Build
     cd src
