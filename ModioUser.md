@@ -1,5 +1,5 @@
 ```c++
-struct ModioMember
+struct ModioUser
 {
   int id;
   char* username;
@@ -12,11 +12,11 @@ struct ModioMember
 
 API schema: [User Object](https://docs.mod.io/#user-object)
 
-The ModioMember object represent mod.io users associated with [[Mods]].
+The ModioUser object represent mod.io users associated with [[Mods]].
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id | `int` | Unique member identifier |
+| id | `int` | Unique user identifier |
 | username | `char*` | Non-unique username of the user |
 | online | `int` | Last online date time |
 | avatar | `ModioImage*` | [[ModioImage]] object containing avatar data |
