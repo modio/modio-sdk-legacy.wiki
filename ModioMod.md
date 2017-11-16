@@ -3,7 +3,7 @@ struct ModioMod
 {
   int id;
   int game;
-  ModioMember* member;
+  ModioMember* submitted_by;
   double price;
   int datereg;
   int dateup;
@@ -30,7 +30,7 @@ The ModioMod structure is returned by the [[Mods]] functions. They represent mod
 | ---- | ---- | ----------- |
 | id | `int` | Unique mod identifier |
 | game | `int` | Unique game identifier |
-| member | `ModioMember*` | [[ModioMember]] object containing member data |
+| submitted_by | `ModioMember*` | [[ModioMember]] object containing member data |
 | price | `double` | Sale price if applicable, in USD |
 | datereg | `int` | Unix timestamp of date registered |
 | dateup | `int` | Unix timestamp of date last updated |
