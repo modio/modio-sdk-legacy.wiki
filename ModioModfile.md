@@ -3,7 +3,6 @@ struct ModioModfile
 {
   int id;
   int mod;
-  ModioMember* member;
   int datevirus;
   int virusstatus;
   int viruspositive;
