@@ -16,6 +16,7 @@
 * Data Structures
   * [[ModioResponse]]
   * [[ModioMod]]
+  * [[ModioModfile]]
   * [[ModioTag]]
   * [[ModioError]]
   * [[ModioMedia]]
