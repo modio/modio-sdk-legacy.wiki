@@ -22,7 +22,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * [[ModioTag]]
   * [[ModioError]]
   * [[ModioMedia]]
-  * [[ModioMember]]
+  * [[ModioUser]]
   * [[ModioImage]]
   * [[ModioRatings]]
 * **Debugging**
