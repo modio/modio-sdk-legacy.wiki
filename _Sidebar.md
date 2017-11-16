@@ -19,7 +19,7 @@
   * [[ModioTag]]
   * [[ModioError]]
   * [[ModioMedia]]
-  * [[ModioMember]]
+  * [[ModioUser]]
   * [[ModioImage]]
   * [[ModioRatings]]
 * Debugging
