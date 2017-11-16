@@ -11,7 +11,7 @@ struct ModioModHandler
   char* metadata;
   char* nameid;
   char* modfile;
-  Node* tags;
+  ModioListNode* tags;
 };
 ```
 
@@ -31,7 +31,7 @@ Object needed to create and update [[Mods]]. Instead of editing the struct direc
 | metadata | `char*` | Metadata for the mod |
 | nameid | `char*` | Unique SEO-friendly mod uri |
 | modfile | `char*` | Modfile unique identifier |
-| tag | `Node*` | Add a tag to the mod |
+| tag | `ModioListNode*` | Add a tag to the mod |
 
 # Functions
 
