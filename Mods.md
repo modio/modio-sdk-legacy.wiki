@@ -207,9 +207,9 @@ modioDeleteMod(mods_id, &onModDeleted);
 void modioSetUserModVote(int mod_id, bool vote_up, void (*callback)(ModioResponse* response, int mod_id))
 ```
 
-API endpoint used: [Delete Mod](https://docs.mod.io/#delete-mod)
+API endpoint used: [Add Mod Rating](https://docs.mod.io/#add-mod-rating)
 
-Deletes a mod profile.
+Submit a positive or negative rating for a mod, equivalent of thumps up and thumps down.
 
 ## Function parameters
 
