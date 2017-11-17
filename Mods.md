@@ -200,3 +200,44 @@ void onModDeleted(ModioResponse* response, ModioMod* mod)
 
 modioDeleteMod(mods_id, &onModDeleted);
 ```
+
+# modioSetUserModVote
+
+```c++
+void modioSetUserModVote(int mod_id, bool vote_up, void (*callback)(ModioResponse* response, int mod_id))
+```
+
+API endpoint used: [Delete Mod](https://docs.mod.io/#delete-mod)
+
+Deletes a mod profile.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `int` | Mod's unique identifier |
+| vote_up | `bool` | Vote up if `true` or down if `false` |
+| callback | `void (*callback)(ModioResponse* response, int mod_id)` | Function called once the process finished |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
+| mod_id | `int` | Mod's unique identifier |
+
+## Example
+
+```c++
+void onSetUserModVote(ModioResponse* response, int mod_id)
+{
+  if(response->code == 201)
+  {
+    //Vote set successfully
+  }
+}
+
+[...]
+
+modioSetUserModVote(mod_id, true, &onSetUserModVote);
+```
