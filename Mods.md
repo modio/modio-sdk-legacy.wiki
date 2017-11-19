@@ -33,8 +33,6 @@ Browse mods on mod.io, can be filtered using the [[ModioFilter]] handle.
 | metadata | `char*` | Metadata for the mod |
 | url | `char*` | Official website url for the mod |
 | modfile | `int` | Modfile unique identifier |
-| tags_array | `ModioTag*` | [[ModioTag]] object containing tags data |
-| tags_array_size | `int` | Size of the tags_array |
 | tags |  |  |
 | downloads |  |  |
 | subscribers |  |  |
