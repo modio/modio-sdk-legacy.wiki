@@ -1,7 +1,7 @@
 # modioGetMods
 
 ```c++
-void modioGetMods(ModioFilter* filter, void (*callback)(ModioResponse* response, ModioMod* mods, int mods_size))
+void getMods(modio::Filter& filter, const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>& callback);
 ```
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
@@ -12,31 +12,8 @@ Browse mods on mod.io, can be filtered using the [[ModioFilter]] handle.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter  | `ModioFilter*` | [[ModioFilter]] object to be customized |
-| callback | `void (*callback)(ModioResponse* response, ModioMod* mods, int mods_size)` | Function called once the process finished |
-
-## Filterable parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| id | `int` | Unique mod identifier |
-| game | `int` | Unique game identifier |
-| submitted_by | `int` | Unique user identifier |
-| price | `double` | Sale price if applicable, in USD |
-| datereg | `int` | Unix timestamp of date registered |
-| dateup | `int` | Unix timestamp of date last updated |
-| homepage | `char*` | Mod homepage URL |
-| name | `char*` | Name of the mod |
-| nameid | `char*` | Unique SEO-friendly mod uri |
-| summary | `char*` | Brief summary of the mod |
-| description | `char*` | Description of the mod |
-| metadata | `char*` | Metadata for the mod |
-| url | `char*` | Official website url for the mod |
-| modfile | `int` | Modfile unique identifier |
-| tags |  |  |
-| downloads |  |  |
-| subscribers |  |  |
-| ratings |  |  |
+| filter  | `modio::Filter& filter` | [[ModioFilter]] object to be customized |
+| callback | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>& callback` | Function called once the process finished |
 
 ## Callback parameters
 
@@ -44,30 +21,24 @@ ModioResponse* response, ModioMod* mods, int mods_size)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mods | `ModioMod*` | Array containing the returned mods |
-| mods_size | `int` | Number of mods returned |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| mods | `const std::vector<modio::Mod>` | Vector containing the returned mods |
 
 ## Example
 
 ```c++
-void onModsGet(ModioResponse* response, ModioMod* mods, int mods_size)
+modio::Filter filter;
+filter.setFilterLimit(3);
+filter.addFilterLikeField("name", "Example Mod");
+filter.addFilterLikeField("description", "This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
+
+mod.getMods(filter, [&](const modio::Response& response, const std::vector<modio::Mod> & mods)
 {
-  if(response->code == 200)
+  if(response.code == 200)
   {
     //Mod data successfully retrieved
   }
-}
-
-[...]
-
-ModioFilter* filter = new ModioFilter;
-modioInitFilter(filter);
-modioSetFilterLimit(filter,3);
-modioAddFilterLikeField(filter, (char*)"name", (char*)"Example Mod");
-modioAddFilterLikeField(filter, (char*)"description", (char*)"This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
-
-modioGetMods(filter, &onModsGet);
+});
 ```
 
 # modioAddMod
