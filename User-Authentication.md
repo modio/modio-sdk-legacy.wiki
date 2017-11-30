@@ -9,7 +9,7 @@ To authenticate a user, you will have to ask for their email and then for the 5-
 # emailRequest
 
 ```c++
-void modioEmailRequest(char* email, void (*callback)(ModioResponse* response, char* message))
+void emailRequest(const std::string& email, const std::function<void(const modio::Response&, const std::string&)>& callback)
 ```
 
 API endpoint used: [Email Request](https://docs.mod.io/#step-1-requesting-a-security-code)
@@ -20,36 +20,32 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| email | `char*` | User's email |
-| callback | `void (*callback)(ModioResponse* response, char* message)` | Function called once the process finished |
+| email | `const std::string&` | User's email |
+| callback | `const std::function<void(const modio::Response&, const std::string&)>&` | Function called once the process finished |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| message | `char*` | Message string returned from mod.io |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| message | `const std::string&` | Message string returned from mod.io |
 
 ## Example
 
 ```c++
-void onEmailRequest(ModioResponse* response, char* message)
+mod.emailRequest("example@mail.com", [&](const modio::Response& response, const std::string& message)
 {
-  if(response->code == 200)
+  if (response.code == 200)
   {
     //Authentication code successfully requested
   }
-}
-
-[...]
-
-modioEmailRequest("example@mail.com",&onEmailRequest);
+});
 ```
 
 # emailExchange
 
 ```c++
-void modioEmailExchange(char* security_code, void (*callback)(ModioResponse* response))
+bool emailExchange(const std::string& security_code, const std::function<void(const modio::Response&)>& callback)
 ```
 
 API endpoint used: [Email Exchange](https://docs.mod.io/#step-2-exchanging-security-code-for-access-token)
