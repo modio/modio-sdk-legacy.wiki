@@ -13,7 +13,7 @@ Browse mods on mod.io, can be filtered using the [[ModioFilter]] handle.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter  | `modio::Filter& filter` | [[ModioFilter]] object to be customized |
-| callback | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>& callback` | Function called once the process finished |
+| callback | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>&` | Function called once the process finished |
 
 ## Callback parameters
 
@@ -44,7 +44,7 @@ mod.getMods(filter, [&](const modio::Response& response, const std::vector<modio
 # modioAddMod
 
 ```c++
-void modioAddMod(ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod))
+void addMod(modio::ModHandler& mod_handler, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback)
 ```
 
 API endpoint used: [Add Mod](https://docs.mod.io/#add-mod)
@@ -55,53 +55,40 @@ Adds a new Mod to mod.io. Use the [[ModioModHandler]] to set the mods fields bef
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_handler  | `ModioModHandler*` | [[ModioModHandler]] object containing the data that will be added |
-| callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
+| mod_handler  | `modio::ModHandler&` | [[ModioModHandler]] object containing the data that will be added |
+| callback | `const std::function<void(const modio::Response& response, const modio::Mod& mod)>&` | Function called once the process finished |
 
 ## Calback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod | `ModioMod*` | Resulting [[ModioMod]] object |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| mod | `const modio::Mod&` | Resulting [[ModioMod]] object |
 
 ## Example
 
 ```c++
-void onModAdded(ModioResponse* response, ModioMod* mod)
+modio::ModHandler mod_handler;
+mod_handler.setLogoPath("ModExample/logo.png");
+mod_handler.setName("Example Mod Test30");
+mod_handler.setHomepage("http://www.webpage.com");
+mod_handler.setSummary("Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples.");
+mod_handler.addTag("Easy");
+mod_handler.addTag("Medium");
+
+mod.addMod(mod_handler, [&](const modio::Response& response, const modio::Mod& mod)
 {
-  if(response->code == 201)
+  if(response.code == 201)
   {
     //Mod successfully added
   }
-}
-
-[...]
-
-ModioModHandler* mod_handler = new ModioModHandler;
-modioInitModHandler(mod_handler);
-//Required fields
-modioSetLogoPath(mod_handler, (char*)"ModExample/logo.png");
-modioSetName(mod_handler, (char*)"Example Mod Test30");
-modioSetHomepage(mod_handler, (char*)"http://www.webpage.com");
-modioSetSummary(mod_handler, (char*)"Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples.");
-modioAddTag(mod_handler, (char*)"Easy");
-modioAddTag(mod_handler, (char*)"Medium");
-//Optional fields
-modioSetPrice(mod_handler, 1.99);
-modioSetStock(mod_handler, 25);
-modioSetDescription(mod_handler, (char*)"This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
-modioSetMetadata(mod_handler, (char*)"Optional metadata");
-//setNameid(mod_handler, "my-example-mod"); //Name id must be unique
-//setModfile(mod_handler, int modfile); //Modfile should exist
-
-modioAddMod(mod_handler, &onModAdded);
+});
 ```
 
 # modioEditMod
 
 ```c++
-void modioEditMod(int mod_id, ModioModHandler* mod_handler, void (*callback)(ModioResponse* response, ModioMod* mod))
+void editMod(u32 mod_id, modio::ModHandler& mod_handler, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback)
 ```
 
 API endpoint used: [Edit Mod](https://docs.mod.io/#edit-mod)
@@ -112,53 +99,39 @@ Updates the details of a corresponding mod. TODO explain the media functions
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `int` | Mod's unique identifier |
-| mod_handler | `ModioModHandler*` | [[ModioModHandler]] object containing the data that will be edited |
-| callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
+| mod_id | `u32` | Mod's unique identifier |
+| mod_handler | `modio::ModHandler&` | [[ModioModHandler]] object containing the data that will be edited |
+| callback | `const std::function<void(const modio::Response& response, const modio::Mod& mod)>&` | Function called once the process finished |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod | `ModioMod*` | Resulting [[ModioMod]] object |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| mod | `const modio::Mod&` | Resulting [[ModioMod]] object |
 
 ## Example
 
 ```c++
-void onModEdited(ModioResponse* response, ModioMod* mod)
+modio::ModHandler mod_handler;
+mod_handler.setLogoPath("ModExample/logo.png");
+mod_handler.setName("Update Example");
+mod_handler.setHomepage("http://www.updated.com");
+mod_handler.setSummary("Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples.");
+mod_handler.addTag("Easy");
+mod.editMod(requested_mod.id, mod_handler, [&](const modio::Response& response, const modio::Mod& mod)
 {
-  if(response->code == 200)
+  if(response.code == 200)
   {
     //Mod edited successfully
   }
-}
-
-[...]
-
-ModioModHandler* mod_handler = new ModioModHandler;
-modioInitModHandler(mod_handler);
-//Required fields
-modioSetLogoPath(mod_handler, (char*)"ModExample/logo.png");
-modioSetName(mod_handler, (char*)"Update Example");
-modioSetHomepage(mod_handler, (char*)"http://www.updated.com");
-modioSetSummary(mod_handler, (char*)"Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples.");
-modioAddTag(mod_handler, (char*)"Easy");
-//Optional fields
-modioSetPrice(mod_handler, 2.99);
-//setStock(mod_handler, 50);//The developer should allow mods to control mod supply and scarcity
-modioSetDescription(mod_handler, (char*)"This mod description was updated via the SDK examples. This mod description was updated via the SDK examples.");
-modioSetMetadata(mod_handler, (char*)"Optional updated metadata");
-//setNameid(mod_handler, "my-example-mod"); //Name id must be unique
-//setModfile(mod_handler, int modfile); //Modfile should exist
-
-modioEditMod(mod_id, mod_handler, &onModEdited);
+});
 ```
 
 # modioDeleteMod
 
 ```c++
-void modioDeleteMod(int mod_id, void (*callback)(ModioResponse* response, ModioMod* mod))
+void deleteMod(u32 mod_id, const std::function<void(const modio::Response& response, u32 mod_id)>& callback)
 ```
 
 API endpoint used: [Delete Mod](https://docs.mod.io/#delete-mod)
@@ -169,33 +142,29 @@ Deletes a mod profile.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `int` | Mod's unique identifier |
-| callback | `void (*callback)(ModioResponse* response, ModioMod* mod)` | Function called once the process finished |
+| mod_id | `u32` | Mod's unique identifier |
+| callback | `const std::function<void(const modio::Response& response, u32 mod_id)>&` | Function called once the process finished |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod | `ModioMod*` | Resulting [[ModioMod]] object |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| mod | `u32` | Deleted mod id |
 
 ## Example
 
 ```c++
-void onModDeleted(ModioResponse* response, ModioMod* mod)
+mod.deleteMod(requested_mod.id, [&](const modio::Response& response, u32 mod_id)
 {
-  if(response->code == 204)
+  if(response.code == 204)
   {
     //Mod deleted successfully
   }
-}
-
-[...]
-
-modioDeleteMod(mods_id, &onModDeleted);
+});
 ```
 
-# modioSetUserModVote
+# modioSetUserModVote TODO
 
 ```c++
 void modioSetUserModVote(int mod_id, bool vote_up, void (*callback)(ModioResponse* response, int mod_id))
