@@ -27,8 +27,6 @@ Uploads a file to a corresponding mod.
 ## Example:
 
 ```c++
-void onModfileAdded(ModioResponse* response, ModioModfile* modfile)
-{
 modio::ModfileHandler modfile_handler;
 modfile_handler.setModfilePath("ModExample/modfile/");
 modfile_handler.setModfileVersion("v1.1.0");
@@ -90,6 +88,7 @@ mod.editModfile(requested_mod.id, requested_mod.modfile.id, modfile_handler, [&]
 
 ```c++
 void modioInstallModfile(ModioModfile *modfile, char* destination_path, void (*callback)(ModioResponse* response, char* path))
+void installModfile(modio::Modfile modfile, const std::string& destination_path, const std::function<void(const modio::Response& response, const std::string& path)>& callback)
 ```
 
 Downloads and decompress a mod file into a provided directory.
@@ -98,37 +97,33 @@ Downloads and decompress a mod file into a provided directory.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile | `ModioModfile*` | [[ModioModfile]] object to be downloaded |
-| destination_path | `char*` | Directory where the modfile will be installed |
-| callback | `void (*callback)(ModioResponse* response, char* path)` | Function called once the process finished |
+| modfile | `modio::Modfile modfile` | [[ModioModfile]] object to be downloaded |
+| destination_path | `const std::string& destination_path` | Directory where the modfile will be installed |
+| callback | `const std::function<void(const modio::Response& response, const std::string& path)>&` | Function called once the process finished |
 
 ## Callback parameteres
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| path | `char*` | Path where the modfile was installed |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| path | `const std::string&` | Path where the modfile was installed |
 
 ## Examples
 
 ```c++
-void onModfileInstalled(ModioResponse* response, char* path)
+mod.installModfile(requested_mod.modfile, "mods_dir/modfile", [&](const modio::Response& response, const std::string& path)
 {
-  if(response->code == 200)
+  if(response.code == 200)
   {
     //Modfile successfully installed
   }
-}
-
-[...]
-
-modioInstallModfile(modfile, "mods_directory/example_mod/", &onModfileInstalled);
+});
 ```
 
 # modioGetModfileState
 
 ```c++
-int modioGetModfileState(int modfile_id)
+u32 getModfileState(u32 modfile_id)
 ```
 
 Returns the current state of the downloads.
@@ -137,7 +132,7 @@ Returns the current state of the downloads.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_id | int | Modfile unique identifier |
+| modfile_id | u32 | Modfile unique identifier |
 
 ## Possible modfile states
 
@@ -150,7 +145,7 @@ Returns the current state of the downloads.
 # modioGetModfileDownloadPercentage
 
 ```c++
-double modioGetModfileDownloadPercentage(int modfile_id)
+double getModfileDownloadPercentage(u32 modfile_id)
 ```
 
 Returns the current percentage of the modfile downloaded. Returns -1 if the modfile is not being currently downloaded.
@@ -159,4 +154,4 @@ Returns the current percentage of the modfile downloaded. Returns -1 if the modf
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_id | int | Modfile unique identifier |
+| modfile_id | u32 | Modfile unique identifier |
