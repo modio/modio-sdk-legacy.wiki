@@ -45,7 +45,7 @@ mod.emailRequest("example@mail.com", [&](const modio::Response& response, const 
 # emailExchange
 
 ```c++
-bool emailExchange(const std::string& security_code, const std::function<void(const modio::Response&)>& callback)
+void emailExchange(const std::string& security_code, const std::function<void(const modio::Response&)>& callback)
 ```
 
 API endpoint used: [Email Exchange](https://docs.mod.io/#step-2-exchanging-security-code-for-access-token)
@@ -56,29 +56,25 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| security_code | `char*` | 5-digit code sent to users via email when `emailRequest` was called |
-| callback | `void (*callback)(ModioResponse* response)` | Function called once the process finished |
+| security_code | `const std::string&` | 5-digit code sent to users via email when `emailRequest` was called |
+| callback | `const std::function<void(const modio::Response&)>&` | Function called once the process finished |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
 
 ## Example
 
 ```c++
-void onExchange(ModioResponse* response, char* message)
+mod.emailExchange("50AD4", [&](const modio::Response& response)
 {
-  if(response->code == 200)
+  if (response.code == 200)
   {
     //Email exchanged successfully
   }
-}
-
-[...]
-
-modioEmailExchange("50AD4",&onExchange);
+});
 ```
 
 ## isLoggedIn
@@ -86,7 +82,7 @@ modioEmailExchange("50AD4",&onExchange);
 Returns true if the user is logged in, otherwise returns false.
 
 ```c++
-bool modioIsLoggedIn()
+bool isLoggedIn()
 ```
 
 ## logout
@@ -94,5 +90,5 @@ bool modioIsLoggedIn()
 Logs out the user from mod.io.
 
 ```c++
-void modioLogout()
+void logout()
 ```
