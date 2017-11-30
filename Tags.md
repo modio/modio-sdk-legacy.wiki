@@ -1,7 +1,7 @@
 # modioGetTags
 
 ```c++
-void modioGetTags(int mod_id, void (*callback)(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size))
+void getTags(u32 mod_id, const std::function<void(const modio::Response& response, std::vector<modio::Tag> tags)>& callback)
 ```
 
 API endpoint used: [Get All Mod Tags](https://docs.mod.io/#get-all-mod-tags)
@@ -13,38 +13,32 @@ TODO: Apply filters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `int` | Mod's unique identifier |
-| callback | `void (*callback)(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished |
+| mod_id | `u32` | Mod's unique identifier |
+| callback | `const std::function<void(const modio::Response& response, std::vector<modio::Tag> tags)>&` | Function called once the process finished |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod_id | `int` | Mod's unique identifier |
-| tags_array | `ModioTag*` | Array containing the [[ModioTag]] objects returned |
-| tags_array_size | `int` | The number of tags returned |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| tags_array | `std::vector<modio::Tag> tags` | Vector containing the [[ModioTag]] objects returned |
 
 ## Example
 
 ```c++
-void onTagsGet(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size)
+mod.getTags(requested_mod.id, [&](const modio::Response& response, std::vector<modio::Tag> tags)
 {
-  if(response->code == 200)
+  if(response.code == 200)
   {
     //The tags can be browsed on the tags_array
   }
-}
-
-[...]
-
-modioGetTags(mod_id, &onTagsGet);
+});
 ```
 
 # modioAddTags
 
 ```c++
-void modioAddTags(int mod_id, char** tags_array, int tags_array_size, void (*callback)(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size))
+void addTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>& callback)
 ```
 
 API endpoint used: [Add Mod Tag](https://docs.mod.io/#add-mod-tag)
@@ -55,49 +49,37 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `int` | Mod's unique identifier |
-| tags_array | `char**` | Array containing the tags to be added |
-| tags_array_size | `int` | The number of tags to be added |
-| callback | `void (*callback)(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished |
+| mod_id | `u32` | Mod's unique identifier |
+| tags_array | `std::vector<std::string> tags` | Vector containing the tags to be added |
+| callback | `const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>&` | Function called once the process finished |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod_id | `int` | Mod's unique identifier |
-| tags_array | `ModioTag*` | Array containing the resulting [[ModioTag]] objects |
-| tags_array_size | `int` | The number of tags returned |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| mod_id | `u32` | Mod's unique identifier |
+| tags_array | `std::vector<modio::Tag>` | Vector containing the resulting [[ModioTag]] objects |
 
 ## Example
 
 ```c++
+std::vector<std::string> tags;
+tags.push_back("Easy");
 
-void onTagsAdded(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size)
+mod.addTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)
 {
-  if(response->code == 201)
+  if(response.code == 204)
   {
     //Tags successfully added
   }
-}
-
-[...]
-
-char** tags_array = new char*[2];
-for(int i=0; i<2; i++)
-  tags_array[i] = new char[50];
-strcpy(tags_array[0],"Map");
-strcpy(tags_array[1],"Medium");
-int tags_array_size = 2;
-
-modioAddTags(mod_id, tags_array, tags_array_size, &onTagsAdded);
-
+});
 ```
 
 # modioDeleteTags
 
 ```c++
-void modioDeleteTags(int mod_id, char** tags_array, int tags_array_size, void (*callback)(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size))
+void deleteTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>& callback)
 ```
 
 API endpoint used: [Delete Mod Tag](https://docs.mod.io/#delete-mod-tag)
@@ -108,39 +90,29 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `int` | Mod's unique identifier |
-| tags_array | `char**` | Array containing the tags to be deleted |
-| tags_array_size | `int` | The number of tags to be deleted |
-| callback | `void (*callback)(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished |
+| mod_id | `u32` | Mod's unique identifier |
+| tags_array | `std::vector<std::string>` | Vector containing the tags to be deleted |
+| callback | `const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>&` | Function called once the process finished |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod_id | `int` | Mod's unique identifier |
-| tags_array | `ModioTag*` | Array containing the resulting [[ModioTag]] objects |
-| tags_array_size | `int` | The number of tags returned |
+| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| mod_id | `u32` | Mod's unique identifier |
+| tags_array | `std::vector<modio::Tag> tags)>&` | Vector containing the resulting [[ModioTag]] objects |
 
 ## Example
 
 ```c++
-void onTagsDeleted(ModioResponse* response, int mod_id, ModioTag* tags_array, int tags_array_size)
+std::vector<std::string> tags;
+tags.push_back("Easy");
+
+mod.deleteTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)
 {
-  if(response->code == 204)
+  if(response.code == 204)
   {
     //Tags successfully deleted
   }
-}
-
-[...]
-
-char** tags_array = new char*[2];
-for(int i=0; i<2; i++)
-  tags_array[i] = new char[50];
-strcpy(tags_array[0],"Map");
-strcpy(tags_array[1],"Medium");
-int tags_array_size = 2;
-
-modioDeleteTags(global_mod->id, tags_array, tags_array_size, &onTagsDeleted);
+});
 ```
