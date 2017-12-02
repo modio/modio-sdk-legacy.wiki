@@ -1,6 +1,4 @@
-# Authentication Functions
-
-## modioEmailRequest
+# modioEmailRequest
 
 ```c++
 void modioEmailRequest(void* object, char* email, void (*callback)(void* object, ModioResponse response, char* message));
@@ -8,14 +6,14 @@ void modioEmailRequest(void* object, char* email, void (*callback)(void* object,
 
 Wrapped by: [[User Authentication#emailrequest]]
 
-## modioEmailExchange
+# modioEmailExchange
 
 ```c++
 void modioEmailExchange(void* object, char* security_code, void (*callback)(void* object, ModioResponse response));
 ```
 Wrapped by: [[User Authentication#emailexchange]]
 
-## modioIsLoggedIn
+# modioIsLoggedIn
 
 ```c++
 bool modioIsLoggedIn();
@@ -23,7 +21,7 @@ bool modioIsLoggedIn();
 
 Wrapped by: [[User Authentication#isloggedin]]
 
-## modioLogout
+# modioLogout
 
 ```c++
 void modioLogout();
