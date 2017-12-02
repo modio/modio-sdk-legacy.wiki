@@ -36,4 +36,4 @@ The ModioModfile structure is returned by the [[Modfiles]] and [[Mods]] function
 | virustotal_hash | `std::string` | VirusTotal proprietary hash |
 | changelog | `std::string` | List of all changes in this file release |
 | download_url | `std::string` | Link to download the file from the mod.io CDN |
-| filehash | `modio::Filehash` | [[Filehas]] object |
+| filehash | `modio::Filehash` | [[Filehash]] object |
