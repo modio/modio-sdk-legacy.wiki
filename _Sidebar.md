@@ -9,10 +9,10 @@
   * [[Modfiles]]
   * [[Images]]
   * [[Tags]]
-* [[ModioFilter]]
 * Handlers
-  * [[ModioModfileHandler]]
-  * [[ModioModHandler]]
+  * [[FilterHandler]]
+  * [[ModfileHandler]]
+  * [[ModHandler]]
 * Data Structures
   * [[Response]]
   * [[Mod]]
@@ -43,4 +43,8 @@
     * [[ModioUser]]
     * [[ModioImage]]
     * [[ModioRatings]]
+  * Handlers
+    * [[ModioFilterHandler]]
+    * [[ModioModfileHandler]]
+    * [[ModioModHandler]]
 * [[Building]]
