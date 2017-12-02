@@ -7,7 +7,6 @@ void getTags(u32 mod_id, const std::function<void(const modio::Response& respons
 API endpoint used: [Get All Mod Tags](https://docs.mod.io/#get-all-mod-tags)
 
 Returns all the tags corresponding a mod.
-TODO: Apply filters
 
 ## Function parameters
 
