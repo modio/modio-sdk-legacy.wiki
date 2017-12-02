@@ -26,4 +26,7 @@
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
+* C Compatibility
+  * Methods
+    * [[User Authentication (C compatible)]]
 * [[Building]]
