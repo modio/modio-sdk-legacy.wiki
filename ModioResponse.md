@@ -1,3 +1,5 @@
+**Wrapped by:** modio::[[Response]] class
+
 ```c++
 struct ModioResponse
 {
@@ -9,5 +11,5 @@ struct ModioResponse
   int result_count;
 };
 ```
-Wrapped by: [[Error]]
-See also: [[ModioError]]
+
+**See also:** [[ModioError]]
