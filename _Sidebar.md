@@ -29,4 +29,8 @@
 * C Compatibility
   * Methods
     * [[User Authentication (C compatible)]]
+    * [[Media (C compatible)]]
+    * [[Modfile (C compatible)]]
+    * [[Mod (C compatible)]]
+    * [[Tag (C compatible)]]
 * [[Building]]
