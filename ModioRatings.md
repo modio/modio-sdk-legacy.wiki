@@ -1,13 +1,15 @@
 ```c++
-struct ModioRatings
+class Ratings
 {
-  int total;
-  int positive;
-  int negative;
-  double weighted;
-  int percentage;
-  int stars;
-  char* text;
+public:
+  u32 total_ratings;
+  u32 positive_ratings;
+  u32 negative_ratings;
+  u32 percentage_positive;
+  double weighted_aggregate;
+  std::string display_text;
+
+  void initialize(ModioRatings ratings);
 };
 ```
 
@@ -17,10 +19,9 @@ The ModioMod structure is returned by the [[Mods]] functions. They represent mod
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| total | int | Total ratings
-| positive | int | Positive ratings |
-| negative | int | Negative ratings |
-| weighted | float | Weighted ratings |
-| percentage | int | Rating percentage |
-| stars | int | Rating stars |
-| text | char* | Text representation of the rating total |
+| total_ratings | `u32` | Number of times the item has been rated |
+| positive_ratings | `u32` | Number of positive ratings |
+| negative_ratings | `u32` | Number of negative ratings |
+| percentage_positive | `u32` | Rating percentage score |
+| weighted_aggregate | `double` | The overall rating of the item |
+| display_text | `std::string` | Text representation of the rating total |
