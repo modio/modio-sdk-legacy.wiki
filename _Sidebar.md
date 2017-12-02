@@ -7,7 +7,7 @@
   * [[User Authentication]]
   * [[Mods]]
   * [[Modfiles]]
-  * [[Media]]
+  * [[Images]]
   * [[Tags]]
 * [[ModioFilter]]
 * Handlers
