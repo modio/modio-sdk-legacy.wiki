@@ -4,14 +4,65 @@
 void modioEmailRequest(void* object, char* email, void (*callback)(void* object, ModioResponse response, char* message));
 ```
 
-Wrapped by: [[User Authentication#emailrequest]]
+API endpoint used: [Email Request](https://docs.mod.io/#step-1-requesting-a-security-code)
+
+C++ wrapper: [[User Authentication#emailrequest]]
+
+Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| email    | `char*` | User's email. |
+| callback | `void (*callback)(void* object, ModioResponse response, char* message)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| message  | `char*` | Message string returned from mod.io. |
+
+## Example
+
+```c++
+TODO
+```
 
 # modioEmailExchange
 
 ```c++
 void modioEmailExchange(void* object, char* security_code, void (*callback)(void* object, ModioResponse response));
 ```
-Wrapped by: [[User Authentication#emailexchange]]
+
+API endpoint used: [Email Exchange](https://docs.mod.io/#step-2-exchanging-security-code-for-access-token)
+
+C++ wrapper: [[User Authentication#emailexchange]]
+
+Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object        | `void*` | Context parameter. |
+| security_code | `char*` | 5-digit code sent to users via email when `emailRequest` was called. |
+| callback      | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status |
+
+## Example
+
+```c++
+TODO
+```
 
 # modioIsLoggedIn
 
@@ -19,12 +70,15 @@ Wrapped by: [[User Authentication#emailexchange]]
 bool modioIsLoggedIn();
 ```
 
-Wrapped by: [[User Authentication#isloggedin]]
+C++ wrapper: [[User Authentication#isloggedin]]
+
+Returns true if the user is logged in, otherwise returns false.
 
 # modioLogout
 
 ```c++
 void modioLogout();
 ```
+C++ wrapper: [[User Authentication#logout]]
 
-Wrapped by: [[User Authentication#logout]]
+Logs out the user from mod.io.
