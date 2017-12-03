@@ -1,10 +1,14 @@
+API schema: [Error Object](https://docs.mod.io/#error-object)
+
+C++ wrapper: [[Error]]
+
 ```c++
 struct ModioError
 {
-  int code;
+  u32 code;
   char* message;
   char** errors_array;
-  int errors_array_size;
+  u32 errors_array_size;
 };
 ```
 
@@ -12,7 +16,7 @@ The ModioError object is part of the [[ModioResponse]] object returned on every 
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| code | `int` | Http response code returned by mod.io. See [[Response Codes]] |
+| code | `u32` | Http response code returned by mod.io. See [[Response Codes]] |
 | message | `char*` | General error message |
 | errors_array_size | `char**` | Error details |
-| errors_array_size | `int` | Error array size |
+| errors_array_size | `u32` | Error array size |
