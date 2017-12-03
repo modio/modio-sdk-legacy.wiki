@@ -1,3 +1,7 @@
+API schema: [Mod Tag Object](https://docs.mod.io/#mod-tag-object)
+
+C++ wrapper: [[Tag]]
+
 ```c++
 struct ModioTag
 {
@@ -5,8 +9,6 @@ struct ModioTag
   char* name;
 };
 ```
-
-API schema: [Mod Tag Object](https://docs.mod.io/#mod-tag-object)
 
 The ModioTag object is returned by the [[Mods]] and [[Tags]] functions. They represent tags corresponding to the mods.
 
