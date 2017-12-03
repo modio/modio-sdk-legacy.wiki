@@ -6,13 +6,13 @@ void getMods(modio::Filter& filter, const std::function<void(const modio::Respon
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
 
-Browse mods on mod.io, can be filtered using the [[ModioFilter]] handle.
+Browse mods on mod.io, can be filtered using the [[FilterHandler]] handle.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter  | `modio::Filter& filter` | [[ModioFilter]] object to be customized |
+| filter  | `modio::Filter& filter` | [[FilterHandler]] object to be customized |
 | callback | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>&` | Function called once the process finished |
 
 ## Callback parameters
