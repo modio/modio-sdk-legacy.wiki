@@ -1,10 +1,8 @@
 ```c++
 struct ModioTag
 {
-  int game;
-  int mod;
-  int date;
-  char* tag;
+  u32 date_added;
+  char* name;
 };
 ```
 
@@ -14,7 +12,5 @@ The ModioTag object is returned by the [[Mods]] and [[Tags]] functions. They rep
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| game |  | TODO remove this |
-| mod |  | TODO remove this |
-| date | `int` | Unix timestamp of when tag was applied |
-| tag | `char*` | The contents of the tag |
+| date_added | `u32` | Unix timestamp of when tag was applied |
+| name | `char*` | The contents of the tag |
