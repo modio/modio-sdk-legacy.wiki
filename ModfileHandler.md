@@ -5,7 +5,7 @@ Object needed to create and update [[Modfiles]].
 ## ModfileHandler::ModfileHandler()
 
 ```c++
-ModfileHandler()
+ModfileHandler::ModfileHandler()
 ```
 
 ModfileHandler constructor.
@@ -50,7 +50,7 @@ void ModfileHandler::setModfileActive(bool active)
 | ---- | ---- | ----------- |
 | active | `bool` | Indicates if the file is accessible to public |
 
-## modioDeleteModfileHandler
+## ModfileHandler::deleteModfileHandler
 
 ```c++
 void ModfileHandler::deleteModfileHandler(ModioModfileHandler* modfile_handler)
