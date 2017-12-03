@@ -2,7 +2,7 @@ Object needed to create and update [[Mods]].
 
 # Functions
 
-## ModHandler::ModHandler()
+## ModHandler::ModHandler
 
 ```c++
 ModHandler::ModHandler()
