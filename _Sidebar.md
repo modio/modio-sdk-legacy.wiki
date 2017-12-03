@@ -34,6 +34,10 @@
     * [[Modfiles (C compatible)]]
     * [[Mods (C compatible)]]
     * [[Tags (C compatible)]]
+  * Handlers
+    * [[ModioFilterHandler]]
+    * [[ModioModfileHandler]]
+    * [[ModioModHandler]]
   * Data Structures
     * [[ModioResponse]]
     * [[ModioMod]]
@@ -44,8 +48,4 @@
     * [[ModioUser]]
     * [[ModioImage]]
     * [[ModioRatings]]
-  * Handlers
-    * [[ModioFilterHandler]]
-    * [[ModioModfileHandler]]
-    * [[ModioModHandler]]
 * [[Building]]
