@@ -1,3 +1,7 @@
+API schema: [Mod Object](https://docs.mod.io/#mod-object)
+
+C++ Wrapper: [[Mod]]
+
 ```c++
 struct ModioMod
 {
@@ -22,8 +26,6 @@ struct ModioMod
   int tags_array_size;
 };
 ```
-
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
 
 The ModioMod structure is returned by the [[Mod (C compatible)]] functions. They represent mods created by the mod.io users.
 
