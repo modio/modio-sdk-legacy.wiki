@@ -17,9 +17,9 @@ The ModioResponse object is a struct containing the response code, errors and cu
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | code | `u32` | Http code returned by mod.io. |
-| cursor_id | `u32` | Cursor id supplied via the [[FilterHandler]]. Defaults to -1 in case it was not supplied. See the [API cursor documentation](https://docs.mod.io/#cursor)  |
-| prev_id | `u32` | Previous cursor id supplied via the [[FilterHandler]]. Defaults to -1 in case it was not supplied. See the [API prev cursor documentation](https://docs.mod.io/#prev-cursors-only) |
-| next_id | `u32` | Next cursor id to be supplied based on the current cursor supplied via the [[FilterHandler]]. Defaults to -1 in case a cursor was not was not supplied. See the [API cursor documentation](https://docs.mod.io/#cursor) |
+| cursor_id | `u32` | Cursor id supplied via the [[ModioFilterHandler]]. Defaults to -1 in case it was not supplied. See the [API cursor documentation](https://docs.mod.io/#cursor)  |
+| prev_id | `u32` | Previous cursor id supplied via the [[ModioFilterHandler]]. Defaults to -1 in case it was not supplied. See the [API prev cursor documentation](https://docs.mod.io/#prev-cursors-only) |
+| next_id | `u32` | Next cursor id to be supplied based on the current cursor supplied via the [[ModioFilterHandler]]. Defaults to -1 in case a cursor was not was not supplied. See the [API cursor documentation](https://docs.mod.io/#cursor) |
 | result_count | `u32` | The number of results returned. |
 | error | `ModioError error` | [[ModioError]] object containing the errors description in case  |
 
