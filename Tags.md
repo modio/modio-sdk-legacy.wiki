@@ -12,15 +12,15 @@ Returns all the tags corresponding a mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `u32` | Mod's unique identifier |
-| callback | `const std::function<void(const modio::Response& response, std::vector<modio::Tag> tags)>&` | Function called once the process finished |
+| mod_id   | `u32` | Mod's unique identifier. |
+| callback | `const std::function<void(const modio::Response& response, std::vector<modio::Tag> tags)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
-| tags_array | `std::vector<modio::Tag> tags` | Vector containing the [[ModioTag]] objects returned |
+| response   | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status. |
+| tags_array | `std::vector<modio::Tag> tags` | Vector containing the [[ModioTag]] objects returned. |
 
 ## Example
 
@@ -48,17 +48,17 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `u32` | Mod's unique identifier |
-| tags_array | `std::vector<std::string> tags` | Vector containing the tags to be added |
-| callback | `const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>&` | Function called once the process finished |
+| mod_id     | `u32` | Mod's unique identifier. |
+| tags_array | `std::vector<std::string> tags` | Vector containing the tags to be added. |
+| callback   | `const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
-| mod_id | `u32` | Mod's unique identifier |
-| tags_array | `std::vector<modio::Tag>` | Vector containing the resulting [[ModioTag]] objects |
+| response   | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status. |
+| mod_id     | `u32` | Mod's unique identifier. |
+| tags_array | `std::vector<modio::Tag>` | Vector containing the resulting [[ModioTag]] objects. |
 
 ## Example
 
@@ -89,17 +89,17 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `u32` | Mod's unique identifier |
-| tags_array | `std::vector<std::string>` | Vector containing the tags to be deleted |
-| callback | `const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>&` | Function called once the process finished |
+| mod_id     | `u32` | Mod's unique identifier. |
+| tags_array | `std::vector<std::string>` | Vector containing the tags to be deleted. |
+| callback   | `const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
-| mod_id | `u32` | Mod's unique identifier |
-| tags_array | `std::vector<modio::Tag> tags)>&` | Vector containing the resulting [[ModioTag]] objects |
+| response   | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status. |
+| mod_id     | `u32` | Mod's unique identifier. |
+| tags_array | `std::vector<modio::Tag> tags)>&` | Vector containing the resulting [[ModioTag]] objects. |
 
 ## Example
 
