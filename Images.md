@@ -10,16 +10,16 @@ Downloads an image to a desired path given the image url.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| image_url | `char*` | Image url |
-| path | `char*` | Path where the image will be downloaded |
-| callback | `void (*callback)(ModioResponse* response, char* path)` | Function called once the process finished |
+| image_url | `char*` | Image url. |
+| path      | `char*` | Path where the image will be downloaded. |
+| callback  | `void (*callback)(ModioResponse* response, char* path)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| path | `char*` | Path where the image was downloaded |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status. |
+| path     | `char*` | Path where the image was downloaded. |
 
 ## Example
 
@@ -51,16 +51,16 @@ Uploads a new logo image to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `int` | Mod's unique identifier |
-| path | `char*` | Image's local path to be uploaded |
-| callback | `void (*callback)(ModioResponse* response, int mod_id)` | Function called once the process finished |
+| mod_id   | `int` | Mod's unique identifier. |
+| path     | `char*` | Image's local path to be uploaded. |
+| callback | `void (*callback)(ModioResponse* response, int mod_id)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status |
-| mod_id | `int` | Mod's unique identifier |
+| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status. |
+| mod_id   | `int` | Mod's unique identifier. |
 
 ## Example
 
