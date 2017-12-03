@@ -2,8 +2,8 @@
 
 * [[Home]]
 * [[Getting Started]]
-* [[Initialization and Shutdown]]
 * SDK Methods
+  * [[Initialization]]
   * [[User Authentication]]
   * [[Mods]]
   * [[Modfiles]]
@@ -28,6 +28,7 @@
   * [[Logs]]
 * C Compatibility
   * Methods
+    * [[Initialization and Shutdown (C compatible)]]
     * [[User Authentication (C compatible)]]
     * [[Images (C compatible)]]
     * [[Modfiles (C compatible)]]
