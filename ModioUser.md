@@ -1,24 +1,29 @@
+API schema: [User Object](https://docs.mod.io/#user-object)
+
+C++ wrapper: [[User]]
+
 ```c++
 struct ModioUser
 {
-  int id;
+  u32 id;
+  long date_online;
   char* username;
-  int online;
-  ModioImage* avatar;
+  char* name_id;
   char* timezone;
   char* language;
+  char* profile_url;
+  ModioImage avatar;
 };
 ```
 
-API schema: [User Object](https://docs.mod.io/#user-object)
-
-The ModioUser object represent mod.io users associated with [[Mods]].
+The ModioUser object represent mod.io users associated with Games and Mods.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id | `int` | Unique user identifier |
+| id | `u32` | Unique user identifier |
+| date_online | `long` | Last online date time |
 | username | `char*` | Non-unique username of the user |
-| online | `int` | Last online date time |
-| avatar | `ModioImage*` | [[ModioImage]] object containing avatar data |
+| name_id | `char*` | 	Unique nameid of user which forms end of their profile URL |
 | timezone | `char*` | The Timezone of the user, shown in {Country}/{City} format |
 | language | `char` | The users language preference, limited to two characters |
+| avatar | `ModioImage` | [[ModioImage]] object containing avatar data |
