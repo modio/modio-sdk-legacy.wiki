@@ -46,12 +46,15 @@ Add the provided `include/` directory to your compiler's include path.
 
 That's it! You should be able to use the mod.io SDK on your project.
 
-    #include <ModioSDK.h>
-    int main()
-    {
-      modioInit(/*your game id*/7, "YOUR-API-KEY");
-      return 0;
-    }
+```c++
+#include "ModIOInstance.h"
+
+int main()
+{
+  modio::Instance modio_instance(7, "e91c01b8882f4affeddd56c96111977b");
+  return 0;
+}
+```
 
 # Compliation Examples
 
