@@ -30,9 +30,9 @@
   * Methods
     * [[User Authentication (C compatible)]]
     * [[Media (C compatible)]]
-    * [[Modfile (C compatible)]]
-    * [[Mod (C compatible)]]
-    * [[Tag (C compatible)]]
+    * [[Modfiles (C compatible)]]
+    * [[Mods (C compatible)]]
+    * [[Tags (C compatible)]]
   * Data Structures
     * [[ModioResponse]]
     * [[ModioMod]]
