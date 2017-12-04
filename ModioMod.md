@@ -47,6 +47,6 @@ The ModioMod structure is returned by the [[Mod (C compatible)]] functions. They
 | submitted_by | `ModioUser*` | [[ModioUser]] object containing user data |
 | media | `ModioMedia*` | [[ModioMedia]] object containing media data |
 | modfile | `ModioModfile*` | [[ModioModfile]] object containing file data |
-| ratings | `ModioRatings*` | [[ModioRatings]] object containing rating data |
+| ratings | `ModioRatingSummary*` | [[ModioRatingSummary]] object containing rating data |
 | tags_array | `ModioTag*` | [[ModioTag]] object containing tags data |
 | tags_array_size | `u32` | Size of the tags_array |
