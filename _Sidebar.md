@@ -49,4 +49,5 @@
     * [[ModioUser]]
     * [[ModioImage]]
     * [[ModioRatings]]
+    * [[ModioFilehash]]
 * [[Building]]
