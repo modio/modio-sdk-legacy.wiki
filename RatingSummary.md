@@ -1,5 +1,5 @@
 ```c++
-class Ratings
+class RatingSummary
 {
 public:
   u32 total_ratings;
