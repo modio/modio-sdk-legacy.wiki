@@ -18,7 +18,7 @@ public:
   User submitted_by;
   Media media;
   Modfile modfile;
-  Ratings ratings;
+  RatingSummary rating_summary;
   std::vector<Tag> tags;
 };
 ```
@@ -41,9 +41,9 @@ The ModioMod structure is returned by the [[Mods]] functions. They represent mod
 | description | `std::string` | Description of the mod |
 | metadata_blob | `std::string` | Metadata for the mod |
 | profile_url | `std::string` | Official website url for the mod |
-| logo | `ModioImage*` | [[Image]] object containing logo data |
-| submitted_by | `ModioUser*` | [[User]] object containing user data |
-| media | `ModioMedia*` | [[Media]] object containing media data |
-| modfile | `ModioModfile*` | [[Modfile]] object containing file data |
-| ratings | `ModioRatings*` | [[Ratings]] object containing rating data |
+| logo | `Image` | [[Image]] object containing logo data |
+| submitted_by | `User` | [[User]] object containing user data |
+| media | `Media` | [[Media]] object containing media data |
+| modfile | `Modfile` | [[Modfile]] object containing file data |
+| rating_summary | `RatingSummary` | [[RatingSummary]] object containing rating data |
 | tags | `std::vector<Tag>` | [[Tag]] object containing tags data |
