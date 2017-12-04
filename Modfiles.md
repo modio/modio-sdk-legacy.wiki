@@ -55,7 +55,7 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id     | `u32` | Mod's uinique identifier. |
+| mod_id     | `u32` | Mod's unique identifier. |
 | modfile_id | `u32` | Modfile's unique identifier. |
 | modfile_handler | `modio::ModfileHandler&` | [[ModioModfileHandler]] object containing the data that will be edited. |
 | callback   | `const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>&` | Function called once the process finished. |
@@ -66,7 +66,6 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 | ---- | ---- | ----------- |
 | response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status. |
 | modfile  | `const modio::Modfile&` | Resulting [[ModioModfile]] object. |
-
 
 ## Example
 
@@ -87,7 +86,6 @@ mod.editModfile(requested_mod.id, requested_mod.modfile.id, modfile_handler, [&]
 # modioInstallModfile
 
 ```c++
-void modioInstallModfile(ModioModfile *modfile, char* destination_path, void (*callback)(ModioResponse* response, char* path))
 void installModfile(modio::Modfile modfile, const std::string& destination_path, const std::function<void(const modio::Response& response, const std::string& path)>& callback)
 ```
 
