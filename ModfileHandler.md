@@ -1,8 +1,6 @@
 Object needed to create and update [[Modfiles]].
 
-# Functions
-
-## ModfileHandler::ModfileHandler()
+# ModfileHandler
 
 ```c++
 ModfileHandler::ModfileHandler()
@@ -10,7 +8,7 @@ ModfileHandler::ModfileHandler()
 
 ModfileHandler constructor.
 
-## setModfilePath
+# setModfilePath
 
 ```c++
 void ModfileHandler::setModfilePath(char* path)
@@ -20,7 +18,7 @@ void ModfileHandler::setModfilePath(char* path)
 | ---- | ---- | ----------- |
 | path | `char*` | Local modfile path |
 
-## ModfileHandler::setModfileVersion
+# setModfileVersion
 
 ```c++
 void ModfileHandler::setModfileVersion(char* version)
@@ -30,7 +28,7 @@ void ModfileHandler::setModfileVersion(char* version)
 | ---- | ---- | ----------- |
 | version | `char*` | The release version this file represents |
 
-## ModfileHandler::setModfileChangelog
+# setModfileChangelog
 
 ```c++
 void ModfileHandler::setModfileChangelog(char* changelog)
@@ -40,7 +38,7 @@ void ModfileHandler::setModfileChangelog(char* changelog)
 | ---- | ---- | ----------- |
 | changelog | `char*` | List of all changes in this file release |
 
-## ModfileHandler::setModfileActive
+# setModfileActive
 
 ```c++
 void ModfileHandler::setModfileActive(bool active)
@@ -49,9 +47,3 @@ void ModfileHandler::setModfileActive(bool active)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | active | `bool` | Indicates if the file is accessible to public |
-
-## ModfileHandler::deleteModfileHandler
-
-```c++
-void ModfileHandler::deleteModfileHandler(ModioModfileHandler* modfile_handler)
-```
