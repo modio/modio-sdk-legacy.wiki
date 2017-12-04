@@ -1,9 +1,9 @@
 API schema: [Mod Object](https://docs.mod.io/#mod-object)
 
-C++ wrapper: [[Ratings]]
+C++ wrapper: [[RatingSummary]]
 
 ```c++
-struct ModioRatings
+struct ModioRatingSummary
 {
   u32 total_ratings;
   u32 positive_ratings;
