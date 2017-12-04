@@ -27,7 +27,7 @@ struct ModioMod
 };
 ```
 
-The ModioMod structure is returned by the [[Mod (C compatible)]] functions. They represent mods created by the mod.io users.
+The ModioMod structure is returned by the [[Mods (C compatible)]] functions. They represent mods created by the mod.io users.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
