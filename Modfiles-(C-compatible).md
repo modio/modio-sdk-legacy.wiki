@@ -5,7 +5,36 @@ void modioAddModfile(void* object, int mod_id, ModioModfileHandler* modfile_hand
 (void* object, ModioResponse response, const ModioModfile& modfile));
 ```
 
-Wrapped by: [[Modfiles#modioaddmodfile]]
+C++ wrapper: [[Modfiles#modioaddmodfile]]
+
+API endpoint used: [Add Mod File](https://docs.mod.io/#add-mod-file)
+
+Uploads a file to a corresponding mod.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object          | `void*` | Context parameter. |
+| mod_id          | `int` | Mod's unique identifier. |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be added. |
+| callback        | `void (*callback)
+(void* object, ModioResponse response, const ModioModfile& modfile)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| modfile  | `const modio::Modfile&` | Resulting [[ModioModfile]] object.  |
+
+
+## Example:
+
+```c++
+TODO
+```
 
 # modioEditModfile
 
@@ -13,7 +42,35 @@ Wrapped by: [[Modfiles#modioaddmodfile]]
 void modioEditModfile(void* object, int mod_id, int modfile_id, ModioModfileHandler* modfile_handler, void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile));
 ```
 
-Wrapped by: [[Modfiles#modioeditmodfile]]
+C++ wrapper: [[Modfiles#modioeditmodfile]]
+
+API endpoint used: [Edit Mod File](https://docs.mod.io/#edit-mod-file)
+
+Updates the details of a corresponding modfile. Only the `changelog` and `active` fields are editable. If you want to update another field, you should [add a new modfile](#modioaddmodfile) instead.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object          | `void*` | Mod's unique identifier. |
+| mod_id          | `int` | Mod's unique identifier. |
+| modfile_id      | `int` | Modfile's unique identifier. |
+| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be edited. |
+| callback   | `void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Mod's unique identifier. |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| modfile  | `const ModioModfile&` | Resulting [[ModioModfile]] object. |
+
+## Example
+
+```c++
+TODO
+```
 
 # modioInstallModfile
 
@@ -21,7 +78,33 @@ Wrapped by: [[Modfiles#modioeditmodfile]]
 void modioInstallModfile(void* object, u32 modfile_id, char* modfile_download, char* destination_path, void (*callback)(void* object, ModioResponse response, char* path));
 ```
 
-Wrapped by: [[Modfiles#modioinstallmodfile]]
+C++ wrapper: [[Modfiles#modioinstallmodfile]]
+
+Downloads and decompress a mod file into a provided directory.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object           | `void*` | Context parameter. |
+| modfile_id       | `int` | [[ModioModfile]] object id. |
+| modfile_download | `char*` | Modfile download url. |
+| destination_path | `char*` | Directory where the modfile will be installed. |
+| callback         | `void (*callback)(void* object, ModioResponse response, char* path)` | Function called once the process finished. |
+
+## Callback parameteres
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| path     | `char*` | Path where the modfile was installed. |
+
+## Examples
+
+```c++
+TODO
+```
 
 # modioGetModfileState
 
@@ -29,7 +112,23 @@ Wrapped by: [[Modfiles#modioinstallmodfile]]
 int modioGetModfileState(int modfile_id);
 ```
 
-Wrapped by: [[Modfiles#modiogetmodfilestate]]
+C++ wrapper: [[Modfiles#modiogetmodfilestate]]
+
+Returns the current state of the downloads.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modfile_id | int | Modfile unique identifier. |
+
+## Possible modfile states
+
+| Name | Value | Description |
+| ---- | ---- | ----------- |
+| `MODIO_MODFILE_NOT_INSTALLED` | 0 | The modfile is not installed. |
+| `MODIO_MODFILE_INSTALLED`     | 1 | The modfile is installed. |
+| `MODIO_MODFILE_INSTALLING`    | 2 | The modfile is being installed. |
 
 # modioGetModfileDownloadPercentage
 
@@ -37,4 +136,12 @@ Wrapped by: [[Modfiles#modiogetmodfilestate]]
 double modioGetModfileDownloadPercentage(int modfile_id);
 ```
 
-Wrapped by: [[Modfiles#modiogetmodfiledownloadpercentage]]
+C++ wrapper: [[Modfiles#modiogetmodfiledownloadpercentage]]
+
+Returns the current percentage of the modfile downloaded. Returns -1 if the modfile is not being currently downloaded.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modfile_id | u32 | Modfile unique identifier. |
