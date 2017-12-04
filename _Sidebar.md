@@ -23,6 +23,7 @@
   * [[User]]
   * [[Image]]
   * [[Ratings]]
+  * [[Filehash]]
 * Debugging
   * [[Response Codes]]
   * [[Logs]]
