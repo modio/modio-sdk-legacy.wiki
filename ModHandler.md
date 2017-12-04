@@ -1,8 +1,6 @@
 Object needed to create and update [[Mods]].
 
-# Functions
-
-## ModHandler::ModHandler
+# ModHandler
 
 ```c++
 ModHandler::ModHandler()
@@ -10,7 +8,7 @@ ModHandler::ModHandler()
 
 ModHandler constructor.
 
-## ModHandler::setLogoPath
+# setLogoPath
 
 ```c++
 void ModHandler::setLogoPath(char* logo_path)
@@ -20,7 +18,7 @@ void ModHandler::setLogoPath(char* logo_path)
 | ---- | ---- | ----------- |
 | logo_path | `char*` | Logo local path |
 
-## ModHandler::setName
+# setName
 
 ```c++
 void ModHandler::setName(char* name)
@@ -30,17 +28,17 @@ void ModHandler::setName(char* name)
 | ---- | ---- | ----------- |
 | name | `char*` | Name of the mod |
 
-## ModHandler::setHomepage
+# setHomepage
 
 ```c++
-void modioSetHomepage(char* homepage)
+void ModHandler::modioSetHomepage(char* homepage)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | homepage | `char*` | Mod homepage URL |
 
-## ModHandler::setSummary
+# setSummary
 
 ```c++
 void ModHandler::setSummary(char* summary)
@@ -50,7 +48,7 @@ void ModHandler::setSummary(char* summary)
 | ---- | ---- | ----------- |
 | summary | `char*` | Brief summary of the mod |
 
-## modioSetPrice
+# modioSetPrice
 
 ```c++
 void ModHandler::setPrice(double price)
@@ -60,27 +58,27 @@ void ModHandler::setPrice(double price)
 | ---- | ---- | ----------- |
 | price | `double` | Sale price if applicable, in USD |
 
-## ModHandler::setStock
+# setStock
 
 ```c++
-void modioSetStock(int stock)
+void ModHandler::modioSetStock(int stock)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | stock | `int` | Artificially limit the amount of times the mod can be purchased |
 
-## ModHandler::setDescription
+# setDescription
 
 ```c++
-void modioSetDescription(char* description)
+void ModHandler::modioSetDescription(char* description)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | description | `char*` | Description of the mod |
 
-## ModHandler::setMetadata
+# setMetadata
 
 ```c++
 void ModHandler::setMetadata(char* metadata)
@@ -90,30 +88,30 @@ void ModHandler::setMetadata(char* metadata)
 | ---- | ---- | ----------- |
 | metadata | `char*` | Metadata for the mod |
 
-## ModHandler::setNameid
+# setNameid
 
 ```c++
-void modioSetNameid(char* nameid)
+void ModHandler::modioSetNameid(char* nameid)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | nameid | `char*` | Unique SEO-friendly mod uri |
 
-## ModHandler::setModfile
+# setModfile
 
 ```c++
-void modioSetModfile(int modfile)
+void ModHandler::modioSetModfile(int modfile)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile | `int` | Modfile unique identifier |
 
-## ModHandler::addTag
+# addTag
 
 ```c++
-void modioAddTag(char* tag)
+void ModHandler::modioAddTag(char* tag)
 ```
 
 | Name | Type | Description |
