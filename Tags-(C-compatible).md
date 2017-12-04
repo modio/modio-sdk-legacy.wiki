@@ -6,6 +6,34 @@ void modioGetTags(void* object, int mod_id, void (*callback)(void* object, Modio
 
 Wrapped by: [[Tags#modiogettags]]
 
+API endpoint used: [Get All Mod Tags](https://docs.mod.io/#get-all-mod-tags)
+
+Returns all the tags corresponding a mod.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context paramter. |
+| mod_id   | `int` | Mod's unique identifier. |
+| callback | `void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object          | `void*` | Context paramter. |
+| response        | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| mod_id          | `int` | Mod's unique identifier. |
+| tags_array      | `ModioTag*` | Array containing the [[ModioTag]] objects returned. |
+| tags_array_size | `int` | Tags array size. |
+
+## Example
+
+```c++
+TODO
+```
+
 # modioAddTags
 
 ```c++
@@ -14,6 +42,36 @@ void modioAddTags(void* object, int mod_id, char** tags_array, int tags_array_si
 
 Wrapped by: [[Tags#modioaddtags]]
 
+API endpoint used: [Add Mod Tag](https://docs.mod.io/#add-mod-tag)
+
+Adds one or more tags to a mod. Tags are supplied as a char* array.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object     | `void*` | Context paramter. |
+| mod_id     | `int` | Mod's unique identifier. |
+| tags_array | `char**` | Array containing the tags to be added. |
+| tags_array_size | `int` | Tags array size. |
+| callback   | `void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object     | `void*` | Context paramter. |
+| response   | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| mod_id     | `int` | Mod's unique identifier. |
+| tags_array      | `ModioTag*` | Array containing the resulting [[ModioTag]] objects. |
+| tags_array_size | `int` | Tags array size. |
+
+## Example
+
+```c++
+TODO
+```
+
 # modioDeleteTags
 
 ```c++
@@ -21,3 +79,33 @@ void modioDeleteTags(void* object, int mod_id, char** tags_array, int tags_array
 ```
 
 Wrapped by: [[Tags#modiodeletetags]]
+
+API endpoint used: [Delete Mod Tag](https://docs.mod.io/#delete-mod-tag)
+
+Deletes one or more tags to a mod. Tags are supplied as a char* array.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object          | `void*` | Context paramter. |
+| mod_id          | `int` | Mod's unique identifier. |
+| tags_array      | `char**` | Array containing the tags to be deleted. |
+| tags_array_size | `int` | Tags array size. |
+| callback        | `void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object          | `void*` | Context paramter. |
+| response        | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| mod_id          | `int` | Mod's unique identifier. |
+| tags_array      | `ModioTag*` | Array containing the resulting [[ModioTag]] objects. |
+| tags_array_size | `int` | Tags array size. |
+
+## Example
+
+```c++
+TODO
+```
