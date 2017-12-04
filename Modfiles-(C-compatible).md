@@ -18,8 +18,7 @@ Uploads a file to a corresponding mod.
 | object          | `void*` | Context parameter. |
 | mod_id          | `int` | Mod's unique identifier. |
 | modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be added. |
-| callback        | `void (*callback)
-(void* object, ModioResponse response, const ModioModfile& modfile)` | Function called once the process finished. |
+| callback        | `void (*callback) (void* object, ModioResponse response, const ModioModfile& modfile)` | Function called once the process finished. |
 
 ## Callback parameters
 
