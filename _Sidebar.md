@@ -22,7 +22,7 @@
   * [[Media]]
   * [[User]]
   * [[Image]]
-  * [[Ratings]]
+  * [[RatingSummary]]
   * [[Filehash]]
 * Debugging
   * [[Response Codes]]
@@ -48,6 +48,6 @@
     * [[ModioMedia]]
     * [[ModioUser]]
     * [[ModioImage]]
-    * [[ModioRatings]]
+    * [[ModioRatingSummary]]
     * [[ModioFilehash]]
 * [[Building]]
