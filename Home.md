@@ -30,7 +30,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 * **Debugging**
   * [[Response Codes]]: Learn about the different server responses to ensure your requests were successful.
   * [[Logs]]: In case of errors, enable the logs to keep track of the mod.io internal processes.
-* **C Compatibility**
+* **C Compatibility:** The mod.io SDK has multilanguage support using the C interface.
   * **Methods**
     * [[Initialization and Shutdown (C compatible)]]: Initialize the SDK before accessing the functionality.
     * [[User Authentication (C compatible)]]: Login using our simple email authentication flow.
