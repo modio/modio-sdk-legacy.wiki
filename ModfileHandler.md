@@ -11,37 +11,37 @@ ModfileHandler constructor.
 # setModfilePath
 
 ```c++
-void ModfileHandler::setModfilePath(char* path)
+void ModfileHandler::setPath(const std::string& path)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | `char*` | Local modfile path |
+| path | `const std::string& path` | Local modfile path |
 
 # setModfileVersion
 
 ```c++
-void ModfileHandler::setModfileVersion(char* version)
+void ModfileHandler::setVersion(const std::string& path version)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| version | `char*` | The release version this file represents |
+| version | `const std::string& path` | The release version this file represents |
 
 # setModfileChangelog
 
 ```c++
-void ModfileHandler::setModfileChangelog(char* changelog)
+void ModfileHandler::setChangelog(const std::string& path changelog)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| changelog | `char*` | List of all changes in this file release |
+| changelog | `const std::string& path` | List of all changes in this file release |
 
 # setModfileActive
 
 ```c++
-void ModfileHandler::setModfileActive(bool active)
+void ModfileHandler::setActive(bool active)
 ```
 
 | Name | Type | Description |
