@@ -1,4 +1,4 @@
-# modio::Instance::Instance
+# modio::Instance
 
 ```c++
 Instance::Instance(u32 id, const std::string& guid)
