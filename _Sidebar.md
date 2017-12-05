@@ -31,9 +31,9 @@
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
     * [[User Authentication (C compatible)]]
-    * [[Images (C compatible)]]
-    * [[Modfiles (C compatible)]]
     * [[Mods (C compatible)]]
+    * [[Modfiles (C compatible)]]
+    * [[Images (C compatible)]]
     * [[Tags (C compatible)]]
   * Handlers
     * [[ModioFilterHandler]]
