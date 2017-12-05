@@ -1,7 +1,7 @@
-# modioAddModfile
+# addModfile
 
 ```c++
-void addModfile(u32 mod_id, modio::ModfileHandler& modfile_handler, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
+void Instance::addModfile(u32 mod_id, modio::ModfileHandler& modfile_handler, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
 ```
 
 API endpoint used: [Add Mod File](https://docs.mod.io/#add-mod-file)
@@ -32,7 +32,7 @@ modfile_handler.setModfilePath("ModExample/modfile/");
 modfile_handler.setModfileVersion("v1.1.0");
 modfile_handler.setModfileChangelog("This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
 
-mod.addModfile(requested_mod.id, modfile_handler, [&](const modio::Response& response, const modio::Modfile& modfile)
+modio_instance.addModfile(requested_mod.id, modfile_handler, [&](const modio::Response& response, const modio::Modfile& modfile)
 {
   if(response.code == 201)
   {
@@ -41,10 +41,10 @@ mod.addModfile(requested_mod.id, modfile_handler, [&](const modio::Response& res
 });
 ```
 
-# modioEditModfile
+# editModfile
 
 ```c++
-void editModfile(u32 mod_id, u32 modfile_id, modio::ModfileHandler& modfile_handler, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
+void Instance::editModfile(u32 mod_id, u32 modfile_id, modio::ModfileHandler& modfile_handler, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
 ```
 
 API endpoint used: [Edit Mod File](https://docs.mod.io/#edit-mod-file)
@@ -83,10 +83,10 @@ mod.editModfile(requested_mod.id, requested_mod.modfile.id, modfile_handler, [&]
 });
 ```
 
-# modioInstallModfile
+# installModfile
 
 ```c++
-void installModfile(modio::Modfile modfile, const std::string& destination_path, const std::function<void(const modio::Response& response, const std::string& path)>& callback)
+void Instance::installModfile(modio::Modfile modfile, const std::string& destination_path, const std::function<void(const modio::Response& response, const std::string& path)>& callback)
 ```
 
 Downloads and decompress a mod file into a provided directory.
@@ -109,7 +109,7 @@ Downloads and decompress a mod file into a provided directory.
 ## Examples
 
 ```c++
-mod.installModfile(requested_mod.modfile, "mods_dir/modfile", [&](const modio::Response& response, const std::string& path)
+modio_instance.installModfile(requested_mod.modfile, "mods_dir/modfile", [&](const modio::Response& response, const std::string& path)
 {
   if(response.code == 200)
   {
@@ -118,10 +118,10 @@ mod.installModfile(requested_mod.modfile, "mods_dir/modfile", [&](const modio::R
 });
 ```
 
-# modioGetModfileState
+# getModfileState
 
 ```c++
-u32 getModfileState(u32 modfile_id)
+u32 Instance::getModfileState(u32 modfile_id)
 ```
 
 Returns the current state of the downloads.
@@ -140,10 +140,10 @@ Returns the current state of the downloads.
 | `MODIO_MODFILE_INSTALLED` | 1 | The modfile is installed. |
 | `MODIO_MODFILE_INSTALLING` | 2 | The modfile is being installed. |
 
-# modioGetModfileDownloadPercentage
+# getModfileDownloadPercentage
 
 ```c++
-double getModfileDownloadPercentage(u32 modfile_id)
+double Instance::getModfileDownloadPercentage(u32 modfile_id)
 ```
 
 Returns the current percentage of the modfile downloaded. Returns -1 if the modfile is not being currently downloaded.
