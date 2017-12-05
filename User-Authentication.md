@@ -9,7 +9,7 @@ To authenticate a user, you will have to ask for their email and then for the 5-
 # emailRequest
 
 ```c++
-void emailRequest(const std::string& email, const std::function<void(const modio::Response&, const std::string&)>& callback)
+void Instance::emailRequest(const std::string& email, const std::function<void(const modio::Response&, const std::string&)>& callback)
 ```
 
 API endpoint used: [Email Request](https://docs.mod.io/#step-1-requesting-a-security-code)
@@ -33,7 +33,7 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 ## Example
 
 ```c++
-mod.emailRequest("example@mail.com", [&](const modio::Response& response, const std::string& message)
+modio_instance.emailRequest("example@mail.com", [&](const modio::Response& response, const std::string& message)
 {
   if (response.code == 200)
   {
@@ -45,7 +45,7 @@ mod.emailRequest("example@mail.com", [&](const modio::Response& response, const 
 # emailExchange
 
 ```c++
-void emailExchange(const std::string& security_code, const std::function<void(const modio::Response&)>& callback)
+void Instance::emailExchange(const std::string& security_code, const std::function<void(const modio::Response&)>& callback)
 ```
 
 API endpoint used: [Email Exchange](https://docs.mod.io/#step-2-exchanging-security-code-for-access-token)
@@ -68,7 +68,7 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 ## Example
 
 ```c++
-mod.emailExchange("50AD4", [&](const modio::Response& response)
+modio_instance.emailExchange("50AD4", [&](const modio::Response& response)
 {
   if (response.code == 200)
   {
@@ -82,7 +82,7 @@ mod.emailExchange("50AD4", [&](const modio::Response& response)
 Returns true if the user is logged in, otherwise returns false.
 
 ```c++
-bool isLoggedIn()
+bool Instance::isLoggedIn()
 ```
 
 ## logout
@@ -90,5 +90,5 @@ bool isLoggedIn()
 Logs out the user from mod.io.
 
 ```c++
-void logout()
+void Instance::logout()
 ```
