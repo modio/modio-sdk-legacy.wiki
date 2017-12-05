@@ -1,7 +1,7 @@
-# modioGetMods
+# getMods
 
 ```c++
-void getMods(modio::Filter& filter, const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>& callback);
+void Instance::getMods(modio::Filter& filter, const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>& callback);
 ```
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
@@ -32,7 +32,7 @@ filter.setFilterLimit(3);
 filter.addFilterLikeField("name", "Example Mod");
 filter.addFilterLikeField("description", "This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
 
-mod.getMods(filter, [&](const modio::Response& response, const std::vector<modio::Mod> & mods)
+modio_instance.getMods(filter, [&](const modio::Response& response, const std::vector<modio::Mod> & mods)
 {
   if(response.code == 200)
   {
@@ -41,10 +41,10 @@ mod.getMods(filter, [&](const modio::Response& response, const std::vector<modio
 });
 ```
 
-# modioAddMod
+# addMod
 
 ```c++
-void addMod(modio::ModHandler& mod_handler, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback)
+void Instance::addMod(modio::ModHandler& mod_handler, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback)
 ```
 
 API endpoint used: [Add Mod](https://docs.mod.io/#add-mod)
@@ -76,7 +76,7 @@ mod_handler.setSummary("Mod added via the SDK examples. Mod added via the SDK ex
 mod_handler.addTag("Easy");
 mod_handler.addTag("Medium");
 
-mod.addMod(mod_handler, [&](const modio::Response& response, const modio::Mod& mod)
+modio_instance.addMod(mod_handler, [&](const modio::Response& response, const modio::Mod& mod)
 {
   if(response.code == 201)
   {
@@ -85,10 +85,10 @@ mod.addMod(mod_handler, [&](const modio::Response& response, const modio::Mod& m
 });
 ```
 
-# modioEditMod
+# editMod
 
 ```c++
-void editMod(u32 mod_id, modio::ModHandler& mod_handler, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback)
+void Instance::editMod(u32 mod_id, modio::ModHandler& mod_handler, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback)
 ```
 
 API endpoint used: [Edit Mod](https://docs.mod.io/#edit-mod)
@@ -119,7 +119,7 @@ mod_handler.setName("Update Example");
 mod_handler.setHomepage("http://www.updated.com");
 mod_handler.setSummary("Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples.");
 mod_handler.addTag("Easy");
-mod.editMod(requested_mod.id, mod_handler, [&](const modio::Response& response, const modio::Mod& mod)
+modio_instance.editMod(requested_mod.id, mod_handler, [&](const modio::Response& response, const modio::Mod& mod)
 {
   if(response.code == 200)
   {
@@ -128,10 +128,10 @@ mod.editMod(requested_mod.id, mod_handler, [&](const modio::Response& response, 
 });
 ```
 
-# modioDeleteMod
+# deleteMod
 
 ```c++
-void deleteMod(u32 mod_id, const std::function<void(const modio::Response& response, u32 mod_id)>& callback)
+void Instance::deleteMod(u32 mod_id, const std::function<void(const modio::Response& response, u32 mod_id)>& callback)
 ```
 
 API endpoint used: [Delete Mod](https://docs.mod.io/#delete-mod)
@@ -155,7 +155,7 @@ Deletes a mod profile.
 ## Example
 
 ```c++
-mod.deleteMod(requested_mod.id, [&](const modio::Response& response, u32 mod_id)
+modio_instance.deleteMod(requested_mod.id, [&](const modio::Response& response, u32 mod_id)
 {
   if(response.code == 204)
   {
