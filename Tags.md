@@ -1,7 +1,7 @@
-# modioGetTags
+# getTags
 
 ```c++
-void getTags(u32 mod_id, const std::function<void(const modio::Response& response, std::vector<modio::Tag> tags)>& callback)
+void Instance::getTags(u32 mod_id, const std::function<void(const modio::Response& response, std::vector<modio::Tag> tags)>& callback)
 ```
 
 API endpoint used: [Get All Mod Tags](https://docs.mod.io/#get-all-mod-tags)
@@ -25,7 +25,7 @@ Returns all the tags corresponding a mod.
 ## Example
 
 ```c++
-mod.getTags(requested_mod.id, [&](const modio::Response& response, std::vector<modio::Tag> tags)
+modio_instance.getTags(requested_mod.id, [&](const modio::Response& response, std::vector<modio::Tag> tags)
 {
   if(response.code == 200)
   {
@@ -34,10 +34,10 @@ mod.getTags(requested_mod.id, [&](const modio::Response& response, std::vector<m
 });
 ```
 
-# modioAddTags
+# addTags
 
 ```c++
-void addTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>& callback)
+void Instance::addTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>& callback)
 ```
 
 API endpoint used: [Add Mod Tag](https://docs.mod.io/#add-mod-tag)
@@ -66,7 +66,7 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 std::vector<std::string> tags;
 tags.push_back("Easy");
 
-mod.addTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)
+modio_instance.addTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)
 {
   if(response.code == 204)
   {
@@ -75,10 +75,10 @@ mod.addTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod
 });
 ```
 
-# modioDeleteTags
+# deleteTags
 
 ```c++
-void deleteTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>& callback)
+void Instance::deleteTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>& callback)
 ```
 
 API endpoint used: [Delete Mod Tag](https://docs.mod.io/#delete-mod-tag)
@@ -107,7 +107,7 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 std::vector<std::string> tags;
 tags.push_back("Easy");
 
-mod.deleteTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)
+modio_instance.deleteTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)
 {
   if(response.code == 204)
   {
