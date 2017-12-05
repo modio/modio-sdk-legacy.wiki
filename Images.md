@@ -1,7 +1,7 @@
-# modioDownloadImage
+# downloadImage
 
 ```c++
-void modioDownloadImage(char* image_url, char* path, void (*callback)(ModioResponse* response, char* path))
+void Instance::downloadImage(const std::string& image_url, const std::string& path, const std::function<void(const modio::Response&, const std::string& path)>& callback);
 ```
 
 Downloads an image to a desired path given the image url.
@@ -24,23 +24,20 @@ Downloads an image to a desired path given the image url.
 ## Example
 
 ```c++
-void onImageDownloaded(ModioResponse* response, char* path)
+modio_instance.downloadImage(mod.logo.original, "mods_dir/original.png", [&](const modio::Response& response, const std::string& path)
 {
-  if(response->code == 200)
+  if(response.code == 200)
   {
     //Image downloaded successfully
   }
-}
+});
 
-[...]
-
-modioDownloadImage(mod->logo->thumb_640x360, (char*)"mods_dir/full.png", &onImageDownloaded);
 ```
 
-# modioEditModLogo
+# editModLogo
 
 ```c++
-void modioEditModLogo(int mod_id, char* path, void (*callback)(ModioResponse* response, int mod_id));
+void Instance::editModLogo(u32 mod_id, const std::string& path, const std::function<void(const modio::Response&, u32 mod_id)>& callback);
 ```
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
@@ -65,15 +62,11 @@ Uploads a new logo image to a corresponding mod.
 ## Example
 
 ```c++
-void onModLogoEdited(ModioResponse* response, int mod_id)
+modio_instance.editModLogo(mod.id, "ModExample/logo.png", [&](const modio::Response& response, u32 mod_id)
 {
-  if(response->code == 200)
+  if(response.code == 200)
   {
     //Mod logo edited successfully
   }
-}
-
-[...]
-
-modioEditModLogo(mod_id, (char*)"ModExample/logo.png", &onModLogoEdited)
+});
 ```
