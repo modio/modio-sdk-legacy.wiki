@@ -2,7 +2,7 @@ The [[FilterHandler]] is passed to [[Mods]] functions to filter the results.
 
 Filtering API documentation: [Filtering](https://docs.mod.io/#filtering)
 
-# FilterHandler::setFilterSort
+# setFilterSort
 
 ```c++
 void FilterHandler::setFilterSort(const std::string& field, bool ascending);
@@ -17,7 +17,7 @@ Sort by a column, on ascending or descending order.
 | field | `const std::string&` | Column where the sorting is applied |
 | ascending | `bool` | If set to true the result will be sorted on ascending order, otherwise on descending order |
 
-# FilterHandler::setFilterLimit
+# setFilterLimit
 
 ```c++
 void FilterHandler::setFilterLimit(u32 limit)
@@ -31,7 +31,7 @@ Limit the number of results for a request.
 | ---- | ---- | ----------- |
 | limit | `u32` | Number of results |
 
-# FilterHandler::setFilterOffset
+# setFilterOffset
 
 ```c++
 void FilterHandler::setFilterOffset(`u32` offset)
@@ -45,7 +45,7 @@ Excludes a given amount of registers ordered by id. Use this to paginate your re
 | ---- | ---- | ----------- |
 | offset | `u32` | Amount to registers to be excluded from the result ordered by id |
 
-# FilterHandler::setFilterCursor
+# setFilterCursor
 
 ```c++
 void FilterHandler::setFilterCursor(`u32` cursor)
@@ -59,7 +59,7 @@ Excludes registers with an id lesser that the cursor value. Use this to paginate
 | ---- | ---- | ----------- |
 | cursor | `u32` | Cursor value |
 
-# FilterHandler::setFilterFullTextSearch
+# setFilterFullTextSearch
 
 ```c++
 void FilterHandler::setFilterFullTextSearch(`const std::string&` text)
@@ -73,7 +73,7 @@ Full-text search is a lenient search filter that is only available if the object
 | ---- | ---- | ----------- |
 | text | `const std::string&` | Searched text |
 
-# FilterHandler::addFilterFieldValue
+# addFilterFieldValue
 
 ```c++
 void FilterHandler::addFilterFieldValue(const std::string& field, const std::string& value)
@@ -86,7 +86,7 @@ Filters to the exact field's value match.
 | field | `const std::string&` | Filtered column |
 | value | `const std::string&` | String filter value. Supports the * wildcard. |
 
-# FilterHandler::addFilterLikeField
+# addFilterLikeField
 
 ```c++
 void FilterHandler::addFilterLikeField(const std::string& field, const std::string& value)
@@ -101,7 +101,7 @@ Where the string supplied matches the preceding column value. This is the equiva
 | field | `const std::string&` | Filtered column |
 | value | `const std::string&` | String filter value. Supports the * wildcard. |
 
-# FilterHandler::addFilterNotLikeField
+# addFilterNotLikeField
 
 ```c++
 void FilterHandler::addFilterNotLikeField(const std::string& field, const std::string& value)
@@ -116,7 +116,7 @@ Where the string supplied does not match the preceding column value. This is the
 | field | `char*` | Filtered column |
 | value | `char*` | String filter value. Supports the * wildcard. |
 
-# FilterHandler::addFilterInField
+# addFilterInField
 
 ```c++
 void FilterHandler::addFilterInField(`const std::string&` field, `const std::string&` value)
@@ -131,7 +131,7 @@ Where the supplied list of values appears in the preceding column value. This is
 | field | `const std::string&` | Filtered column |
 | value | `const std::string&` | Filter value |
 
-# FilterHandler::addFilterNotInField
+# addFilterNotInField
 
 ```c++
 void FilterHandler::addFilterNotInField(const std::string& field, const std::string& value)
@@ -146,7 +146,7 @@ Where the supplied list of values does not in the preceding column value. This i
 | field | `const std::string&` | Filtered column |
 | value | `const std::string&` | Filter value |
 
-# FilterHandler::addFilterMinField
+# addFilterMinField
 
 ```c++
 void FilterHandler::addFilterMinField(const std::string& field, double value)
@@ -159,9 +159,9 @@ Where the preceding column value is greater than or equal to the value specified
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | field | `const std::string&` | Filtered column |
-| value | double | Filter value |
+| value | `double` | Filter value |
 
-# FilterHandler::addFilterMaxField
+# addFilterMaxField
 
 ```c++
 void FilterHandler::addFilterMaxField(const std::string& field, double value)
@@ -176,7 +176,7 @@ Where the preceding column value is smaller than or equal to the value specified
 | field | `const std::string&` | Filtered column |
 | value | double | Filter value |
 
-# FilterHandler::addFilterSmallerThanField
+# addFilterSmallerThanField
 
 ```c++
 void FilterHandler::addFilterSmallerThanField(const std::string& field, double value)
@@ -191,7 +191,7 @@ Where the preceding column value is smaller than the value specified.
 | field | `const std::string&` | Filtered column |
 | value | `double` | Filter value |
 
-# FilterHandler::addFilterGreaterThanField
+# addFilterGreaterThanField
 
 ```c++
 void FilterHandler::addFilterGreaterThanField(const std::string& field, double value)
@@ -206,7 +206,7 @@ Where the preceding column value is greater than the value specified.
 | field | `const std::string&` | Filtered column |
 | value | `double` | Filter value |
 
-# FilterHandler::addFilterNotEqualField
+# addFilterNotEqualField
 
 ```c++
 void FilterHandler::addFilterNotEqualField(const std::string& field, const std::string& value)
