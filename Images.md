@@ -18,7 +18,7 @@ Downloads an image to a desired path given the image url.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status. |
+| response | `ModioResponse*` | [[Response]] object that contains the mod.io response status. |
 | path     | `char*` | Path where the image was downloaded. |
 
 ## Example
@@ -56,7 +56,7 @@ Uploads a new logo image to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status. |
+| response | `ModioResponse*` | [[Response]] object that contains the mod.io response status. |
 | mod_id   | `int` | Mod's unique identifier. |
 
 ## Example
