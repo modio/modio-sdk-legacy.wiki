@@ -8,7 +8,7 @@ ModfileHandler::ModfileHandler()
 
 ModfileHandler constructor.
 
-# setModfilePath
+# setPath
 
 ```c++
 void ModfileHandler::setPath(const std::string& path)
@@ -18,7 +18,7 @@ void ModfileHandler::setPath(const std::string& path)
 | ---- | ---- | ----------- |
 | path | `const std::string& path` | Local modfile path |
 
-# setModfileVersion
+# setVersion
 
 ```c++
 void ModfileHandler::setVersion(const std::string& path version)
@@ -28,7 +28,7 @@ void ModfileHandler::setVersion(const std::string& path version)
 | ---- | ---- | ----------- |
 | version | `const std::string& path` | The release version this file represents |
 
-# setModfileChangelog
+# setChangelog
 
 ```c++
 void ModfileHandler::setChangelog(const std::string& path changelog)
@@ -38,7 +38,7 @@ void ModfileHandler::setChangelog(const std::string& path changelog)
 | ---- | ---- | ----------- |
 | changelog | `const std::string& path` | List of all changes in this file release |
 
-# setModfileActive
+# setActive
 
 ```c++
 void ModfileHandler::setActive(bool active)
