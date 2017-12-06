@@ -13,15 +13,15 @@ Uploads a file to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id          | `u32` | Mod's unique identifier. |
-| modfile_handler | `modio::ModfileHandler&` | [[ModioModfileHandler]] object containing the data that will be added. |
+| modfile_handler | `modio::ModfileHandler&` | [[ModfileHandler]] object containing the data that will be added. |
 | callback        | `const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response& response` | [[ModioResponse]] object that contains the mod.io response status. |
-| modfile  | `const modio::Modfile&` | Resulting [[ModioModfile]] object.  |
+| response | `const modio::Response& response` | [[Response]] object that contains the mod.io response status. |
+| modfile  | `const modio::Modfile&` | Resulting [[Modfile]] object.  |
 
 
 ## Example:
@@ -49,7 +49,7 @@ void Instance::editModfile(u32 mod_id, u32 modfile_id, modio::ModfileHandler& mo
 
 API endpoint used: [Edit Mod File](https://docs.mod.io/#edit-mod-file)
 
-Updates the details of a corresponding modfile. Only the `changelog` and `active` fields are editable. If you want to update another field, you should [add a new modfile](#modioaddmodfile) instead.
+Updates the details of a corresponding modfile. Only the `changelog` and `active` fields are editable. If you want to update another field, you should [add a new modfile](#addmodfile) instead.
 
 ## Function parameters
 
@@ -57,15 +57,15 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 | ---- | ---- | ----------- |
 | mod_id     | `u32` | Mod's unique identifier. |
 | modfile_id | `u32` | Modfile's unique identifier. |
-| modfile_handler | `modio::ModfileHandler&` | [[ModioModfileHandler]] object containing the data that will be edited. |
+| modfile_handler | `modio::ModfileHandler&` | [[ModfileHandler]] object containing the data that will be edited. |
 | callback   | `const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status. |
-| modfile  | `const modio::Modfile&` | Resulting [[ModioModfile]] object. |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| modfile  | `const modio::Modfile&` | Resulting [[Modfile]] object. |
 
 ## Example
 
@@ -95,7 +95,7 @@ Downloads and decompress a mod file into a provided directory.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile          | `modio::Modfile modfile` | [[ModioModfile]] object to be downloaded. |
+| modfile          | `modio::Modfile modfile` | [[Modfile]] object to be downloaded. |
 | destination_path | `const std::string& destination_path` | Directory where the modfile will be installed. |
 | callback         | `const std::function<void(const modio::Response& response, const std::string& path)>&` | Function called once the process finished. |
 
@@ -103,7 +103,7 @@ Downloads and decompress a mod file into a provided directory.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
 | path     | `const std::string&` | Path where the modfile was installed. |
 
 ## Examples
