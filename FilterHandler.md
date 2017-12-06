@@ -113,8 +113,8 @@ Where the string supplied does not match the preceding column value. This is the
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `char*` | Filtered column. |
-| value | `char*` | String filter value. Supports the * wildcard. |
+| field | `const std::string&` | Filtered column. |
+| value | `const std::string&` | String filter value. Supports the * wildcard. |
 
 # addFilterInField
 
@@ -174,7 +174,7 @@ Where the preceding column value is smaller than or equal to the value specified
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | field | `const std::string&` | Filtered column. |
-| value | double | Filter value. |
+| value | `double` | Filter value. |
 
 # addFilterSmallerThanField
 
