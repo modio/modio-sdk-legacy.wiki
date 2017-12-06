@@ -26,7 +26,6 @@
   * [[Filehash]]
 * Debugging
   * [[Response Codes]]
-  * [[Logs]]
 * C Compatibility
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
@@ -35,6 +34,7 @@
     * [[Modfiles (C compatible)]]
     * [[Images (C compatible)]]
     * [[Tags (C compatible)]]
+    * [[Logs]]
   * Handlers
     * [[ModioFilterHandler]]
     * [[ModioModfileHandler]]
