@@ -20,15 +20,15 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| email | `const std::string&` | User's email |
-| callback | `const std::function<void(const modio::Response&, const std::string&)>&` | Function called once the process finished |
+| email    | `const std::string&` | User's email. |
+| callback | `const std::function<void(const modio::Response&, const std::string&)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
-| message | `const std::string&` | Message string returned from mod.io |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| message  | `const std::string&` | Message string returned from mod.io. |
 
 ## Example
 
@@ -56,14 +56,14 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| security_code | `const std::string&` | 5-digit code sent to users via email when `emailRequest` was called |
-| callback | `const std::function<void(const modio::Response&)>&` | Function called once the process finished |
+| security_code | `const std::string&` | 5-digit code sent to users via email when `emailRequest` was called. |
+| callback      | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[ModioResponse]] object that contains the mod.io response status |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
 
 ## Example
 
