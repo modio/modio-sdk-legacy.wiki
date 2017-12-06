@@ -16,7 +16,7 @@ void ModfileHandler::setPath(const std::string& path)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | `const std::string& path` | Local modfile path |
+| path | `const std::string& path` | Local modfile path. |
 
 # setVersion
 
@@ -26,7 +26,7 @@ void ModfileHandler::setVersion(const std::string& path version)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| version | `const std::string& path` | The release version this file represents |
+| version | `const std::string& path` | The release version this file represents. |
 
 # setChangelog
 
@@ -36,7 +36,7 @@ void ModfileHandler::setChangelog(const std::string& path changelog)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| changelog | `const std::string& path` | List of all changes in this file release |
+| changelog | `const std::string& path` | List of all changes in this file release. |
 
 # setActive
 
@@ -46,4 +46,4 @@ void ModfileHandler::setActive(bool active)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| active | `bool` | Indicates if the file is accessible to public |
+| active | `bool` | Indicates if the file is accessible to public. |
