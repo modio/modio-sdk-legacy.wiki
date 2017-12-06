@@ -31,7 +31,7 @@ void ModHandler::setName(char* name)
 # setHomepage
 
 ```c++
-void ModHandler::modioSetHomepage(char* homepage)
+void ModHandler::setHomepage(char* homepage)
 ```
 
 | Name | Type | Description |
@@ -48,7 +48,7 @@ void ModHandler::setSummary(char* summary)
 | ---- | ---- | ----------- |
 | summary | `char*` | Brief summary of the mod |
 
-# modioSetPrice
+# setPrice
 
 ```c++
 void ModHandler::setPrice(double price)
@@ -61,7 +61,7 @@ void ModHandler::setPrice(double price)
 # setStock
 
 ```c++
-void ModHandler::modioSetStock(int stock)
+void ModHandler::setStock(int stock)
 ```
 
 | Name | Type | Description |
@@ -71,7 +71,7 @@ void ModHandler::modioSetStock(int stock)
 # setDescription
 
 ```c++
-void ModHandler::modioSetDescription(char* description)
+void ModHandler::setDescription(char* description)
 ```
 
 | Name | Type | Description |
@@ -91,7 +91,7 @@ void ModHandler::setMetadata(char* metadata)
 # setNameid
 
 ```c++
-void ModHandler::modioSetNameid(char* nameid)
+void ModHandler::setNameid(char* nameid)
 ```
 
 | Name | Type | Description |
@@ -101,7 +101,7 @@ void ModHandler::modioSetNameid(char* nameid)
 # setModfile
 
 ```c++
-void ModHandler::modioSetModfile(int modfile)
+void ModHandler::setModfile(int modfile)
 ```
 
 | Name | Type | Description |
@@ -111,7 +111,7 @@ void ModHandler::modioSetModfile(int modfile)
 # addTag
 
 ```c++
-void ModHandler::modioAddTag(char* tag)
+void ModHandler::addTag(char* tag)
 ```
 
 | Name | Type | Description |
