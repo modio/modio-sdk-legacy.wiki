@@ -14,8 +14,8 @@ Sort by a column, on ascending or descending order.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Column where the sorting is applied |
-| ascending | `bool` | If set to true the result will be sorted on ascending order, otherwise on descending order |
+| field     | `const std::string&` | Column where the sorting is applied. |
+| ascending | `bool` | If set to true the result will be sorted on ascending order, otherwise on descending order. |
 
 # setFilterLimit
 
@@ -29,7 +29,7 @@ Limit the number of results for a request.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| limit | `u32` | Number of results |
+| limit | `u32` | Number of results. |
 
 # setFilterOffset
 
@@ -43,7 +43,7 @@ Excludes a given amount of registers ordered by id. Use this to paginate your re
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| offset | `u32` | Amount to registers to be excluded from the result ordered by id |
+| offset | `u32` | Amount to registers to be excluded from the result ordered by id. |
 
 # setFilterCursor
 
@@ -57,7 +57,7 @@ Excludes registers with an id lesser that the cursor value. Use this to paginate
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| cursor | `u32` | Cursor value |
+| cursor | `u32` | Cursor value. |
 
 # setFilterFullTextSearch
 
@@ -71,7 +71,7 @@ Full-text search is a lenient search filter that is only available if the object
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| text | `const std::string&` | Searched text |
+| text | `const std::string&` | Searched text. |
 
 # addFilterFieldValue
 
@@ -83,7 +83,7 @@ Filters to the exact field's value match.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
+| field | `const std::string&` | Filtered column. |
 | value | `const std::string&` | String filter value. Supports the * wildcard. |
 
 # addFilterLikeField
@@ -98,7 +98,7 @@ Where the string supplied matches the preceding column value. This is the equiva
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
+| field | `const std::string&` | Filtered column. |
 | value | `const std::string&` | String filter value. Supports the * wildcard. |
 
 # addFilterNotLikeField
@@ -113,7 +113,7 @@ Where the string supplied does not match the preceding column value. This is the
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `char*` | Filtered column |
+| field | `char*` | Filtered column. |
 | value | `char*` | String filter value. Supports the * wildcard. |
 
 # addFilterInField
@@ -128,8 +128,8 @@ Where the supplied list of values appears in the preceding column value. This is
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
-| value | `const std::string&` | Filter value |
+| field | `const std::string&` | Filtered column. |
+| value | `const std::string&` | Filter value. |
 
 # addFilterNotInField
 
@@ -143,8 +143,8 @@ Where the supplied list of values does not in the preceding column value. This i
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
-| value | `const std::string&` | Filter value |
+| field | `const std::string&` | Filtered column. |
+| value | `const std::string&` | Filter value. |
 
 # addFilterMinField
 
@@ -158,8 +158,8 @@ Where the preceding column value is greater than or equal to the value specified
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
-| value | `double` | Filter value |
+| field | `const std::string&` | Filtered column. |
+| value | `double` | Filter value. |
 
 # addFilterMaxField
 
@@ -173,8 +173,8 @@ Where the preceding column value is smaller than or equal to the value specified
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
-| value | double | Filter value |
+| field | `const std::string&` | Filtered column. |
+| value | double | Filter value. |
 
 # addFilterSmallerThanField
 
@@ -188,8 +188,8 @@ Where the preceding column value is smaller than the value specified.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
-| value | `double` | Filter value |
+| field | `const std::string&` | Filtered column. |
+| value | `double` | Filter value. |
 
 # addFilterGreaterThanField
 
@@ -203,8 +203,8 @@ Where the preceding column value is greater than the value specified.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
-| value | `double` | Filter value |
+| field | `const std::string&` | Filtered column. |
+| value | `double` | Filter value. |
 
 # addFilterNotEqualField
 
@@ -218,5 +218,5 @@ Where the preceding column value does not equal the value specified.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| field | `const std::string&` | Filtered column |
-| value | `const std::string&` | Filter value |
+| field | `const std::string&` | Filtered column. |
+| value | `const std::string&` | Filter value. |
