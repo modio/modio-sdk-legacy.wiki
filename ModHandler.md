@@ -16,7 +16,7 @@ void ModHandler::setLogoPath(const std::string& logo_path)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| logo_path | `const std::string&` | Logo local path |
+| logo_path | `const std::string&` | Logo local path. |
 
 # setName
 
@@ -26,7 +26,7 @@ void ModHandler::setName(const std::string& name)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| name | `const std::string&` | Name of the mod |
+| name | `const std::string&` | Name of the mod. |
 
 # setHomepage
 
@@ -36,7 +36,7 @@ void ModHandler::setHomepage(const std::string& homepage)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| homepage | `const std::string&` | Mod homepage URL |
+| homepage | `const std::string&` | Mod homepage URL. |
 
 # setSummary
 
@@ -46,7 +46,7 @@ void ModHandler::setSummary(const std::string& summary)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| summary | `const std::string&` | Brief summary of the mod |
+| summary | `const std::string&` | Brief summary of the mod. |
 
 # setPrice
 
@@ -56,7 +56,7 @@ void ModHandler::setPrice(double price)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| price | `double` | Sale price if applicable, in USD |
+| price | `double` | Sale price if applicable, in USD. |
 
 # setStock
 
@@ -66,7 +66,7 @@ void ModHandler::setStock(u32 stock)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| stock | `u32` | Artificially limit the amount of times the mod can be purchased |
+| stock | `u32` | Artificially limit the amount of times the mod can be purchased. |
 
 # setDescription
 
@@ -76,17 +76,17 @@ void ModHandler::setDescription(const std::string& description)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| description | `const std::string&` | Description of the mod |
+| description | `const std::string&` | Description of the mod. |
 
 # setMetadata
 
 ```c++
-void ModHandler::setMetadata(char* metadata)
+void ModHandler::setMetadata(const std::string& metadata)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| metadata | `const std::string&` | Metadata for the mod |
+| metadata | `const std::string&` | Metadata for the mod. |
 
 # setNameid
 
@@ -96,7 +96,7 @@ void ModHandler::setNameid(const std::string& nameid)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| nameid | `const std::string&` | Unique SEO-friendly mod uri |
+| nameid | `const std::string&` | Unique SEO-friendly mod uri. |
 
 # setModfile
 
@@ -106,7 +106,7 @@ void ModHandler::setModfile(u32 modfile)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile | `u32` | Modfile unique identifier |
+| modfile | `u32` | Modfile unique identifier. |
 
 # addTag
 
@@ -116,4 +116,4 @@ void ModHandler::addTag(const std::string& tag)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| tag | `const std::string&` | Add a tag to the mod |
+| tag | `const std::string&` | Add a tag to the mod. |
