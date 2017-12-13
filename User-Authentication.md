@@ -28,12 +28,11 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| message  | `const std::string&` | Message string returned from mod.io. |
 
 ## Example
 
 ```c++
-modio_instance.emailRequest("example@mail.com", [&](const modio::Response& response, const std::string& message)
+modio_instance.emailRequest("example@mail.com", [&](const modio::Response& response)
 {
   if (response.code == 200)
   {
