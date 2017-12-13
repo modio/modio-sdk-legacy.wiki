@@ -97,7 +97,7 @@ Downloads and decompress a mod file into a provided directory.
 | ---- | ---- | ----------- |
 | modfile          | `modio::Modfile modfile` | [[Modfile]] object to be downloaded. |
 | destination_path | `const std::string& destination_path` | Directory where the modfile will be installed. |
-| callback         | `const std::function<void(const modio::Response& response, const std::string& path)>&` | Function called once the process finished. |
+| callback         | `const std::function<void(const modio::Response& response)>&` | Function called once the process finished. |
 
 ## Callback parameteres
 
