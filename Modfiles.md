@@ -86,7 +86,7 @@ mod.editModfile(requested_mod.id, requested_mod.modfile.id, modfile_handler, [&]
 # installModfile
 
 ```c++
-void Instance::installModfile(modio::Modfile modfile, const std::string& destination_path, const std::function<void(const modio::Response& response, const std::string& path)>& callback)
+void Instance::installModfile(modio::Modfile modfile, const std::string& destination_path, const std::function<void(const modio::Response& response)>& callback)
 ```
 
 Downloads and decompress a mod file into a provided directory.
@@ -104,12 +104,11 @@ Downloads and decompress a mod file into a provided directory.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| path     | `const std::string&` | Path where the modfile was installed. |
 
 ## Examples
 
 ```c++
-modio_instance.installModfile(requested_mod.modfile, "mods_dir/modfile", [&](const modio::Response& response, const std::string& path)
+modio_instance.installModfile(requested_mod.modfile, "mods_dir/modfile", [&](const modio::Response& response)
 {
   if(response.code == 200)
   {
