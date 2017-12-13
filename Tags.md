@@ -37,7 +37,7 @@ modio_instance.getTags(requested_mod.id, [&](const modio::Response& response, st
 # addTags
 
 ```c++
-void Instance::addTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>& callback)
+void Instance::addTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id)>& callback)
 ```
 
 API endpoint used: [Add Mod Tag](https://docs.mod.io/#add-mod-tag)
@@ -50,7 +50,7 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 | ---- | ---- | ----------- |
 | mod_id     | `u32` | Mod's unique identifier. |
 | tags_array | `std::vector<std::string> tags` | Vector containing the tags to be added. |
-| callback   | `const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>&` | Function called once the process finished. |
+| callback   | `const std::function<void(const modio::Response& response, u32 mod_id)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -58,7 +58,6 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 | ---- | ---- | ----------- |
 | response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
 | mod_id     | `u32` | Mod's unique identifier. |
-| tags_array | `std::vector<modio::Tag>` | Vector containing the resulting [[Tag]] objects. |
 
 ## Example
 
@@ -66,7 +65,7 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 std::vector<std::string> tags;
 tags.push_back("Easy");
 
-modio_instance.addTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)
+modio_instance.addTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id)
 {
   if(response.code == 204)
   {
@@ -78,7 +77,7 @@ modio_instance.addTags(requested_mod.id, tags, [&](const modio::Response& respon
 # deleteTags
 
 ```c++
-void Instance::deleteTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>& callback)
+void Instance::deleteTags(u32 mod_id, std::vector<std::string> tags, const std::function<void(const modio::Response& response, u32 mod_id)>& callback)
 ```
 
 API endpoint used: [Delete Mod Tag](https://docs.mod.io/#delete-mod-tag)
@@ -91,7 +90,7 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 | ---- | ---- | ----------- |
 | mod_id     | `u32` | Mod's unique identifier. |
 | tags_array | `std::vector<std::string>` | Vector containing the tags to be deleted. |
-| callback   | `const std::function<void(const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)>&` | Function called once the process finished. |
+| callback   | `const std::function<void(const modio::Response& response, u32 mod_id)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -99,7 +98,6 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 | ---- | ---- | ----------- |
 | response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
 | mod_id     | `u32` | Mod's unique identifier. |
-| tags_array | `std::vector<modio::Tag> tags)>&` | Vector containing the resulting [[Tag]] objects. |
 
 ## Example
 
@@ -107,7 +105,7 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 std::vector<std::string> tags;
 tags.push_back("Easy");
 
-modio_instance.deleteTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id, std::vector<modio::Tag> tags)
+modio_instance.deleteTags(requested_mod.id, tags, [&](const modio::Response& response, u32 mod_id)
 {
   if(response.code == 204)
   {
