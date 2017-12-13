@@ -1,7 +1,7 @@
 # downloadImage
 
 ```c++
-void Instance::downloadImage(const std::string& image_url, const std::string& path, const std::function<void(const modio::Response&, const std::string& path)>& callback);
+void Instance::downloadImage(const std::string& image_url, const std::string& path, const std::function<void(const modio::Response&)>& callback);
 ```
 
 Downloads an image to a desired path given the image url.
@@ -19,12 +19,11 @@ Downloads an image to a desired path given the image url.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `ModioResponse*` | [[Response]] object that contains the mod.io response status. |
-| path     | `char*` | Path where the image was downloaded. |
 
 ## Example
 
 ```c++
-modio_instance.downloadImage(mod.logo.original, "mods_dir/original.png", [&](const modio::Response& response, const std::string& path)
+modio_instance.downloadImage(mod.logo.original, "mods_dir/original.png", [&](const modio::Response& response)
 {
   if(response.code == 200)
   {
