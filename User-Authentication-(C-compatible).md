@@ -1,7 +1,7 @@
 # modioEmailRequest
 
 ```c++
-void modioEmailRequest(void* object, char* email, void (*callback)(void* object, ModioResponse response, char* message));
+void modioEmailRequest(void* object, char* email, void (*callback)(void* object, ModioResponse response));
 ```
 
 API endpoint used: [Email Request](https://docs.mod.io/#step-1-requesting-a-security-code)
@@ -16,7 +16,7 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | email    | `char*` | User's email. |
-| callback | `void (*callback)(void* object, ModioResponse response, char* message)` | Function called once the process finished. |
+| callback | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -24,12 +24,21 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| message  | `char*` | Message string returned from mod.io. |
 
 ## Example
 
 ```c++
-TODO
+void onEmailRequest(void* object, ModioResponse response)
+{
+  if(response.code == 200)
+  {
+
+  }
+}
+
+[...]
+
+modioEmailRequest(NULL,"example@mail.com",&onEmailRequest);
 ```
 
 # modioEmailExchange
@@ -61,7 +70,17 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 ## Example
 
 ```c++
-TODO
+void onEmailRequest(void* object, ModioResponse response)
+{
+  if(response.code == 200)
+  {
+
+  }
+}
+
+[...]
+
+modioEmailExchange(NULL, "5UI23", &onExchange);
 ```
 
 # modioIsLoggedIn
