@@ -28,7 +28,17 @@ Downloads an image to a desired path given the image url.
 ## Example
 
 ```c++
-TODO
+void onImageDownloaded(void* object, ModioResponse response)
+{
+  if(response.code == 200)
+  {
+
+  }
+}
+
+[...]
+
+modioDownloadImage(NULL, mod.logo.original, (char*)"mods_dir/full.png", &onImageDownloaded);
 ```
 
 # modioEditModLogo
@@ -63,5 +73,15 @@ Uploads a new logo image to a corresponding mod.
 ## Example
 
 ```c++
-TODO
+void onModLogoEdited(void* object, ModioResponse response, int mod_id)
+{
+  if(response.code == 201)
+  {
+
+  }
+}
+
+[...]
+
+modioEditModLogo(NULL, mod.id, (char*)"ModExample/logo.png", &onModLogoEdited);
 ```
