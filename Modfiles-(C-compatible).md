@@ -84,13 +84,15 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 ## Example
 
 ```c++
-ModioModfileHandler modfile_handler;
-modioInitModfileHandler(&modfile_handler);
-modioSetModfilePath(&modfile_handler, "ModExample/modfile/");
-modioSetModfileVersion(&modfile_handler, "v1.1.0");
-modioSetModfileChangelog(&modfile_handler, "This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
-
-modioAddModfile(NULL, global_mod->id, modfile_handler, &onModfileAdded);
+void onModfileEdited(void* object, ModioResponse response, ModioModfile modfile)
+{
+  printf("Edit Mod response: %i\n", response.code);
+  if(response.code == 200)
+  {
+    printf("Mod edited successfully!\n");
+  }
+  modfile_edited = true;
+}
 
 [...]
 
