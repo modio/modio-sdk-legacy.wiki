@@ -32,7 +32,23 @@ Uploads a file to a corresponding mod.
 ## Example:
 
 ```c++
-TODO
+void onModfileAdded(void* object, ModioResponse response, ModioModfile modfile)
+{
+  if(response.code == 201)
+  {
+
+  }
+}
+
+[...]
+
+ModioModfileHandler modfile_handler;
+modioInitModfileHandler(&modfile_handler);
+modioSetModfilePath(&modfile_handler, "ModExample/modfile/");
+modioSetModfileVersion(&modfile_handler, "v1.1.0");
+modioSetModfileChangelog(&modfile_handler, "This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
+
+modioAddModfile(NULL, mod.id, modfile_handler, &onModfileAdded);
 ```
 
 # modioEditModfile
@@ -68,7 +84,22 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 ## Example
 
 ```c++
-TODO
+ModioModfileHandler modfile_handler;
+modioInitModfileHandler(&modfile_handler);
+modioSetModfilePath(&modfile_handler, "ModExample/modfile/");
+modioSetModfileVersion(&modfile_handler, "v1.1.0");
+modioSetModfileChangelog(&modfile_handler, "This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
+
+modioAddModfile(NULL, global_mod->id, modfile_handler, &onModfileAdded);
+
+[...]
+
+ModioModfileHandler modfile_handler;
+modioInitModfileHandler(&modfile_handler);
+modioSetModfileActive(&modfile_handler,false);
+modioSetModfileChangelog(&modfile_handler,(char*)"Stuff was changed on this mod via the examples.");
+
+modioEditModfile(NULL, mod.id, modfile.id, modfile_handler, &onModfileEdited);
 ```
 
 # modioInstallModfile
@@ -102,7 +133,21 @@ Downloads and decompress a mod file into a provided directory.
 ## Examples
 
 ```c++
-TODO
+void onModfileInstalled(void* object, ModioResponse response)
+{
+  if(response.code == 200)
+  {
+
+  }
+}
+
+[...]
+
+char instalation_path[100];
+strcpy(instalation_path, "");
+strcat(instalation_path, "mods_dir/modfile_directory");
+
+modioInstallModfile(NULL, modfile.id, modfile.download_url, (char*)instalation_path, &onModfileInstalled);
 ```
 
 # modioGetModfileState
