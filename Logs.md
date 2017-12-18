@@ -10,7 +10,7 @@ Sets the logs debug level written on the `log` file located at the mod.io SDK ro
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| debug_mode | DebugMode | TODO |
+| debug_mode | DebugMode | Log level. |
 
 ## Possible debug mods
 
