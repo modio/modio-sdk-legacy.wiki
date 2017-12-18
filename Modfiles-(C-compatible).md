@@ -143,11 +143,7 @@ void onModfileInstalled(void* object, ModioResponse response)
 
 [...]
 
-char instalation_path[100];
-strcpy(instalation_path, "");
-strcat(instalation_path, "mods_dir/modfile_directory");
-
-modioInstallModfile(NULL, modfile.id, modfile.download_url, (char*)instalation_path, &onModfileInstalled);
+modioInstallModfile(NULL, modfile.id, modfile.download_url, (char*)"mods_directory/mod_example", &onModfileInstalled);
 ```
 
 # modioGetModfileState
