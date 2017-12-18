@@ -86,12 +86,10 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 ```c++
 void onModfileEdited(void* object, ModioResponse response, ModioModfile modfile)
 {
-  printf("Edit Mod response: %i\n", response.code);
   if(response.code == 200)
   {
-    printf("Mod edited successfully!\n");
+
   }
-  modfile_edited = true;
 }
 
 [...]
