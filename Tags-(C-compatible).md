@@ -31,7 +31,17 @@ Returns all the tags corresponding a mod.
 ## Example
 
 ```c++
-TODO
+void onGetTags(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size)
+{
+  if(response.code == 200)
+  {
+
+  }
+}
+
+[...]
+
+modioGetTags(NULL, mod.id, &onGetTags);
 ```
 
 # modioAddTags
@@ -69,7 +79,21 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 ## Example
 
 ```c++
-TODO
+void onAddTags(void* object, ModioResponse response, int mod_id)
+{
+  if(response.code == 201)
+  {
+
+  }
+}
+
+[...]
+
+char** tags_array = (char**) malloc(1);
+tags_array[0] = (char*) malloc(50);
+strcpy(tags_array[0], "Hard\0");
+
+modioAddTags(NULL, mod.id, (char**)tags_array, 1, &onAddTags);
 ```
 
 # modioDeleteTags
@@ -107,5 +131,15 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 ## Example
 
 ```c++
-TODO
+void onModDeleted(void* object, ModioResponse response, int mod_id)
+{
+  if(response.code == 204)
+  {
+
+  }
+}
+
+[...]
+
+modioDeleteMod(NULL, mod.id, &onModDeleted);
 ```
