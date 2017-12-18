@@ -32,7 +32,22 @@ ModioResponse* response, ModioMod* mods, int mods_size)
 ## Example
 
 ```c++
-TODO
+
+void onModsGet(void* object, ModioResponse response, ModioMod* mods, int mods_size)
+{
+  if(response.code == 200)
+  {
+    
+  }
+}
+
+[...]
+
+ModioFilterHandler filter;
+modioInitFilter(&filter);
+modioSetFilterLimit(&filter,3);
+
+modioGetMods(NULL,filter, &onModsGet);
 ```
 
 # modioAddMod
@@ -66,7 +81,32 @@ Adds a new Mod to mod.io. Use the [[ModioModHandler]] to set the mods fields bef
 ## Example
 
 ```c++
-TODO
+
+void onModAdded(void* object, ModioResponse response, ModioMod mod)
+{
+  if(response.code == 201)
+  {
+
+  }
+}
+
+[..]
+
+ModioModHandler mod_handler;
+modioInitModHandler(&mod_handler);
+modioSetLogoPath(&mod_handler, (char*)"ModExample/logo.png");
+modioSetName(&mod_handler, (char*)"Example Mod Test");
+modioSetHomepage(&mod_handler, (char*)"http://www.webpage.com");
+modioSetSummary(&mod_handler, (char*)"Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples.");
+modioAddTag(&mod_handler, (char*)"Easy");
+modioAddTag(&mod_handler, (char*)"Medium");
+modioSetPrice(&mod_handler, 1.99);
+modioSetStock(&mod_handler, 25);
+modioSetDescription(&mod_handler, (char*)"This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
+modioSetMetadata(&mod_handler, (char*)"Optional metadata");
+
+modioAddMod(NULL, mod_handler, &onModAdded);
+
 ```
 
 # modioEditMod
@@ -101,7 +141,28 @@ Updates the details of a corresponding mod. TODO explain the media functions
 ## Example
 
 ```c++
-TODO
+void onModEdited(void* object, ModioResponse response, ModioMod mod)
+{
+  if(response.code == 200)
+  {
+
+  }
+}
+
+[...]
+
+ModioModHandler mod_handler;
+modioInitModHandler(&mod_handler);
+modioSetLogoPath(&mod_handler, (char*)"ModExample/logo.png");
+modioSetName(&mod_handler, (char*)"Update Example");
+modioSetHomepage(&mod_handler, (char*)"http://www.updated.com");
+modioSetSummary(&mod_handler, (char*)"Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples.");
+modioAddTag(&mod_handler, (char*)"Easy");
+modioSetPrice(&mod_handler, 2.99);
+modioSetDescription(&mod_handler, (char*)"This mod description was updated via the SDK examples. This mod description was updated via the SDK examples.");
+modioSetMetadata(&mod_handler, (char*)"Optional updated metadata");
+
+modioEditMod(NULL, mod.id, mod_handler, &onModEdited);
 ```
 
 # modioDeleteMod
@@ -135,7 +196,16 @@ Deletes a mod profile.
 ## Example
 
 ```c++
-TODO
+void onModDeleted(void* object, ModioResponse response, int mod_id)
+{
+  if(response.code == 204)
+  {
+  }
+}
+
+[...]
+
+modioDeleteMod(NULL, mod.id, &onModDeleted);
 ```
 
 # modioSetUserModVote
