@@ -1,3 +1,5 @@
+The ModioError object is part of the [[Response]] object returned on every callback that interacts with mod.io. It contains all the information provided by mod.io in case your requests wasn't successful.
+
 ```c++
 class Error
 {
@@ -7,8 +9,6 @@ public:
   std::vector<std::string> errors;
 };
 ```
-
-The ModioError object is part of the [[Response]] object returned on every callback that interacts with mod.io. It contains all the information provided by mod.io in case your requests wasn't successful.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
