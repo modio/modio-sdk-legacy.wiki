@@ -11,7 +11,7 @@ public:
 
 API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
 
-The Avatar structure contained inside the [[User]] object.
+The Avatar structure contained by the [[User]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
