@@ -1,7 +1,3 @@
-API schemas: [Header Object](https://docs.mod.io/#header-object)
-
-C++ wrapper: [[Header]]
-
 ```c++
 struct ModioHeader
 {
@@ -10,7 +6,11 @@ struct ModioHeader
 };
 ```
 
-The ModioHeader structure represents images hosted on mod.io.
+API schemas: [Header Object](https://docs.mod.io/#header-object)
+
+C++ wrapper: [[Header]]
+
+The ModioHeader structure contained by the [[ModioGame]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
