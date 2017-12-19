@@ -10,6 +10,8 @@ public:
 
 API schemas: [Image Object](https://docs.mod.io/#image-object)
 
+Wraps: [[ModioImage]]
+
 The Image class contained by the [[Media]] object.
 
 | Name | Type | Description |
