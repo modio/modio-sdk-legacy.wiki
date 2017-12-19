@@ -1,25 +1,23 @@
+The Response object is a class containing the response code, errors and cursor data form mod.io. This object is returned on every callback that interacts with mod.io and you can use it to check if your request was successful and to browse objects properly using the cursor filters.
+
 ```c++
 class Response
 {
 public:
   u32 code;
-  u32 cursor_id;
-  u32 prev_id;
-  u32 next_id;
   u32 result_count;
+  u32 result_limit;
+  i32 result_offset;
   modio::Error error;
 };
 ```
 
-The Response object is a class containing the response code, errors and cursor data form mod.io. This object is returned on every callback that interacts with mod.io and you can use it to check if your request was successful and to browse objects properly using the cursor filters.
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | code | `u32` | Http code returned by mod.io. |
-| cursor_id | `u32` | Cursor id supplied via the [[FilterHandler]] methods. Defaults to -1 in case it was not supplied. See the [API cursor documentation](https://docs.mod.io/#cursor)  |
-| prev_id | `u32` | Previous cursor id supplied via the [[FilterHandler]] methods. Defaults to -1 in case it was not supplied. See the [API prev cursor documentation](https://docs.mod.io/#prev-cursors-only) |
-| next_id | `u32` | Next cursor id to be supplied based on the current cursor supplied via the [[FilterHandler]] methods. Defaults to -1 in case a cursor was not was not supplied. See the [API cursor documentation](https://docs.mod.io/#cursor) |
-| result_count | `u32` | The number of results returned. |
+| result_count | `u32` | Number of results returned in the current request. |
+| result_limit | `u32` | Maximum number of results returned. Defaults to 100 unless overridden by _limit. |
+| result_offset | `i32` | Number of results skipped over. Defaults to 1 unless overridden by _offset. |
 | error | `modio::Error` | [[Error]] object containing the errors description in case  |
 
-See also: [API Errors](https://docs.mod.io/#errors), [API Response Codes](https://docs.mod.io/#response-codes), [Response formats](https://docs.mod.io/#response-formats), [API cursors and objects](https://docs.mod.io/#cursors-and-offsets)
+See also: [API Errors](https://docs.mod.io/#errors), [API Response Codes](https://docs.mod.io/#response-codes), [Response formats](https://docs.mod.io/#response-formats), [API cursors and objects](https://docs.mod.io/#pagination)
