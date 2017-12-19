@@ -1,7 +1,3 @@
-API schema: [Image Object](https://docs.mod.io/#image-object)
-
-C++ wrapper: [[Image]]
-
 ```c++
 struct ModioImage
 {
@@ -11,7 +7,11 @@ struct ModioImage
 };
 ```
 
-The ModioImage structure represents images hosted on mod.io.
+API schema: [Image Object](https://docs.mod.io/#image-object)
+
+C++ wrapper: [[Image]]
+
+The ModioImage class contained by the [[ModioMedia]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
