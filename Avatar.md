@@ -11,7 +11,7 @@ public:
 
 API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
 
-Wraps: [[ModioAvatar]]
+C compatible base object: [[ModioAvatar]]
 
 The Avatar structure contained by the [[User]] object.
 
