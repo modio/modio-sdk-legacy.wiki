@@ -10,7 +10,7 @@ public:
 
 API schemas: [Image Object](https://docs.mod.io/#image-object)
 
-The Image class contained in the [[Media]] object.
+The Image class contained by the [[Media]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
