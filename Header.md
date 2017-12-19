@@ -9,6 +9,8 @@ public:
 
 API schemas: [Header Object](https://docs.mod.io/#header-object)
 
+C compatible base object: [[ModioHeader]]
+
 The Header structure contained by the [[Game]] object.
 
 | Name | Type | Description |
