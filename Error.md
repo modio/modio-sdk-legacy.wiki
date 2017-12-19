@@ -15,3 +15,5 @@ public:
 | code | `u32` | Http response code returned by mod.io. See [[Response Codes]] |
 | message | `std::string` | General error message |
 | errors | `std::vector<std::string>` | Error details |
+
+See also: [API Errors](https://docs.mod.io/#errors)
