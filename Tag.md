@@ -1,3 +1,5 @@
+The ModioTag object is returned by the [[Mods]] and [[Tags]] functions. They represent tags corresponding to the mods.
+
 ```c++
 class Tag
 {
@@ -8,8 +10,6 @@ public:
 ```
 
 API schema: [Mod Tag Object](https://docs.mod.io/#mod-tag-object)
-
-The ModioTag object is returned by the [[Mods]] and [[Tags]] functions. They represent tags corresponding to the mods.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
