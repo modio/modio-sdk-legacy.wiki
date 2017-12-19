@@ -1,7 +1,3 @@
-API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
-
-C++ wrapper: [[Avatar]]
-
 ```c++
 struct ModioAvatar
 {
@@ -11,8 +7,11 @@ struct ModioAvatar
   char* thumb_100x100;
 };
 ```
+API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
 
-The ModioAvatar structure represents images hosted on mod.io.
+C++ wrapper: [[Avatar]]
+
+The ModioAvatar structure contained by the [[ModioUser]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
