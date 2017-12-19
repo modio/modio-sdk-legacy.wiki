@@ -1,3 +1,5 @@
+The ModioModfile structure is returned by the [[Modfiles]] and [[Mods]] functions. They represent modfiles associated to mod.io mods.
+
 ```c++
 class Modfile
 {
@@ -19,8 +21,6 @@ public:
 ```
 
 API schema: [Modfile Object](https://docs.mod.io/#modfile-object)
-
-The ModioModfile structure is returned by the [[Modfiles]] and [[Mods]] functions. They represent modfiles associated to mod.io mods.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
