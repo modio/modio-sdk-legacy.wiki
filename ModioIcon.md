@@ -3,13 +3,13 @@ API schemas: [Icon Object](https://docs.mod.io/#icon-object)
 C++ wrapper: [[Icon]]
 
 ```c++
-struct ModioImage
+struct ModioIcon
 {
   char* filename;
   char* original;
-  char* thumb_320x180;
-  char* thumb_640x360;
-  char* thumb_1280x720;
+  char* thumb_64x64;
+  char* thumb_128x128;
+  char* thumb_256x256;
 };
 ```
 
@@ -17,8 +17,8 @@ The ModioIcon structure represents images hosted on mod.io.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filename | `char*` | Image filename, with file extension included |
-| original | `char*` | URL to full-sized image |
-| thumb_320x180 | `char*` | URL to small thumbnail image |
-| thumb_640x360 | `char*` | URL to medium thumbnail image |
-| thumb_1280x720 | `char*` | URL to large thumbnail image |
+| filename | `char*` | Icon filename including extension. |
+| original | `char*` | URL to the full-sized icon. |
+| thumb_64x64 | `char*` | URL to the small thumbnail image. |
+| thumb_128x128 | `char*` | URL to the medium thumbnail image. |
+| thumb_256x256 | `char*` | URL to the large thumbnail image. |
