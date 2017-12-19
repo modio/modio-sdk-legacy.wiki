@@ -3,13 +3,12 @@ API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
 C++ wrapper: [[Avatar]]
 
 ```c++
-struct ModioImage
+struct ModioAvatar
 {
   char* filename;
   char* original;
-  char* thumb_320x180;
-  char* thumb_640x360;
-  char* thumb_1280x720;
+  char* thumb_50x50;
+  char* thumb_100x100;
 };
 ```
 
@@ -17,8 +16,7 @@ The ModioAvatar structure represents images hosted on mod.io.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filename | `char*` | Image filename, with file extension included |
-| original | `char*` | URL to full-sized image |
-| thumb_320x180 | `char*` | URL to small thumbnail image |
-| thumb_640x360 | `char*` | URL to medium thumbnail image |
-| thumb_1280x720 | `char*` | URL to large thumbnail image |
+| filename | `char*` | Avatar filename including extension. |
+| original | `char*` | URL to the full-sized avatar. |
+| thumb_50x50 | `char*` | URL to the small thumbnail image. |
+| thumb_100x100 | `char*` | URL to the medium thumbnail image. |
