@@ -4,9 +4,9 @@ class Icon
 public:
   std::string filename;
   std::string original;
-  std::string thumb_320x180;
-  std::string thumb_640x360;
-  std::string thumb_1280x720;
+  std::string thumb_64x64;
+  std::string thumb_128x128;
+  std::string thumb_256x256;
 };
 ```
 
@@ -16,8 +16,8 @@ The Icon structure contained inside the [[Game]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filename | `std::string` | Image filename, with file extension included |
-| original | `std::string` | URL to full-sized image |
-| thumb_320x180 | `std::string` | URL to small thumbnail image |
-| thumb_640x360 | `std::string` | URL to medium thumbnail image |
-| thumb_1280x720 | `std::string` | URL to large thumbnail image |
+| filename | `std::string` | Icon filename including extension. |
+| original | `std::string` | URL to the full-sized icon. |
+| thumb_64x64 | `std::string` | URL to small thumbnail image |
+| thumb_128x128 | `std::string` | URL to medium thumbnail image |
+| thumb_256x256 | `std::string` | URL to large thumbnail image |
