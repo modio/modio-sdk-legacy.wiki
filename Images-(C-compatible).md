@@ -32,7 +32,7 @@ void onImageDownloaded(void* object, ModioResponse response)
 {
   if(response.code == 200)
   {
-
+    //Image downloaded successfully
   }
 }
 
@@ -77,7 +77,7 @@ void onModLogoEdited(void* object, ModioResponse response, int mod_id)
 {
   if(response.code == 201)
   {
-
+    //Logo edited successfully
   }
 }
 
