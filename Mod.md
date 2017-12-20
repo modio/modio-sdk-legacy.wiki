@@ -27,6 +27,8 @@ public:
 
 API schema: [Mod Object](https://docs.mod.io/#mod-object)
 
+C compatible base object: [[ModioMod]]
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id | `u32` | Unique mod identifier |
