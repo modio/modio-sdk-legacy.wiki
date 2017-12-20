@@ -1,6 +1,4 @@
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
-
-C++ wrapper: [[RatingSummary]]
+The ModioMod structure is returned by the [[Mods (C compatible)]] functions. They represent mods created by the mod.io users.
 
 ```c++
 struct ModioRatingSummary
@@ -14,7 +12,9 @@ struct ModioRatingSummary
 };
 ```
 
-The ModioMod structure is returned by the [[Mods (C compatible)]] functions. They represent mods created by the mod.io users.
+API schema: [Mod Object](https://docs.mod.io/#mod-object)
+
+C++ wrapper: [[RatingSummary]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
