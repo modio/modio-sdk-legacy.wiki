@@ -1,4 +1,4 @@
-The ModioModfile structure is returned by the [[Modfiles]] and [[Mods]] functions. They represent modfiles associated to mod.io mods.
+The ModioModfile structure is returned by the [[Modfiles (C compatible)]] and [[Mods (C compatible)]] functions. They represent modfiles associated to mod.io mods.
 
 ```c++
 struct ModioModfile
