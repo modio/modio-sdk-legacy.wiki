@@ -41,9 +41,9 @@ API schema: [Mod Object](https://docs.mod.io/#mod-object)
 | description | `std::string` | Description of the mod |
 | metadata_blob | `std::string` | Metadata for the mod |
 | profile_url | `std::string` | Official website url for the mod |
-| logo | `Image` | [[Image]] object containing logo data |
-| submitted_by | `User` | [[User]] object containing user data |
-| media | `Media` | [[Media]] object containing media data |
-| modfile | `Modfile` | [[Modfile]] object containing file data |
-| rating_summary | `RatingSummary` | [[RatingSummary]] object containing rating data |
-| tags | `std::vector<Tag>` | [[Tag]] object containing tags data |
+| logo | `modio::Image` | [[Image]] object containing logo data |
+| submitted_by | `modio::User` | [[User]] object containing user data |
+| media | `modio::Media` | [[Media]] object containing media data |
+| modfile | `modio::Modfile` | [[Modfile]] object containing file data |
+| rating_summary | `modio::RatingSummary` | [[RatingSummary]] object containing rating data |
+| tags | `std::vector<modio::Tag>` | [[Tag]] object containing tags data |
