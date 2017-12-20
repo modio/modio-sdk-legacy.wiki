@@ -1,21 +1,18 @@
-Response Codes indicates your last request result. They inform you if there was an error or everything worked fine. You can find them on your callbacks as an integer parameter.
+Response Codes indicates your last request result. They inform you if there was an error or everything worked fine. You can find them on your callbacks as part of the [[Response]] object param.
 
 **Example:**
 ```c++
-void onEmailRequest(int response_code)
+modio_instance.emailRequest(email, [&](const modio::Response& response)
 {
-  if(response_code == 200)
+  if (response.code == 200)
   {
     //Code sent!
-  }else
+  }
+  else
   {
     //An error occurred
   }
-}
-
-[...]
-
-modio::emailRequest("example@email.com",&onEmailRequest);
+});
 ```
 
 Most mod.io SDK response codes are standard HTTP just as [the mod.io API](https://docs.mod.io/#response-codes).
