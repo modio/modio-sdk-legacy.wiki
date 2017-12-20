@@ -36,7 +36,7 @@ void onModfileAdded(void* object, ModioResponse response, ModioModfile modfile)
 {
   if(response.code == 201)
   {
-
+    //Modfile successfully added
   }
 }
 
@@ -88,7 +88,7 @@ void onModfileEdited(void* object, ModioResponse response, ModioModfile modfile)
 {
   if(response.code == 200)
   {
-
+    //Modfile successfully edited
   }
 }
 
@@ -137,7 +137,7 @@ void onModfileInstalled(void* object, ModioResponse response)
 {
   if(response.code == 200)
   {
-
+    //Modfile successfully installed
   }
 }
 
