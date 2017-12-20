@@ -14,6 +14,8 @@ public:
 
 API schemas: [Icon Object](https://docs.mod.io/#icon-object)
 
+C compatible base object: [[ModioIcon]]
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filename | `std::string` | Icon filename including extension. |
