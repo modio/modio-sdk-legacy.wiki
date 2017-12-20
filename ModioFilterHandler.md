@@ -1,4 +1,4 @@
-The [[ModioFilterHandler]] is passed to [[Mods (C compatible)]] functions to filter the results.
+The [[ModioFilterHandler]] is passed to [[Mods (C compatible)]] functions to filter the results. Instead of editing the struct directly, we recommend you to customize it using the ModioFilterHandler [functions](#functions).
 
 Filtering API documentation: [Filtering](https://docs.mod.io/#filtering)
 
