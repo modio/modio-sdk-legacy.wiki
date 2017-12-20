@@ -1,3 +1,5 @@
+The FileHash structure is returned by the [[Modfiles (C compatible)]] functions as a field of the [[ModioModfile]] object. They help us verifying data integrity.
+
 ```c++
 struct ModioFilehash
 {
@@ -7,8 +9,6 @@ struct ModioFilehash
 ```
 
 API schema: [Filehash Object](https://docs.mod.io/#filehash-object)
-
-The FileHash structure is returned by the [[Modfiles (C compatible)]] functions as a field of the [[ModioModfile]] object. They help us verifying data integrity.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
