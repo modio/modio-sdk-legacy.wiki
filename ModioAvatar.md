@@ -1,3 +1,5 @@
+The ModioAvatar structure contained by the [[ModioUser]] object.
+
 ```c++
 struct ModioAvatar
 {
@@ -10,8 +12,6 @@ struct ModioAvatar
 API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
 
 C++ wrapper: [[Avatar]]
-
-The ModioAvatar structure contained by the [[ModioUser]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
