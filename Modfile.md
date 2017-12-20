@@ -22,6 +22,8 @@ public:
 
 API schema: [Modfile Object](https://docs.mod.io/#modfile-object)
 
+C compatible base object: [[ModioModfile]]
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id | `u32` | Unique modfile identifier |
