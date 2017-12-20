@@ -37,7 +37,7 @@ void onModsGet(void* object, ModioResponse response, ModioMod* mods, int mods_si
 {
   if(response.code == 200)
   {
-    //Mods successfully retrieved
+    //Mods retrieved successfully
   }
 }
 
@@ -86,7 +86,7 @@ void onModAdded(void* object, ModioResponse response, ModioMod mod)
 {
   if(response.code == 201)
   {
-    //Mod successfully added
+    //Mod added successfully
   }
 }
 
@@ -145,7 +145,7 @@ void onModEdited(void* object, ModioResponse response, ModioMod mod)
 {
   if(response.code == 200)
   {
-    //Mod successfully edited
+    //Mod edited successfully
   }
 }
 
@@ -200,7 +200,7 @@ void onModDeleted(void* object, ModioResponse response, int mod_id)
 {
   if(response.code == 204)
   {
-    //Mod successfully deleted
+    //Mod deleted successfully
   }
 }
 
