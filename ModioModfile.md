@@ -1,6 +1,4 @@
-API schema: [Modfile Object](https://docs.mod.io/#modfile-object)
-
-C++ Wrapper: [[Modfile]]
+The ModioModfile structure is returned by the [[Modfiles]] and [[Mods]] functions. They represent modfiles associated to mod.io mods.
 
 ```c++
 struct ModioModfile
@@ -21,7 +19,9 @@ struct ModioModfile
 };
 ```
 
-The ModioModfile structure is returned by the [[Modfiles]] and [[Mods]] functions. They represent modfiles associated to mod.io mods.
+API schema: [Modfile Object](https://docs.mod.io/#modfile-object)
+
+C++ Wrapper: [[Modfile]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
