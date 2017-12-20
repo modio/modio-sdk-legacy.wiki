@@ -1,4 +1,4 @@
-Object needed to create and update [[Modfiles (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the ModioModfileHandler [functions](#functions).
+Object needed to create and update [[Modfiles (C compatible)]]. Instead of editing the struct directly, we recommend you to customize it using the ModioModfileHandler [functions](#functions).
 
 ```c++
 struct ModioModfileHandler
