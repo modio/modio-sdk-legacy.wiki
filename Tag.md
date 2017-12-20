@@ -11,6 +11,8 @@ public:
 
 API schema: [Mod Tag Object](https://docs.mod.io/#mod-tag-object)
 
+C compatible base object: [[ModioTag]]
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | date_added | `u32` | Unix timestamp of when tag was applied |
