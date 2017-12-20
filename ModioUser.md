@@ -1,6 +1,4 @@
-API schema: [User Object](https://docs.mod.io/#user-object)
-
-C++ wrapper: [[User]]
+The ModioUser object represent mod.io users associated with Games and [[Mods]].
 
 ```c++
 struct ModioUser
@@ -16,7 +14,9 @@ struct ModioUser
 };
 ```
 
-The ModioUser object represent mod.io users associated with Games and Mods.
+API schema: [User Object](https://docs.mod.io/#user-object)
+
+C++ wrapper: [[User]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
