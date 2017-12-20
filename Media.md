@@ -1,3 +1,5 @@
+The Media object is contained by the [[Mod]] object and lists links to videos, 3d models and images associated to a mod.
+
 ```c++
 class Media
 {
