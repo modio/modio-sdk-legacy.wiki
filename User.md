@@ -1,3 +1,5 @@
+The ModioUser object represent mod.io users associated with [[Mods]].
+
 ```c++
 class User
 {
@@ -9,13 +11,11 @@ public:
   std::string timezone;
   std::string language;
   std::string profile_url;
-  modio::Image avatar;
+  modio::Avatar avatar;
 };
 ```
 
 API schema: [User Object](https://docs.mod.io/#user-object)
-
-The ModioUser object represent mod.io users associated with [[Mods]].
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
