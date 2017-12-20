@@ -18,9 +18,9 @@ C++ wrapper: [[Media]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| youtube_array	| `char**`	| Youtube links array |
-| youtube_size	| `u32`		| Yourube links array size |
-| sketchfab_array| `char**`	| Sketchfab links array |
-| sketchfab_size	| `u32`		| Sketchfab links array size |
-| images_array	| `ModioImage*`	| [[ModioImage]] object array |
-| images_size	| `u32`		| Images array size |
+| youtube_array   | `char**` | Youtube links array |
+| youtube_size    | `u32` | Yourube links array size |
+| sketchfab_array | `char**` | Sketchfab links array |
+| sketchfab_size  | `u32` | Sketchfab links array size |
+| images_array    | `ModioImage*` | [[ModioImage]] object array |
+| images_size     | `u32` | Images array size |
