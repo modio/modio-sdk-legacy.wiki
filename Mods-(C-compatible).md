@@ -37,7 +37,7 @@ void onModsGet(void* object, ModioResponse response, ModioMod* mods, int mods_si
 {
   if(response.code == 200)
   {
-    
+    //Mods successfully retrieved
   }
 }
 
@@ -86,7 +86,7 @@ void onModAdded(void* object, ModioResponse response, ModioMod mod)
 {
   if(response.code == 201)
   {
-
+    //Mod successfully added
   }
 }
 
@@ -145,7 +145,7 @@ void onModEdited(void* object, ModioResponse response, ModioMod mod)
 {
   if(response.code == 200)
   {
-
+    //Mod successfully edited
   }
 }
 
@@ -200,51 +200,11 @@ void onModDeleted(void* object, ModioResponse response, int mod_id)
 {
   if(response.code == 204)
   {
+    //Mod successfully deleted
   }
 }
 
 [...]
 
 modioDeleteMod(NULL, mod.id, &onModDeleted);
-```
-
-# modioSetUserModVote
-
-```c++
-void modioSetUserModVote(int mod_id, bool vote_up, void (*callback)(ModioResponse* response, int mod_id))
-```
-
-API endpoint used: [Add Mod Rating](https://docs.mod.io/#add-mod-rating)
-
-Submit a positive or negative rating for a mod, equivalent of thumps up and thumps down.
-
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| mod_id   | `int` | Mod's unique identifier. |
-| vote_up  | `bool` | Vote up if `true` or down if `false`. |
-| callback | `void (*callback)(ModioResponse* response, int mod_id)` | Function called once the process finished. |
-
-## Callback parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_id   | `int` | Mod's unique identifier. |
-
-## Example
-
-```c++
-void onSetUserModVote(ModioResponse* response, int mod_id)
-{
-  if(response->code == 201)
-  {
-    //Vote set successfully
-  }
-}
-
-[...]
-
-modioSetUserModVote(mod_id, true, &onSetUserModVote);
 ```
