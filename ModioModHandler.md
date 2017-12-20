@@ -1,3 +1,5 @@
+Object needed to create and update [[Mods (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the ModioModHandler [functions](#functions).
+
 ```c++
 struct ModioModHandler
 {
@@ -14,8 +16,6 @@ struct ModioModHandler
   ModioListNode* tags;
 };
 ```
-
-Object needed to create and update [[Mods]]. Instead of editing the struct directly, we recommend you customize it using the [functions](#functions).
 
 # Struct attributes
 
