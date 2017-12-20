@@ -1,3 +1,5 @@
+The Icon structure contained inside the [[Game]] object.
+
 ```c++
 class Icon
 {
@@ -11,8 +13,6 @@ public:
 ```
 
 API schemas: [Icon Object](https://docs.mod.io/#icon-object)
-
-The Icon structure contained inside the [[Game]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
