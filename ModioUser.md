@@ -1,4 +1,4 @@
-The ModioUser object represent mod.io users associated with Games and [[ModioMods]].
+The ModioUser object represent mod.io users associated with Games and [[Mods (C compatible)]].
 
 ```c++
 struct ModioUser
