@@ -12,7 +12,7 @@ public:
 
 API schemas: [Image Object](https://docs.mod.io/#image-object)
 
-Wraps: [[ModioImage]]
+C compatible base object: [[ModioImage]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
