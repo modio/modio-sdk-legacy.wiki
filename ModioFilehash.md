@@ -9,6 +9,7 @@ struct ModioFilehash
 ```
 
 API schema: [Filehash Object](https://docs.mod.io/#filehash-object)
+C++ wrapper: [[Filehash]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
