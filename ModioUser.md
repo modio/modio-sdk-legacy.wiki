@@ -10,7 +10,7 @@ struct ModioUser
   char* timezone;
   char* language;
   char* profile_url;
-  ModioImage avatar;
+  ModioAvatar avatar;
 };
 ```
 
@@ -26,4 +26,4 @@ C++ wrapper: [[User]]
 | name_id | `char*` | 	Unique nameid of user which forms end of their profile URL |
 | timezone | `char*` | The Timezone of the user, shown in {Country}/{City} format |
 | language | `char` | The users language preference, limited to two characters |
-| avatar | `ModioImage` | [[ModioImage]] object containing avatar data |
+| avatar | `ModioAvatar` | [[ModioAvatar]] object containing avatar data |
