@@ -12,6 +12,8 @@ public:
 
 API schema: [Mod Object](https://docs.mod.io/#mod-object)
 
+C compatible base object: [[ModioMedia]]
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | youtube | `std::vector<std::string>` | Youtube links vector |
