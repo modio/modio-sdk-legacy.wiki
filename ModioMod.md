@@ -1,6 +1,4 @@
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
-
-C++ Wrapper: [[Mod]]
+The ModioMod structure is returned by the [[Mods (C compatible)]] functions. They represent mods created by the mod.io users.
 
 ```c++
 struct ModioMod
@@ -17,7 +15,7 @@ struct ModioMod
   char* description;
   char* metadata_blob;
   char* profile_url;
-  ModioImage logo;
+  ModioLogo logo;
   ModioUser submitted_by;
   ModioMedia media;
   ModioModfile modfile;
@@ -27,7 +25,9 @@ struct ModioMod
 };
 ```
 
-The ModioMod structure is returned by the [[Mods (C compatible)]] functions. They represent mods created by the mod.io users.
+API schema: [Mod Object](https://docs.mod.io/#mod-object)
+
+C++ Wrapper: [[Mod]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -43,7 +43,7 @@ The ModioMod structure is returned by the [[Mods (C compatible)]] functions. The
 | description | `char*` | Description of the mod |
 | metadata_blob | `char*` | Metadata for the mod |
 | profile_url | `char*` | Official website url for the mod |
-| logo | `ModioImage*` | [[ModioImage]] object containing logo data |
+| logo | `ModioLogo*` | [[ModioLogo]] object containing logo data |
 | submitted_by | `ModioUser*` | [[ModioUser]] object containing user data |
 | media | `ModioMedia*` | [[ModioMedia]] object containing media data |
 | modfile | `ModioModfile*` | [[ModioModfile]] object containing file data |
