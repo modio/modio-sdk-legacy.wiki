@@ -1,3 +1,5 @@
+The Avatar class contained by the [[User]] object.
+
 ```c++
 class Avatar
 {
@@ -12,8 +14,6 @@ public:
 API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
 
 C compatible base object: [[ModioAvatar]]
-
-The Avatar structure contained by the [[User]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
