@@ -1,4 +1,4 @@
-**Wrapped by:** modio::[[Response]] class
+The ModioResponse object is a struct containing the response code, errors and cursor data form mod.io. This object is returned on every callback that interacts with mod.io and you can use it to check if your request was successful and to browse objects properly using the cursor filters.
 
 ```c++
 struct ModioResponse
@@ -12,7 +12,7 @@ struct ModioResponse
 };
 ```
 
-The ModioResponse object is a struct containing the response code, errors and cursor data form mod.io. This object is returned on every callback that interacts with mod.io and you can use it to check if your request was successful and to browse objects properly using the cursor filters.
+C++ wrapper: [[Response]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
