@@ -17,6 +17,8 @@ public:
 
 API schema: [User Object](https://docs.mod.io/#user-object)
 
+C compatible base object: [[ModioUser]]
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id | `u32` | Unique user identifier |
