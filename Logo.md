@@ -14,6 +14,8 @@ public:
 
 API schemas: [Logo Object](https://docs.mod.io/#logo-object)
 
+C compatible base object: [[ModioLogo]]
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filename | `std::string` | Logo filename including extension. |
