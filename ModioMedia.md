@@ -1,6 +1,4 @@
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
-
-C++ wrapper: [[Media]]
+The ModioMedia object is contained by the [[ModioMod]] object and lists links to videos, 3d models and images associated to a mod.
 
 ```c++
 struct ModioMedia
@@ -13,6 +11,10 @@ struct ModioMedia
   int images_size;
 };
 ```
+
+API schema: [Mod Object](https://docs.mod.io/#mod-object)
+
+C++ wrapper: [[Media]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
