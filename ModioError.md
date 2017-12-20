@@ -1,6 +1,4 @@
-API schema: [Error Object](https://docs.mod.io/#error-object)
-
-C++ wrapper: [[Error]]
+The ModioError object is part of the [[ModioResponse]] object returned on every callback that interacts with mod.io. It contains all the information provided by mod.io in case your requests wasn't successful.
 
 ```c++
 struct ModioError
@@ -12,7 +10,9 @@ struct ModioError
 };
 ```
 
-The ModioError object is part of the [[ModioResponse]] object returned on every callback that interacts with mod.io. It contains all the information provided by mod.io in case your requests wasn't successful.
+API schema: [Error Object](https://docs.mod.io/#error-object)
+
+C++ wrapper: [[Error]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
