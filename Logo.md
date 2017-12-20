@@ -1,3 +1,5 @@
+The Logo class contained by the [[Game]] and [[Mod]] object.
+
 ```c++
 class Logo
 {
@@ -11,8 +13,6 @@ public:
 ```
 
 API schemas: [Logo Object](https://docs.mod.io/#logo-object)
-
-The Logo structure contained by the [[Game]] and [[Mod]] object.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
