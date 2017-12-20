@@ -1,6 +1,4 @@
-API schemas: [Logo Object](https://docs.mod.io/#logo-object)
-
-C++ wrapper: [[Logo]]
+The ModioLogo structure represents images hosted on mod.io.
 
 ```c++
 struct ModioLogo
@@ -13,7 +11,9 @@ struct ModioLogo
 };
 ```
 
-The ModioLogo structure represents images hosted on mod.io.
+API schemas: [Logo Object](https://docs.mod.io/#logo-object)
+
+C++ wrapper: [[Logo]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
