@@ -8,7 +8,7 @@ struct ModioModfileHandler
 };
 ```
 
-Object needed to create and update [[Modfiles]]. Instead of editing the struct directly, we recommend you customize it using the [functions](#functions).
+Object needed to create and update [[Modfiles (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the [functions](#functions).
 
 # Struct attributes
 
