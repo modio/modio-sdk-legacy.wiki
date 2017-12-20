@@ -32,7 +32,7 @@ void onEmailRequest(void* object, ModioResponse response)
 {
   if(response.code == 200)
   {
-
+    //Email requested successfully
   }
 }
 
@@ -70,11 +70,11 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 ## Example
 
 ```c++
-void onEmailRequest(void* object, ModioResponse response)
+void onExchange(void* object, ModioResponse response)
 {
   if(response.code == 200)
   {
-
+    //Code exchanged successfully
   }
 }
 
