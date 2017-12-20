@@ -16,12 +16,12 @@ public:
   std::string description;
   std::string metadata_blob;
   std::string profile_url;
-  Image logo;
-  User submitted_by;
-  Media media;
-  Modfile modfile;
-  RatingSummary rating_summary;
-  std::vector<Tag> tags;
+  modio::Logo logo;
+  modio::User submitted_by;
+  modio::Media media;
+  modio::Modfile modfile;
+  modio::RatingSummary rating_summary;
+  std::vector<modio::Tag> tags;
 };
 ```
 
