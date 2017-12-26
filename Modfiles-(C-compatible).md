@@ -233,4 +233,4 @@ u32 modioGetInstalledModfileId(u32 index);
 
 C++ wrapper: [[Modfiles#getinstalledmodfileids]]
 
-Returns the modfile id given the index. Use with [#modioGetInstalledModfilesCount](modioGetInstalledModfilesCount) to know how many modfiles are currently installed.
+Returns the modfile id given the index. Use with [Modfiles-(C-compatible)#modioGetInstalledModfilesCount](modioGetInstalledModfilesCount) to know how many modfiles are currently installed.
