@@ -152,3 +152,25 @@ Returns the current percentage of the modfile downloaded. Returns -1 if the modf
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_id | u32 | Modfile unique identifier. |
+
+# uninstallModfile
+
+```c++
+bool uninstallModfile(u32 modfile_id)
+```
+
+Removes the local modfile folder previously installed.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modfile_id | u32 | Modfile unique identifier. |
+
+# getInstalledModfileIds
+
+```c++
+std::vector<u32> getInstalledModfileIds()
+```
+
+Returns a std::vector containing the ids of the modfiles installed locally.
