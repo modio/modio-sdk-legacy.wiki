@@ -185,3 +185,52 @@ Returns the current percentage of the modfile downloaded. Returns -1 if the modf
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_id | u32 | Modfile unique identifier. |
+
+
+
+
+
+
+# modioUninstallModfile
+
+```c++
+bool modioUninstallModfile(u32 modfile_id);
+```
+
+C++ wrapper: [[Modfiles#uninstallmodfile]]
+
+Removes the locally installed modfile folder.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modfile_id | u32 | Modfile unique identifier. |
+
+
+
+
+
+
+# modioGetInstalledModfilesCount
+
+```c++
+u32 modioGetInstalledModfilesCount();
+```
+
+C++ wrapper: [[Modfiles#getinstalledmodfileids]]
+
+Returns the amount of modfiles installed locally.
+
+
+
+
+# modioGetInstalledModfileId
+
+```c++
+u32 modioGetInstalledModfileId(u32 index);
+```
+
+C++ wrapper: [[Modfiles#getinstalledmodfileids]]
+
+Returns the modfile id given the index. Use with [[#modioGetInstalledModfilesCount]] to know how many modfiles are currently installed.
