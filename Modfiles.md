@@ -159,7 +159,7 @@ Returns the current percentage of the modfile downloaded. Returns -1 if the modf
 bool uninstallModfile(u32 modfile_id)
 ```
 
-Removes the local modfile folder previously installed.
+Removes the locally installed modfile folder.
 
 ## Function parameters
 
