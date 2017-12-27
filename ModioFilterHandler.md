@@ -21,7 +21,7 @@ Sort by a column, on ascending or descending order.
 # modioSetFilterLimit
 
 ```c++
-void modioSetFilterLimit(ModioFilterHandler* filter, int limit)
+void modioSetFilterLimit(ModioFilterHandler* filter, u32 limit)
 ```
 
 API filtering parameter: [_limit (Limit)](https://docs.mod.io/#_limit-limit)
@@ -31,21 +31,22 @@ Limit the number of results for a request.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | ModioFilterHandler* | [[ModioFilterHandler]] object to be customized |
-| limit | int | Number of results |
+| limit | u32 | Number of results |
 
 # modioSetFilterOffset
 
 ```c++
-void modioSetFilterOffset(ModioFilterHandler* filter, int offset)
+void modioSetFilterOffset(ModioFilterHandler* filter, u32 offset)
 ```
 
 API filtering parameter: [_offset](https://docs.mod.io/#offset)
 
 Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [modioSetFilterLimit](#modiosetfilterlimit).
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter | ModioFilterHandler* | [[ModioFilterHandler]] object to be customized |
-| offset | int | Amount to registers to be excluded from the result ordered by id |
+| offset | u32 | Amount to registers to be excluded from the result ordered by id |
 
 # modioSetFilterFullTextSearch
 
