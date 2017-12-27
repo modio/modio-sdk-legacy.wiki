@@ -121,13 +121,13 @@ void modioSetNameid(ModioModHandler* mod_handler, char* name_id)
 ## modioSetModfile
 
 ```c++
-void modioSetModfile(ModioModHandler* mod_handler, int modfile)
+void modioSetModfile(ModioModHandler* mod_handler, u32 modfile)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| modfile | `int` | Modfile unique identifier |
+| modfile | `u32` | Modfile unique identifier |
 
 ## modioAddTag
 
