@@ -3,11 +3,11 @@ The ModioResponse object is a struct containing the response code, errors and cu
 ```c++
 struct ModioResponse
 {
-  int code;
-  int cursor_id;
-  int prev_id;
-  int next_id;
-  int result_count;
+  u32 code;
+  u32 cursor_id;
+  u32 prev_id;
+  u32 next_id;
+  u32 result_count;
   ModioError error;
 };
 ```
