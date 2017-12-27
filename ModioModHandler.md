@@ -7,11 +7,9 @@ struct ModioModHandler
   char* name;
   char* homepage;
   char* summary;
-  char* price;
-  char* stock;
   char* description;
-  char* metadata;
-  char* nameid;
+  char* metadata_blob;
+  char* name_id;
   char* modfile;
   ModioListNode* tags;
 };
@@ -25,11 +23,9 @@ struct ModioModHandler
 | name | `char*` | Name of the mod |
 | homepage | `char*` | Mod homepage URL |
 | summary | `char*` | Brief summary of the mod |
-| price | `double` | Sale price if applicable, in USD |
-| stock | `char*` | Artificially limit the amount of times the mod can be purchased |
 | description | `char*` | Description of the mod |
-| metadata | `char*` | Metadata for the mod |
-| nameid | `char*` | Unique SEO-friendly mod uri |
+| metadata_blob | `char*` | Metadata for the mod |
+| name_id | `char*` | Unique SEO-friendly mod uri |
 | modfile | `char*` | Modfile unique identifier |
 | tag | `ModioListNode*` | Add a tag to the mod |
 
@@ -89,28 +85,6 @@ void modioSetSummary(ModioModHandler* mod_handler, char* summary)
 | modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
 | summary | `char*` | Brief summary of the mod |
 
-## modioSetPrice
-
-```c++
-void modioSetPrice(ModioModHandler* mod_handler, double price)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| price | `double` | Sale price if applicable, in USD |
-
-## modioSetStock
-
-```c++
-void modioSetStock(ModioModHandler* mod_handler, int stock)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| stock | `int` | Artificially limit the amount of times the mod can be purchased |
-
 ## modioSetDescription
 
 ```c++
@@ -125,24 +99,24 @@ void modioSetDescription(ModioModHandler* mod_handler, char* description)
 ## modioSetMetadata
 
 ```c++
-void modioSetMetadata(ModioModHandler* mod_handler, char* metadata)
+void modioSetMetadata(ModioModHandler* mod_handler, char* metadata_blob)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| metadata | `char*` | Metadata for the mod |
+| metadata_blob | `char*` | Metadata for the mod |
 
 ## modioSetNameid
 
 ```c++
-void modioSetNameid(ModioModHandler* mod_handler, char* nameid)
+void modioSetNameid(ModioModHandler* mod_handler, char* name_id)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| nameid | `char*` | Unique SEO-friendly mod uri |
+| name_id | `char*` | Unique SEO-friendly mod uri |
 
 ## modioSetModfile
 
