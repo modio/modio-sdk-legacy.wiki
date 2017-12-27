@@ -21,7 +21,7 @@ struct ModioMod
   ModioModfile modfile;
   ModioRatings ratings;
   ModioTag* tags_array;
-  int tags_array_size;
+  u32 tags_array_size;
 };
 ```
 
