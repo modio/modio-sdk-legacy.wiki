@@ -48,26 +48,6 @@ void ModHandler::setSummary(const std::string& summary)
 | ---- | ---- | ----------- |
 | summary | `const std::string&` | Brief summary of the mod. |
 
-# setPrice
-
-```c++
-void ModHandler::setPrice(double price)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| price | `double` | Sale price if applicable, in USD. |
-
-# setStock
-
-```c++
-void ModHandler::setStock(u32 stock)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| stock | `u32` | Artificially limit the amount of times the mod can be purchased. |
-
 # setDescription
 
 ```c++
