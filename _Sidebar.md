@@ -9,10 +9,11 @@
   * [[Modfiles]]
   * [[Images]]
   * [[Tags]]
-* Helpers
+* Creators
   * [[FilterCreator]]
   * [[ModfileCreator]]
   * [[ModCreator]]
+* Editors
   * [[FilterEditor]]
   * [[ModfileEditor]]
 * Data Structures
@@ -39,10 +40,13 @@
     * [[Images (C compatible)]]
     * [[Tags (C compatible)]]
     * [[Logs]]
-  * Handlers
-    * [[ModioFilterHandler]]
-    * [[ModioModfileHandler]]
-    * [[ModioModHandler]]
+  * Creators
+    * [[ModioFilterCreator]]
+    * [[ModioModfileCreator]]
+    * [[ModioModCreator]]
+  * Editors
+    * [[ModioModfileEditor]]
+    * [[ModioModEditor]]
   * Data Structures
     * [[ModioResponse]]
     * [[ModioMod]]
