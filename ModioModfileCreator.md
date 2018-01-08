@@ -1,7 +1,7 @@
-Object needed to create and update [[Modfiles (C compatible)]]. Instead of editing the struct directly, we recommend you to customize it using the ModioModfileHandler [functions](#functions).
+Object needed to create and update [[Modfiles (C compatible)]]. Instead of editing the struct directly, we recommend you to customize it using the ModioModfileCreator [functions](#functions).
 
 ```c++
-struct ModioModfileHandler
+struct ModioModfileCreator
 {
   char* path;
   char* version;
@@ -21,66 +21,77 @@ struct ModioModfileHandler
 
 # Functions
 
-## modioInitModfileHandler
+## modioInitModfileCreator
 
 ```c++
-void modioInitModfileHandler(ModioModfileHandler* modfile_handler)
+void modioInitModfileCreator(ModioModfileCreator* modfile_creator)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
+| modfile_creator | `ModioModfileCreator*` | [[ModioModfileCreator]] object to customize |
 
-## modioSetModfilePath
+## modioSetModfileCreatorPath
 
 ```c++
-void modioSetModfilePath(ModioModfileHandler* modfile_handler, char* path)
+void modioSetModfileCreatorPath(ModioModfileCreator* modfile_creator, char* path)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
+| modfile_creator | `ModioModfileCreator*` | [[ModioModfileCreator]] object to customize |
 | path | `char*` | Local modfile path |
 
-## modioSetModfileVersion
+## modioSetModfileCreatorVersion
 
 ```c++
-void modioSetModfileVersion(ModioModfileHandler* modfile_handler, char* version)
+void modioSetModfileCreatorVersion(ModioModfileCreator* modfile_creator, char* version)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
+| modfile_creator | `ModioModfileCreator*` | [[ModioModfileCreator]] object to customize |
 | version | `char*` | The release version this file represents |
 
-## modioSetModfileChangelog
+## modioSetModfileCreatorChangelog
 
 ```c++
-void modioSetModfileChangelog(ModioModfileHandler* modfile_handler, char* changelog)
+void modioSetModfileCreatorChangelog(ModioModfileCreator* modfile_creator, char* changelog)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
+| modfile_creator | `ModioModfileCreator*` | [[ModioModfileCreator]] object to customize |
 | changelog | `char*` | List of all changes in this file release |
 
-## modioSetModfileActive
+## modioSetModfileCreatorActive
 
 ```c++
-void modioSetModfileActive(ModioModfileHandler* modfile_handler, bool active)
+void modioSetModfileCreatorActive(ModioModfileCreator* modfile_creator, bool active)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
+| modfile_creator | `ModioModfileCreator*` | [[ModioModfileCreator]] object to customize |
 | active | `bool` | Indicates if the file is accessible to public |
 
-## modioDeleteModfileHandler
+## modioSetModfileCreatorFilehash
 
 ```c++
-void modioDeleteModfileHandler(ModioModfileHandler* modfile_handler)
+void modioSetModfileCreatorFilehash(ModioModfileCreator* modfile_creator, char* filehash)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object to customize |
+| modfile_creator | `ModioModfileCreator*` | [[ModioModfileCreator]] object to customize |
+| filehash | `char*` | MD5 hash |
+
+## modioFreeModfileCreator
+
+```c++
+void modioFreeModfileCreator(ModioModfileCreator* modfile_creator)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| modfile_creator | `ModioModfileCreator*` | [[ModioModfileCreator]] object to customize |
