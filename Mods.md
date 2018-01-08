@@ -80,6 +80,42 @@ modio_instance.getUserMods(filter, [&](const modio::Response& response, const st
 });
 ```
 
+# getMod
+
+```c++
+void Instance::getMod(u32 mod_id, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback);
+```
+
+API endpoint used: [Get Mod](https://docs.mod.io/#get-mod)
+
+Get a mod by providing its id.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id   | `u32` | Mod's unique identifier. |
+| callback | `const std::function<void(const modio::Response& response, const modio::Mod& mod)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| mod     | `const modio::Mod& mod` | Returned mod. |
+
+## Example
+
+```c++
+modio_instance.getMod(mod_id, [&](const modio::Response& response, const modio::Mod& mod)
+{
+  if(response.code == 200)
+  {
+    //Mod successfully retrieved
+  }
+});
+```
+
 # addMod
 
 ```c++
