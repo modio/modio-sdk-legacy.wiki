@@ -9,10 +9,12 @@
   * [[Modfiles]]
   * [[Images]]
   * [[Tags]]
-* Handlers
-  * [[FilterHandler]]
-  * [[ModfileHandler]]
-  * [[ModHandler]]
+* Helpers
+  * [[FilterCreator]]
+  * [[ModfileCreator]]
+  * [[ModCreator]]
+  * [[FilterEditor]]
+  * [[ModfileEditor]]
 * Data Structures
   * [[Response]]
   * [[Mod]]
