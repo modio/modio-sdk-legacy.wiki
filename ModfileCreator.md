@@ -47,3 +47,13 @@ void ModfileHandler::setActive(bool active)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | active | `bool` | Indicates if the file is accessible to public. |
+
+# setFilehash
+
+```c++
+void ModfileHandler::setFilehash(const std::string& filehash)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filehash | `const std::string&` | MD5 hash of the modfile. |
