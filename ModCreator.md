@@ -11,7 +11,7 @@ ModCreator constructor.
 # setVisible
 
 ```c++
-void ModCreator::setLogoPath(u32 visible)
+void ModCreator::setVisible(u32 visible)
 ```
 
 | Name | Type | Description |
