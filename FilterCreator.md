@@ -1,11 +1,11 @@
-The [[FilterHandler]] is passed to [[Mods]] functions to filter the results.
+The [[FilterCreator]] is passed to [[Mods]] functions to filter the results.
 
 Filtering API documentation: [Filtering](https://docs.mod.io/#filtering)
 
 # setSort
 
 ```c++
-void FilterHandler::setSort(const std::string& field, bool ascending);
+void FilterCreator::setSort(const std::string& field, bool ascending);
 ```
 
 API filtering parameter: [_sort (Sort)](https://docs.mod.io/#_sort-sort)
@@ -20,7 +20,7 @@ Sort by a column, on ascending or descending order.
 # setLimit
 
 ```c++
-void FilterHandler::setLimit(u32 limit)
+void FilterCreator::setLimit(u32 limit)
 ```
 
 API filtering parameter: [_limit (Limit)](https://docs.mod.io/#_limit-limit)
@@ -34,7 +34,7 @@ Limit the number of results for a request.
 # setOffset
 
 ```c++
-void FilterHandler::setOffset(`u32` offset)
+void FilterCreator::setOffset(`u32` offset)
 ```
 
 API filtering parameter: [_offset](https://docs.mod.io/#offset)
@@ -48,7 +48,7 @@ Excludes a given amount of registers ordered by id. Use this to paginate your re
 # setCursor
 
 ```c++
-void FilterHandler::setCursor(`u32` cursor)
+void FilterCreator::setCursor(`u32` cursor)
 ```
 
 API filtering parameter: [_cursor](https://docs.mod.io/#cursor)
@@ -62,7 +62,7 @@ Excludes registers with an id lesser that the cursor value. Use this to paginate
 # setFullTextSearch
 
 ```c++
-void FilterHandler::setFullTextSearch(`const std::string&` text)
+void FilterCreator::setFullTextSearch(`const std::string&` text)
 ```
 
 API filtering parameter: [_q (Full text search)](https://docs.mod.io/#_q-full-text-search)
@@ -76,7 +76,7 @@ Full-text search is a lenient search filter that is only available if the object
 # addFieldValue
 
 ```c++
-void FilterHandler::addFieldValue(const std::string& field, const std::string& value)
+void FilterCreator::addFieldValue(const std::string& field, const std::string& value)
 ```
 
 Filters to the exact field's value match.
@@ -89,7 +89,7 @@ Filters to the exact field's value match.
 # addLikeField
 
 ```c++
-void FilterHandler::addLikeField(const std::string& field, const std::string& value)
+void FilterCreator::addLikeField(const std::string& field, const std::string& value)
 ```
 
 API filtering parameter: [_lk (Like)](https://docs.mod.io/#lk-like)
@@ -104,7 +104,7 @@ Where the string supplied matches the preceding column value. This is the equiva
 # addNotLikeField
 
 ```c++
-void FilterHandler::addNotLikeField(const std::string& field, const std::string& value)
+void FilterCreator::addNotLikeField(const std::string& field, const std::string& value)
 ```
 
 API filtering parameter: [-not-lk (Not like)](https://docs.mod.io/#not-lk-not-like)
@@ -119,7 +119,7 @@ Where the string supplied does not match the preceding column value. This is the
 # addInField
 
 ```c++
-void FilterHandler::addInField(`const std::string&` field, `const std::string&` value)
+void FilterCreator::addInField(`const std::string&` field, `const std::string&` value)
 ```
 
 API filtering parameter: [-in (In)](https://docs.mod.io/#in-in)
@@ -134,7 +134,7 @@ Where the supplied list of values appears in the preceding column value. This is
 # addNotInField
 
 ```c++
-void FilterHandler::addNotInField(const std::string& field, const std::string& value)
+void FilterCreator::addNotInField(const std::string& field, const std::string& value)
 ```
 
 API filtering parameter: [-not-in (Not In)](https://docs.mod.io/#not-in-not-in)
@@ -149,7 +149,7 @@ Where the supplied list of values does not in the preceding column value. This i
 # addMinField
 
 ```c++
-void FilterHandler::addMinField(const std::string& field, double value)
+void FilterCreator::addMinField(const std::string& field, double value)
 ```
 
 API filtering parameter: [-min (Min)](https://docs.mod.io/#min-min)
@@ -164,7 +164,7 @@ Where the preceding column value is greater than or equal to the value specified
 # addMaxField
 
 ```c++
-void FilterHandler::addMaxField(const std::string& field, double value)
+void FilterCreator::addMaxField(const std::string& field, double value)
 ```
 
 API filtering parameter: [-max (Max)](https://docs.mod.io/#max-max)
@@ -179,7 +179,7 @@ Where the preceding column value is smaller than or equal to the value specified
 # addSmallerThanField
 
 ```c++
-void FilterHandler::addSmallerThanField(const std::string& field, double value)
+void FilterCreator::addSmallerThanField(const std::string& field, double value)
 ```
 
 API filtering parameter: [-st (Smaller Than)](https://docs.mod.io/#st-smaller-than)
@@ -194,7 +194,7 @@ Where the preceding column value is smaller than the value specified.
 # addGreaterThanField
 
 ```c++
-void FilterHandler::addGreaterThanField(const std::string& field, double value)
+void FilterCreator::addGreaterThanField(const std::string& field, double value)
 ```
 
 API filtering parameter: [-gt (Greater Than)](https://docs.mod.io/#gt-greater-than)
@@ -209,7 +209,7 @@ Where the preceding column value is greater than the value specified.
 # addNotEqualField
 
 ```c++
-void FilterHandler::addNotEqualField(const std::string& field, const std::string& value)
+void FilterCreator::addNotEqualField(const std::string& field, const std::string& value)
 ```
 
 API filtering parameter: [-not (Not Equal To)](https://docs.mod.io/#not-not-equal-to)
