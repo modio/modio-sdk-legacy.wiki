@@ -1,0 +1,49 @@
+Object needed to create and update [[Modfiles]].
+
+# ModfileHandler
+
+```c++
+ModfileHandler::ModfileHandler()
+```
+
+ModfileHandler constructor.
+
+# setPath
+
+```c++
+void ModfileHandler::setPath(const std::string& path)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| path | `const std::string& path` | Local modfile path. |
+
+# setVersion
+
+```c++
+void ModfileHandler::setVersion(const std::string& path version)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| version | `const std::string& path` | The release version this file represents. |
+
+# setChangelog
+
+```c++
+void ModfileHandler::setChangelog(const std::string& path changelog)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| changelog | `const std::string& path` | List of all changes in this file release. |
+
+# setActive
+
+```c++
+void ModfileHandler::setActive(bool active)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| active | `bool` | Indicates if the file is accessible to public. |
