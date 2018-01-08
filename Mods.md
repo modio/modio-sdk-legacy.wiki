@@ -39,6 +39,47 @@ modio_instance.getMods(filter, [&](const modio::Response& response, const std::v
 });
 ```
 
+# getUserMods
+
+```c++
+void Instance::getUserMods(modio::Filter& filter, const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>& callback);
+```
+
+API endpoint used: [Get User Mods](https://docs.mod.io/#get-user-mods)
+
+Get all mods the authenticated user added or is a team member of, can be filtered using the [[FilterHandler]] handle.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter   | `modio::Filter& filter` | [[FilterHandler]] object to be customized. |
+| callback | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| mods     | `const std::vector<modio::Mod>` | Vector containing the returned mods. |
+
+## Example
+
+```c++
+modio::Filter filter;
+filter.setFilterLimit(3);
+filter.addFilterLikeField("name", "Example Mod");
+filter.addFilterLikeField("description", "This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
+
+modio_instance.getUserMods(filter, [&](const modio::Response& response, const std::vector<modio::Mod> & mods)
+{
+  if(response.code == 200)
+  {
+    //Mod data successfully retrieved
+  }
+});
+```
+
 # addMod
 
 ```c++
