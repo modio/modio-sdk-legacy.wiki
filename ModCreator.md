@@ -8,6 +8,16 @@ ModCreator::ModCreator()
 
 ModCreator constructor.
 
+# setVisible
+
+```c++
+void ModCreator::setLogoPath(u32 visible)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| visible | `u32` | Mod's visibility. |
+
 # setLogoPath
 
 ```c++
