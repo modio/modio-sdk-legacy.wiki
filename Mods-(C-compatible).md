@@ -50,6 +50,106 @@ modioSetFilterLimit(&filter,3);
 modioGetMods(NULL,filter, &onModsGet);
 ```
 
+# modioGetUserMods
+
+```c++
+void modioGetUserMods(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioMod mods[], u32 mods_size));
+
+```
+
+Wrapped by: [[Mods#modiogetusermods]]
+
+API endpoint used: [Get User Mods](https://docs.mod.io/#get-user-mods)
+
+Browse mods on mod.io, can be filtered using the [[FilterHandler]] handle.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| filter   | `ModioFilterHandler*` | [[ModioFilterHandler]] object to be customized. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioMod* mods, int mods_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+ModioResponse* response, ModioMod* mods, int mods_size)
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object    | `void*` | Context parameter. |
+| response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| mods      | `ModioMod*` | [[ModioMod]] array containing the returned mods. |
+| mods_size | `int` | Mod array size. |
+
+## Example
+
+```c++
+
+void onModsGet(void* object, ModioResponse response, ModioMod* mods, int mods_size)
+{
+  if(response.code == 200)
+  {
+    //Mods retrieved successfully
+  }
+}
+
+[...]
+
+ModioFilterHandler filter;
+modioInitFilter(&filter);
+modioSetFilterLimit(&filter,3);
+
+modioGetUserMods(NULL,filter, &onModsGet);
+```
+
+# modioGetMod
+
+```c++
+void modioGetMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMod mods));
+```
+
+Wrapped by: [[Mods#modiogetusermods]]
+
+API endpoint used: [Get Mod](https://docs.mod.io/#get-mod)
+
+Get a mod by providing its id.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| mod_id   | `u32` | Mod's unique id. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioMod mod)` | Function called once the process finished. |
+
+## Callback parameters
+
+ModioResponse* response, ModioMod* mods, int mods_size)
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object    | `void*` | Context parameter. |
+| response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| mod      | `ModioMod` | [[ModioMod]] object returned. |
+
+## Example
+
+```c++
+
+void onModGet(void* object, ModioResponse response, ModioMod mod)
+{
+  if(response.code == 200)
+  {
+    //Mod retrieved successfully
+  }
+}
+
+[...]
+
+modioGetMod(&context_object.wait, mod_id, &onModGet);
+```
+
 # modioAddMod
 
 ```c++
