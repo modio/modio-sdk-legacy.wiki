@@ -1,17 +1,17 @@
 Object needed to create and update [[Mods]].
 
-# ModHandler
+# ModCreator
 
 ```c++
-ModHandler::ModHandler()
+ModCreator::ModCreator()
 ```
 
-ModHandler constructor.
+ModCreator constructor.
 
 # setLogoPath
 
 ```c++
-void ModHandler::setLogoPath(const std::string& logo_path)
+void ModCreator::setLogoPath(const std::string& logo_path)
 ```
 
 | Name | Type | Description |
@@ -21,27 +21,27 @@ void ModHandler::setLogoPath(const std::string& logo_path)
 # setName
 
 ```c++
-void ModHandler::setName(const std::string& name)
+void ModCreator::setName(const std::string& name)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | name | `const std::string&` | Name of the mod. |
 
-# setHomepage
+# setNameid
 
 ```c++
-void ModHandler::setHomepage(const std::string& homepage)
+void ModCreator::setNameid(const std::string& nameid)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| homepage | `const std::string&` | Mod homepage URL. |
+| nameid | `const std::string&` | Unique SEO-friendly mod uri. |
 
 # setSummary
 
 ```c++
-void ModHandler::setSummary(const std::string& summary)
+void ModCreator::setSummary(const std::string& summary)
 ```
 
 | Name | Type | Description |
@@ -51,47 +51,37 @@ void ModHandler::setSummary(const std::string& summary)
 # setDescription
 
 ```c++
-void ModHandler::setDescription(const std::string& description)
+void ModCreator::setDescription(const std::string& description)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | description | `const std::string&` | Description of the mod. |
 
+# setHomepage
+
+```c++
+void ModCreator::setHomepage(const std::string& homepage)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| homepage | `const std::string&` | Mod homepage URL. |
+
 # setMetadata
 
 ```c++
-void ModHandler::setMetadata(const std::string& metadata)
+void ModCreator::setMetadataBlob(const std::string& metadata_blob)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| metadata | `const std::string&` | Metadata for the mod. |
-
-# setNameid
-
-```c++
-void ModHandler::setNameid(const std::string& nameid)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| nameid | `const std::string&` | Unique SEO-friendly mod uri. |
-
-# setModfile
-
-```c++
-void ModHandler::setModfile(u32 modfile)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile | `u32` | Modfile unique identifier. |
+| metadata_blob | `const std::string&` | Metadata for the mod. |
 
 # addTag
 
 ```c++
-void ModHandler::addTag(const std::string& tag)
+void ModCreator::addTag(const std::string& tag)
 ```
 
 | Name | Type | Description |
