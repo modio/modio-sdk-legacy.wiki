@@ -1,7 +1,7 @@
-Object needed to create and update [[Mods (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the ModioModHandler [functions](#functions).
+Object needed to create and update [[Mods (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the ModioModCreator [functions](#functions).
 
 ```c++
-struct ModioModHandler
+struct ModioModCreator
 {
   char* logo;
   char* name;
@@ -31,121 +31,121 @@ struct ModioModHandler
 
 # Functions
 
-## modioInitModHandler
+## modioInitModCreator
 
 ```c++
-void modioInitModHandler(ModioModHandler* mod_handler)
+void modioInitModCreator(ModioModCreator* mod_creator)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
 
-## modioSetLogoPath
+## modioSetModCreatorVisible
 
 ```c++
-void modioSetLogoPath(ModioModHandler* mod_handler, char* logo_path)
+void modioSetModCreatorVisible(ModioModCreator* mod_creator, bool visible)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| visible | `u32` | Mod's visibility |
+
+## modioSetModCreatorLogoPath
+
+```c++
+void modioSetModCreatorLogoPath(ModioModCreator* mod_creator, char* logo_path)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
 | logo_path | `char*` | Logo local path |
 
-## modioSetName
+## modioSetModCreatorName
 
 ```c++
-void modioSetName(ModioModHandler* mod_handler, char* name)
+void modioSetModCreatorName(ModioModCreator* mod_creator, char* name)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
 | name | `char*` | Name of the mod |
 
-## modioSetHomepage
+## modioSetModCreatorNameid
 
 ```c++
-void modioSetHomepage(ModioModHandler* mod_handler, char* homepage)
+void modioSetModCreatorNameid(ModioModCreator* mod_creator, char* name_id)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| homepage | `char*` | Mod homepage URL |
-
-## modioSetSummary
-
-```c++
-void modioSetSummary(ModioModHandler* mod_handler, char* summary)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| summary | `char*` | Brief summary of the mod |
-
-## modioSetDescription
-
-```c++
-void modioSetDescription(ModioModHandler* mod_handler, char* description)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| description | `char*` | Description of the mod |
-
-## modioSetMetadata
-
-```c++
-void modioSetMetadata(ModioModHandler* mod_handler, char* metadata_blob)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| metadata_blob | `char*` | Metadata for the mod |
-
-## modioSetNameid
-
-```c++
-void modioSetNameid(ModioModHandler* mod_handler, char* name_id)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
 | name_id | `char*` | Unique SEO-friendly mod uri |
 
-## modioSetModfile
+## modioSetModCreatorSummary
 
 ```c++
-void modioSetModfile(ModioModHandler* mod_handler, u32 modfile)
+void modioSetModCreatorSummary(ModioModCreator* mod_creator, char* summary)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
-| modfile | `u32` | Modfile unique identifier |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| summary | `char*` | Brief summary of the mod |
 
-## modioAddTag
+## modioSetModCreatorDescription
 
 ```c++
-void modioAddTag(ModioModHandler* mod_handler, char* tag)
+void modioSetModCreatorDescription(ModioModCreator* mod_creator, char* description)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| description | `char*` | Description of the mod |
+
+## modioSetModCreatorHomepage
+
+```c++
+void modioSetModCreatorHomepage(ModioModCreator* mod_creator, char* homepage)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| homepage | `char*` | Mod homepage URL |
+
+## modioSetModCreatorMetadataBlob
+
+```c++
+void modioSetModCreatorMetadataBlob(ModioModCreator* mod_creator, char* metadata_blob)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| metadata_blob | `char*` | Metadata for the mod |
+
+## modioAddModCreatorTag
+
+```c++
+void modioAddModCreatorTag(ModioModCreator* mod_creator, char* tag)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
 | tag | `char*` | Add a tag to the mod |
 
-## modioFreeModHandler
+## modioFreeModCreator
 
 ```c++
-void modioFreeModHandler(ModioModHandler* mod_handler)
+void modioFreeModCreator(ModioModCreator* mod_creator)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_handler | `ModioModHandler*` | [[ModioModHandler]] object to customize |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
