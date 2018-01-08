@@ -1,27 +1,17 @@
 Object needed to create and update [[Modfiles]].
 
-# ModfileHandler
+# ModfileEditor
 
 ```c++
-ModfileHandler::ModfileHandler()
+ModfileEditor::ModfileEditor()
 ```
 
-ModfileHandler constructor.
-
-# setPath
-
-```c++
-void ModfileHandler::setPath(const std::string& path)
-```
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| path | `const std::string& path` | Local modfile path. |
+ModfileEditor constructor.
 
 # setVersion
 
 ```c++
-void ModfileHandler::setVersion(const std::string& path version)
+void ModfileEditor::setVersion(const std::string& path version)
 ```
 
 | Name | Type | Description |
@@ -31,7 +21,7 @@ void ModfileHandler::setVersion(const std::string& path version)
 # setChangelog
 
 ```c++
-void ModfileHandler::setChangelog(const std::string& path changelog)
+void ModfileEditor::setChangelog(const std::string& path changelog)
 ```
 
 | Name | Type | Description |
@@ -41,7 +31,7 @@ void ModfileHandler::setChangelog(const std::string& path changelog)
 # setActive
 
 ```c++
-void ModfileHandler::setActive(bool active)
+void ModfileEditor::setActive(bool active)
 ```
 
 | Name | Type | Description |
