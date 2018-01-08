@@ -11,10 +11,10 @@
   * [[Tags]]
 * Creators
   * [[FilterCreator]]
-  * [[ModfileCreator]]
   * [[ModCreator]]
+  * [[ModfileCreator]]
 * Editors
-  * [[FilterEditor]]
+  * [[ModEditor]]
   * [[ModfileEditor]]
 * Data Structures
   * [[Response]]
@@ -42,11 +42,11 @@
     * [[Logs]]
   * Creators
     * [[ModioFilterCreator]]
-    * [[ModioModfileCreator]]
     * [[ModioModCreator]]
+    * [[ModioModfileCreator]]
   * Editors
-    * [[ModioModfileEditor]]
     * [[ModioModEditor]]
+    * [[ModioModfileEditor]]
   * Data Structures
     * [[ModioResponse]]
     * [[ModioMod]]
