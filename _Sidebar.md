@@ -34,7 +34,7 @@
 * Constants
   * [[Mod visibility]]
   * [[Mod status]]
-  * [[Modfile state]]
+  * [[Modfile states]]
 * C Compatibility
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
