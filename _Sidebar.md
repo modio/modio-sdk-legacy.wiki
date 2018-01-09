@@ -31,6 +31,10 @@
   * [[Filehash]]
 * Debugging
   * [[Response Codes]]
+* Constants
+  * [[Mod visiblity]]
+  * [[Mod status]]
+  * [[Modfile state]]
 * C Compatibility
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
