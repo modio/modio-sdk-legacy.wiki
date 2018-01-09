@@ -1,6 +1,6 @@
 This page shows how to compile the mod.io SDK shared library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started Guide|Home]] instead.
 
-Mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/), [Minizip](http://www.winimage.com/zLibDll/minizip.html) and [Pthread](http://www.gnu.org/software/hurd/libpthread.html). VisualC++, MinGW, GCC and Clang are supported. In order to build it run the makefile compatible with your compiler.
+Mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [Zlib](https://zlib.net/) and [Minizip](http://www.winimage.com/zLibDll/minizip.html). VisualC++, MinGW, GCC and Clang are supported. In order to build it run the makefile compatible with your compiler.
 
 # Windows
 
@@ -13,7 +13,10 @@ In order to compile using the [Visual C++ Redistributable](https://www.microsoft
 ### Build
 
     cd src
-    nmake -f MakefileVisual
+    mkdir build
+    cd build
+    cmake -G"Nmake Makefiles" ..
+    nmake
 
 This will generate the import library `modio.lib` and the dynamic library `modio.dll` under the src/ directory.
 
@@ -25,8 +28,12 @@ This will generate the import library `modio.lib` and the dynamic library `modio
 * Install the [32 bits Microsoft Visual C++ Redistributable](http://www.microsoft.com/download/en/details.aspx?id=5555)
 
 ### Build
+
     cd src
-    mingw32-make -f MakefileMingW
+    mkdir build
+    cd build
+    cmake -G"MinGW Makefiles" ..
+    mingw32-make
 
 This will generate the import library `modio.a` and the dynamic library `modio.dll` under the src/ directory.
 
@@ -44,10 +51,12 @@ Install the following dependencies:
 
 ### Build
 
-    cd src
+    mkdir build
+    cd build
+    cmake ..
     make
 
-This will generate the shared library `modio.so` library under the src/ directory.
+This will generate the shared library `libmodio.so` library under the build/ directory.
 
 # OSX
 
@@ -57,7 +66,9 @@ Install the build essentials shipped with XCode.
 
 ### Build
 
-    cd src
-    make -f MakefileClang
+    mkdir build
+    cd build
+    cmake ..
+    make
 
-This will generate the shared library `modio.dylib` library under the src/ directory.
+This will generate the shared library `libmodio.dylib` library under the build/ directory.
