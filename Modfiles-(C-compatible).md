@@ -1,7 +1,7 @@
 # modioAddModfile
 
 ```c++
-void modioAddModfile(void* object, u32 mod_id, ModioModfileHandler* modfile_handler, void (*callback)
+void modioAddModfile(void* object, u32 mod_id, ModioModfileCreator* modfile_creator, void (*callback)
 (void* object, ModioResponse response, const ModioModfile& modfile));
 ```
 
@@ -17,7 +17,7 @@ Uploads a file to a corresponding mod.
 | ---- | ---- | ----------- |
 | object          | `void*` | Context parameter. |
 | mod_id          | `u32` | Mod's unique identifier. |
-| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be added. |
+| modfile_creator | `ModioModfileCreator*` | [[ModioModfileCreator]] object containing the data that will be added. |
 | callback        | `void (*callback) (void* object, ModioResponse response, const ModioModfile& modfile)` | Function called once the process finished. |
 
 ## Callback parameters
@@ -42,19 +42,19 @@ void onModfileAdded(void* object, ModioResponse response, ModioModfile modfile)
 
 [...]
 
-ModioModfileHandler modfile_handler;
-modioInitModfileHandler(&modfile_handler);
-modioSetModfilePath(&modfile_handler, "ModExample/modfile/");
-modioSetModfileVersion(&modfile_handler, "v1.1.0");
-modioSetModfileChangelog(&modfile_handler, "This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
+ModioModfileCreator modfile_creator;
+modioInitModfileCreator(&modfile_creator);
+modioSetModfilePath(&modfile_creator, "ModExample/modfile/");
+modioSetModfileVersion(&modfile_creator, "v1.1.0");
+modioSetModfileChangelog(&modfile_creator, "This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
 
-modioAddModfile(NULL, mod.id, modfile_handler, &onModfileAdded);
+modioAddModfile(NULL, mod.id, modfile_creator, &onModfileAdded);
 ```
 
 # modioEditModfile
 
 ```c++
-void modioEditModfile(void* object, u32 mod_id, u32 modfile_id, ModioModfileHandler* modfile_handler, void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile));
+void modioEditModfile(void* object, u32 mod_id, u32 modfile_id, ModioModfileEditor* modfile_editor, void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile));
 ```
 
 C++ wrapper: [[Modfiles#modioeditmodfile]]
@@ -70,7 +70,7 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 | object          | `void*` | Mod's unique identifier. |
 | mod_id          | `u32` | Mod's unique identifier. |
 | modfile_id      | `u32` | Modfile's unique identifier. |
-| modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be edited. |
+| modfile_editor | `ModioModfileEditor*` | [[ModioModfileEditor]] object containing the data that will be edited. |
 | callback   | `void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile)` | Function called once the process finished. |
 
 ## Callback parameters
@@ -94,12 +94,12 @@ void onModfileEdited(void* object, ModioResponse response, ModioModfile modfile)
 
 [...]
 
-ModioModfileHandler modfile_handler;
-modioInitModfileHandler(&modfile_handler);
-modioSetModfileActive(&modfile_handler,false);
-modioSetModfileChangelog(&modfile_handler,(char*)"Stuff was changed on this mod via the examples.");
+ModioModfileEditor modfile_editor;
+modioInitModfileEditor(&modfile_editor);
+modioSetModfileActive(&modfile_editor,false);
+modioSetModfileChangelog(&modfile_editor,(char*)"Stuff was changed on this mod via the examples.");
 
-modioEditModfile(NULL, mod.id, modfile.id, modfile_handler, &onModfileEdited);
+modioEditModfile(NULL, mod.id, modfile.id, modfile_editor, &onModfileEdited);
 ```
 
 # modioInstallModfile
