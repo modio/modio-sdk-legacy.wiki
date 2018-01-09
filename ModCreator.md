@@ -16,14 +16,7 @@ void ModCreator::setVisible(u32 visible)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| visible | `u32` | Mod's visibility. |
-
-## Mod visible states
-
-| Name | Value | Description |
-| ---- | ---- | ----------- |
-| `MODIO_HIDDEN` | 0 | Resource is hidden and only returned via the [[Mods#getusermods]] method for the authenticated user. |
-| `MODIO_PUBLIC` | 1 | Resource is visible and returned via all functions. |
+| visible | `u32` | [[Mod visibility]] value. |
 
 # setLogoPath
 
