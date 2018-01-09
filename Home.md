@@ -6,7 +6,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 
 * [[Home]]
 * [[Getting Started]]: Setup mod.io SDK into your game or modding tool.
-* **SDK Methods**
+* **SDK Methods:**
   * [[Initialization]]: Initialize the SDK before accessing the functionality.
   * [[User Authentication]]: Login using our simple email authentication flow.
   * [[Mods]]: Browse, Download, create, update and delete mods.
@@ -20,7 +20,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 * **Editors:** Customizables that help us editing objects.
   * [[ModEditor]]
   * [[ModfileEditor]]
-* **Data Structures** List of all C++ classes representing mod.io schemas.
+* **Data Structures:** List of all C++ classes representing mod.io schemas.
   * [[Response]]
   * [[Mod]]
   * [[Modfile]]
@@ -33,7 +33,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * [[Logo]]
   * [[RatingSummary]]
   * [[Filehash]]
-* **Constants:**
+* **Constants:** Learn about the constant definitions values expected as parameters or returned by the SDK.
   * [[Mod visibility]]
   * [[Mod status]]
   * [[Modfile states]]
