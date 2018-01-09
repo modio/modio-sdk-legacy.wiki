@@ -1,4 +1,4 @@
-Object needed to create a [[Mod]] using the [[addMod|Mods#addMod]] method.
+Object needed to create a [[Mod]] using the [[addMod|Mods#addmod]] method.
 
 # ModCreator
 
