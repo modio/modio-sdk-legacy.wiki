@@ -35,6 +35,7 @@
   * [[Mod visibility]]
   * [[Mod status]]
   * [[Modfile states]]
+  * [[Debug levels]]
 * C Compatibility
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
