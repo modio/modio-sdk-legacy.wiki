@@ -1,7 +1,7 @@
 # addModfile
 
 ```c++
-void Instance::addModfile(u32 mod_id, modio::ModfileHandler& modfile_handler, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
+void Instance::addModfile(u32 mod_id, modio::ModfileCreator& modfile_creator, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
 ```
 
 API endpoint used: [Add Mod File](https://docs.mod.io/#add-mod-file)
@@ -13,7 +13,7 @@ Uploads a file to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id          | `u32` | Mod's unique identifier. |
-| modfile_handler | `modio::ModfileHandler&` | [[ModfileHandler]] object containing the data that will be added. |
+| modfile_creator | `modio::ModfileCreator&` | [[ModfileCreator]] object containing the data that will be added. |
 | callback        | `const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>&` | Function called once the process finished. |
 
 ## Callback parameters
@@ -27,12 +27,12 @@ Uploads a file to a corresponding mod.
 ## Example:
 
 ```c++
-modio::ModfileHandler modfile_handler;
-modfile_handler.setModfilePath("ModExample/modfile/");
-modfile_handler.setModfileVersion("v1.1.0");
-modfile_handler.setModfileChangelog("This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
+modio::ModfileCreator modfile_creator;
+modfile_creator.setModfilePath("ModExample/modfile/");
+modfile_creator.setModfileVersion("v1.1.0");
+modfile_creator.setModfileChangelog("This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
 
-modio_instance.addModfile(requested_mod.id, modfile_handler, [&](const modio::Response& response, const modio::Modfile& modfile)
+modio_instance.addModfile(requested_mod.id, modfile_creator, [&](const modio::Response& response, const modio::Modfile& modfile)
 {
   if(response.code == 201)
   {
@@ -44,7 +44,7 @@ modio_instance.addModfile(requested_mod.id, modfile_handler, [&](const modio::Re
 # editModfile
 
 ```c++
-void Instance::editModfile(u32 mod_id, u32 modfile_id, modio::ModfileHandler& modfile_handler, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
+void Instance::editModfile(u32 mod_id, u32 modfile_id, modio::ModfileEditor& modfile_editor, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
 ```
 
 API endpoint used: [Edit Mod File](https://docs.mod.io/#edit-mod-file)
@@ -57,7 +57,7 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 | ---- | ---- | ----------- |
 | mod_id     | `u32` | Mod's unique identifier. |
 | modfile_id | `u32` | Modfile's unique identifier. |
-| modfile_handler | `modio::ModfileHandler&` | [[ModfileHandler]] object containing the data that will be edited. |
+| modfile_editor | `modio::ModfileEditor&` | [[ModfileEditor]] object containing the data that will be edited. |
 | callback   | `const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>&` | Function called once the process finished. |
 
 ## Callback parameters
@@ -70,11 +70,11 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 ## Example
 
 ```c++
-modio::ModfileHandler modfile_handler;
-modfile_handler.setModfileActive(true);
-modfile_handler.setModfileChangelog("Stuff was changed on this mod via the examples.");
+modio::ModfileEditor modfile_editor;
+modfile_editor.setModfileActive(true);
+modfile_editor.setModfileChangelog("Stuff was changed on this mod via the examples.");
 
-mod.editModfile(requested_mod.id, requested_mod.modfile.id, modfile_handler, [&](const modio::Response& response, const modio::Modfile& modfile)
+mod.editModfile(requested_mod.id, requested_mod.modfile.id, modfile_editor, [&](const modio::Response& response, const modio::Modfile& modfile)
 {
   if(response.code == 200)
   {
