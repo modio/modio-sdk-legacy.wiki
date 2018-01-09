@@ -44,7 +44,7 @@
     * [[Modfiles (C compatible)]]
     * [[Images (C compatible)]]
     * [[Tags (C compatible)]]
-    * [[Logs]]
+    * [[Logs (C compatible)]]
   * Creators
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
