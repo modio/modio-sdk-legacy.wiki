@@ -1,4 +1,4 @@
-Logs let you track the progress and output from the core libraries used by mod.io SDK. They are written in the `log` file located in the mod.io/ directory. You can use the `setDebugMode` to set the debug level to `verbose` or `error`.
+Logs let you track the progress and output from the core libraries used by mod.io SDK. They are written in the `log` file located in the mod.io/ directory.
 
 ## setDebugMode
 
