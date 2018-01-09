@@ -32,7 +32,7 @@
 * Debugging
   * [[Response Codes]]
 * Constants
-  * [[Mod visiblity]]
+  * [[Mod visibility]]
   * [[Mod status]]
   * [[Modfile state]]
 * C Compatibility
