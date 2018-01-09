@@ -10,12 +10,4 @@ Sets the logs debug level written on the `log` file located at the mod.io SDK ro
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| debug_mode | DebugMode | Log level. |
-
-## Possible debug mods
-
-| Name | Value | Description |
-| ---- | ---- | ----------- |
-| `MODIO_DEBUGLEVEL_LOG` | 2 | Log debug level |
-| `MODIO_DEBUGLEVEL_WARNING` | 1 | Warning debug level |
-| `MODIO_DEBUGLEVEL_ERROR` | 0 | Error debug level |
+| debug_mode | u32 | [[Debug level]] value |
