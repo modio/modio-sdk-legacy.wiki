@@ -10,23 +10,23 @@ Download the latest version of the SDK from [the github releases page](https://g
 
 ## Windows Visual C++
 
-Link the provided import library `modio.lib` and place all the provided DLL files next to your executable.
-The import library is located at `lib/visualc++/` and the DLLs at `bin/visualc++/`.
+Link the provided import library `libmodio.lib` and place all the libmodio.dll next to your executable.
+The import library is located at `lib/visualc++/` and the DLL at `bin/visualc++/`.
 
 ## Windows MinGW
 
-Link the provided import library `modio.a` and place all the provided DLL files next to your executable.
+Link the provided import library `libmodio.a` and place all the libmodio.dll files next to your executable.
 The import library is located at `lib/mingw/` and the DLLs at `bin/mingw/`.
 
 **Note:** mod.io is compiled using C++11 so you will need to add the `-std=c++11` compiler flag.
 
 ## Linux GCC
 
-mod.io SDK uses LibCurl, Zlib, Minizip and Pthread. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
+mod.io SDK uses LibCurl and Zlib. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
 
     apt-get install g++ libcurl4-openssl-dev zlib1g-dev libpthread-stubs0-dev
 
-Link the the provided shared library `modio.so` located in the `lib/linux/` directory.
+Link the the provided shared library `libmodio.so` located in the `lib/linux/` directory.
 
 **Note:** mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
@@ -34,7 +34,7 @@ Link the the provided shared library `modio.so` located in the `lib/linux/` dire
 
 Install Clang shipped with the XCode build essentials. This will install all mod.io SDK dependencies so no additional setup is required.
 
-Link the the provided shared library `modio.dylib` located in the `lib/osx/` directory.
+Link the the provided shared library `libmodio.dylib` located in the `lib/osx/` directory.
 
 **Note:** mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
@@ -47,7 +47,7 @@ Add the provided `include/` directory to your compiler's include path.
 That's it! You should be able to use the mod.io SDK on your project.
 
 ```c++
-#include "ModIOInstance.h"
+#include "modio.h"
 
 int main()
 {
@@ -68,11 +68,9 @@ The following are complete Makefile examples that shows how to link and import m
 
 CC = cl.exe
 CFLAGS = /EHsc /MD
-SOURCES = Example.cpp
-LIBRARIES = modio.lib
 
 build:
- $(CC) $(CFLAGS) $(SOURCES) /I ModIOSDK/include /link $(LIBRARIES) /SUBSYSTEM:CONSOLE
+	$(CC) $(CFLAGS) main.cpp modio.lib /I include
 ```
 
 ## MinGW
@@ -104,20 +102,10 @@ $(EXECUTABLE): $(OBJECTS)
 #run with the 'make' command
 
 CC=g++
-CFLAGS=-c -Wall -std=c++11
-LDFLAGS=-lcurl -pthread -lz
-SOURCES=Example.cpp
-OBJECTS=$(SOURCES:.cpp=.o)
-EXECUTABLE=Example
-LIBRARIES=modio.so
+CFLAGS=-Wall -std=c++11
 
-all: $(SOURCES) $(EXECUTABLE)
-
-$(EXECUTABLE): $(OBJECTS)
-	$(CC) $(LDFLAGS) $(OBJECTS) $(LIBRARIES) -o $@
-
-.cpp.o:
-	$(CC) $(CFLAGS) $< -o $@ -I ModIOSDK/include
+all: main.cpp
+	$(CC) $(CFLAGS) main.cpp -o example -I ./include libmodio.so -lcurl -Wl,-rpath .
 ```
 
 ## Clang
@@ -125,20 +113,9 @@ $(EXECUTABLE): $(OBJECTS)
 ```Makefile
 #Makefile
 #run with the 'make' command
-
 CC=clang++
-CFLAGS=-c -Wall -std=c++11
-LDFLAGS=-lcurl -lz
-SOURCES=Example.cpp
-OBJECTS=$(SOURCES:.cpp=.o)
-EXECUTABLE=Example
-LIBRARIES=modio.dylib
+CFLAGS=-Wall -std=c++11
 
-all: $(SOURCES) $(EXECUTABLE)
-
-$(EXECUTABLE): $(OBJECTS)
-	$(CC) $(LDFLAGS) $(OBJECTS) $(LIBRARIES) -o $@
-
-.cpp.o:
-	$(CC) $(CFLAGS) $< -o $@ -I ../include
+all: main.cpp
+	$(CC) $(CFLAGS) main.cpp -o example -I ./include libmodio.dylib -Wl,-rpath .
 ```
