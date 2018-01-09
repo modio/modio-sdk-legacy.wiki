@@ -123,21 +123,13 @@ modio_instance.installModfile(requested_mod.modfile, "mods_dir/modfile", [&](con
 u32 Instance::getModfileState(u32 modfile_id)
 ```
 
-Returns the current state of the downloads.
+Returns the current state of the downloads. See all the possible [[Modfile states]] returned.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_id | u32 | Modfile unique identifier. |
-
-## Possible modfile states
-
-| Name | Value | Description |
-| ---- | ---- | ----------- |
-| `MODIO_MODFILE_NOT_INSTALLED` | 0 | The modfile is not installed. |
-| `MODIO_MODFILE_INSTALLED` | 1 | The modfile is installed. |
-| `MODIO_MODFILE_INSTALLING` | 2 | The modfile is being installed. |
 
 # getModfileDownloadPercentage
 
