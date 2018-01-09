@@ -1,4 +1,4 @@
-Object needed to create [[Modfiles]] using the [[addModfile|Modfiles#addmodfile]] method.
+Object needed to create a [[Modfile]] using the [[addModfile|Modfiles#addmodfile]] method.
 
 # ModfileHandler
 
