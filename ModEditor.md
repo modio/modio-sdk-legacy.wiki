@@ -18,6 +18,13 @@ void ModEditor::setLogoPath(u32 visible)
 | ---- | ---- | ----------- |
 | visible | `u32` | Mod's visibility. |
 
+## Mod visible states
+
+| Name | Value | Description |
+| ---- | ---- | ----------- |
+| `MODIO_HIDDEN` | 0 | Resource is hidden and only returned via the [[Mods#getusermods]] method for the authenticated user. |
+| `MODIO_PUBLIC` | 1 | Resource is visible and returned via all functions. |
+
 # setStatus
 
 ```c++
@@ -27,6 +34,15 @@ void ModEditor::setStatus(u32 status)
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | status | `u32` | Mod's status. |
+
+## Mod states
+
+| Name | Value | Description |
+| ---- | ---- | ----------- |
+| `MODIO_NOT_ACCEPTED` | 0 | Resource is not accepted and only returned via the [[Mods#getusermods]] method for the authenticated user. |
+| `MODIO_ACCEPTED` | 1 | Resource is accepted and returned via all endpoints. |
+| `MODIO_ARCHIVED` | 2 | Resource is accepted (but flagged as out of date/incompatible) and returned via all endpoints. |
+| `MODIO_DELETED`  | 3 | Resource is deleted and only returned via the [[Mods#getusermods]] for the authenticated user. |
 
 # setName
 
