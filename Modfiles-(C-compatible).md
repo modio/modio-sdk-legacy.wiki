@@ -1,7 +1,7 @@
 # modioAddModfile
 
 ```c++
-void modioAddModfile(void* object, int mod_id, ModioModfileHandler* modfile_handler, void (*callback)
+void modioAddModfile(void* object, u32 mod_id, ModioModfileHandler* modfile_handler, void (*callback)
 (void* object, ModioResponse response, const ModioModfile& modfile));
 ```
 
@@ -16,7 +16,7 @@ Uploads a file to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object          | `void*` | Context parameter. |
-| mod_id          | `int` | Mod's unique identifier. |
+| mod_id          | `u32` | Mod's unique identifier. |
 | modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be added. |
 | callback        | `void (*callback) (void* object, ModioResponse response, const ModioModfile& modfile)` | Function called once the process finished. |
 
@@ -54,7 +54,7 @@ modioAddModfile(NULL, mod.id, modfile_handler, &onModfileAdded);
 # modioEditModfile
 
 ```c++
-void modioEditModfile(void* object, int mod_id, int modfile_id, ModioModfileHandler* modfile_handler, void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile));
+void modioEditModfile(void* object, u32 mod_id, u32 modfile_id, ModioModfileHandler* modfile_handler, void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile));
 ```
 
 C++ wrapper: [[Modfiles#modioeditmodfile]]
@@ -68,8 +68,8 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object          | `void*` | Mod's unique identifier. |
-| mod_id          | `int` | Mod's unique identifier. |
-| modfile_id      | `int` | Modfile's unique identifier. |
+| mod_id          | `u32` | Mod's unique identifier. |
+| modfile_id      | `u32` | Modfile's unique identifier. |
 | modfile_handler | `ModioModfileHandler*` | [[ModioModfileHandler]] object containing the data that will be edited. |
 | callback   | `void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile)` | Function called once the process finished. |
 
@@ -117,7 +117,7 @@ Downloads and decompress a mod file into a provided directory.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object           | `void*` | Context parameter. |
-| modfile_id       | `int` | [[ModioModfile]] object id. |
+| modfile_id       | `u32` | [[ModioModfile]] object id. |
 | modfile_download | `char*` | Modfile download url. |
 | destination_path | `char*` | Directory where the modfile will be installed. |
 | callback         | `void (*callback)(void* object, ModioResponse response, char* path)` | Function called once the process finished. |
@@ -149,7 +149,7 @@ modioInstallModfile(NULL, modfile.id, modfile.download_url, (char*)"mods_directo
 # modioGetModfileState
 
 ```c++
-int modioGetModfileState(int modfile_id);
+u32 modioGetModfileState(u32 modfile_id);
 ```
 
 C++ wrapper: [[Modfiles#modiogetmodfilestate]]
@@ -160,7 +160,7 @@ Returns the current state of the downloads.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_id | int | Modfile unique identifier. |
+| modfile_id | u32 | Modfile unique identifier. |
 
 ## Possible modfile states
 
@@ -173,7 +173,7 @@ Returns the current state of the downloads.
 # modioGetModfileDownloadPercentage
 
 ```c++
-double modioGetModfileDownloadPercentage(int modfile_id);
+double modioGetModfileDownloadPercentage(u32 modfile_id);
 ```
 
 C++ wrapper: [[Modfiles#modiogetmodfiledownloadpercentage]]
@@ -185,11 +185,6 @@ Returns the current percentage of the modfile downloaded. Returns -1 if the modf
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | modfile_id | u32 | Modfile unique identifier. |
-
-
-
-
-
 
 # modioUninstallModfile
 
@@ -207,11 +202,6 @@ Removes the locally installed modfile folder.
 | ---- | ---- | ----------- |
 | modfile_id | u32 | Modfile unique identifier. |
 
-
-
-
-
-
 # modioGetInstalledModfilesCount
 
 ```c++
@@ -221,9 +211,6 @@ u32 modioGetInstalledModfilesCount();
 C++ wrapper: [[Modfiles#getinstalledmodfileids]]
 
 Returns the amount of modfiles installed locally.
-
-
-
 
 # modioGetInstalledModfileId
 
