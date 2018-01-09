@@ -80,19 +80,10 @@ build:
 #run with the 'MinGW32-make.exe' command
 
 CC=g++
-CFLAGS=-c -Wall -std=c++11
-SOURCES=Example.cpp
-OBJECTS=$(SOURCES:.cpp=.o)
-EXECUTABLE=Example
-LIBRARIES=modio.a
+CFLAGS=-Wall -std=c++11
 
-all: $(SOURCES) $(EXECUTABLE)
-
-$(EXECUTABLE): $(OBJECTS)
-	$(CC) $(OBJECTS) $(LIBRARIES) -o $@
-
-.cpp.o:
-	$(CC) $(CFLAGS) $< -o $@ -I ModIOSDK/include
+all: main.cpp
+	$(CC) $(CFLAGS) main.cpp -o example -I ./include libmodio.dll.a
 ```
 
 ## GCC
