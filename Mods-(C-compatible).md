@@ -1,7 +1,7 @@
 # modioGetMods
 
 ```c++
-void modioGetMods(void* object, ModioFilterCreator* filter, void (*callback)(void* object, ModioResponse response, ModioMod* mods, int mods_size));
+void modioGetMods(void* object, ModioFilterCreator* filter, void (*callback)(void* object, ModioResponse response, ModioMod* mods, u32 mods_size));
 ```
 
 Wrapped by: [[Mods#modiogetmods]]
@@ -16,24 +16,24 @@ Browse mods on mod.io, can be filtered using the [[ModioFilterCreator]] handle.
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
-| callback | `void (*callback)(void* object, ModioResponse response, ModioMod* mods, int mods_size)` | Function called once the process finished. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)` | Function called once the process finished. |
 
 ## Callback parameters
 
-ModioResponse* response, ModioMod* mods, int mods_size)
+ModioResponse* response, ModioMod* mods, u32 mods_size)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object    | `void*` | Context parameter. |
 | response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
 | mods      | `ModioMod*` | [[ModioMod]] array containing the returned mods. |
-| mods_size | `int` | Mod array size. |
+| mods_size | `u32` | Mod array size. |
 
 ## Example
 
 ```c++
 
-void onModsGet(void* object, ModioResponse response, ModioMod* mods, int mods_size)
+void onModsGet(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)
 {
   if(response.code == 200)
   {
@@ -69,24 +69,24 @@ Browse mods on mod.io, can be filtered using the [[ModioFilterCreator]].
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
-| callback | `void (*callback)(void* object, ModioResponse response, ModioMod* mods, int mods_size)` | Function called once the process finished. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)` | Function called once the process finished. |
 
 ## Callback parameters
 
-ModioResponse* response, ModioMod* mods, int mods_size)
+ModioResponse* response, ModioMod* mods, u32 mods_size)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object    | `void*` | Context parameter. |
 | response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
 | mods      | `ModioMod*` | [[ModioMod]] array containing the returned mods. |
-| mods_size | `int` | Mod array size. |
+| mods_size | `u32` | Mod array size. |
 
 ## Example
 
 ```c++
 
-void onModsGet(void* object, ModioResponse response, ModioMod* mods, int mods_size)
+void onModsGet(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)
 {
   if(response.code == 200)
   {
@@ -125,7 +125,7 @@ Get a mod by providing its id.
 
 ## Callback parameters
 
-ModioResponse* response, ModioMod* mods, int mods_size)
+ModioResponse* response, ModioMod* mods, u32 mods_size)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -212,7 +212,7 @@ modioAddMod(NULL, mod_creator, &onModAdded);
 # modioEditMod
 
 ```c++
-void MODIO_DLL modioEditMod(void* object, int mod_id, ModioModEditor* mod_editor, void (*callback)(void* object, ModioResponse response, ModioMod* mod));
+void MODIO_DLL modioEditMod(void* object, u32 mod_id, ModioModEditor* mod_editor, void (*callback)(void* object, ModioResponse response, ModioMod* mod));
 ```
 
 Wrapped by: [[Mods#modioeditmod]]
@@ -226,7 +226,7 @@ Updates the details of a corresponding mod. TODO explain the media functions
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object      | `void*` | Context paramter. |
-| mod_id      | `int` | Mod's unique identifier. |
+| mod_id      | `u32` | Mod's unique identifier. |
 | mod_editor | `ModioModEditor*` | [[ModioModEditor]] object containing the data that will be edited. |
 | callback    | `void (*callback)(void* object, ModioResponse response, ModioMod* mod)` | Function called once the process finished. |
 
@@ -268,7 +268,7 @@ modioEditMod(NULL, mod.id, mod_editor, &onModEdited);
 # modioDeleteMod
 
 ```c++
-void MODIO_DLL modioDeleteMod(void* object, int mod_id, void (*callback)(void* object, ModioResponse response, int mod_id));
+void MODIO_DLL modioDeleteMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, u32 mod_id));
 ```
 
 Wrapped by: [[Mods#modiodeletemod]]
@@ -282,8 +282,8 @@ Deletes a mod profile.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
-| mod_id   | `int` | Mod's unique identifier. |
-| callback | `void (*callback)(void* object, ModioResponse response, int mod_id)` | Function called once the process finished. |
+| mod_id   | `u32` | Mod's unique identifier. |
+| callback | `void (*callback)(void* object, ModioResponse response, u32 mod_id)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -291,12 +291,12 @@ Deletes a mod profile.
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod      | `int` | Deleted mod id. |
+| mod      | `u32` | Deleted mod id. |
 
 ## Example
 
 ```c++
-void onModDeleted(void* object, ModioResponse response, int mod_id)
+void onModDeleted(void* object, ModioResponse response, u32 mod_id)
 {
   if(response.code == 204)
   {
