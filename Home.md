@@ -33,13 +33,12 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * [[Logo]]
   * [[RatingSummary]]
   * [[Filehash]]
-* Debugging
-  * [[Response Codes]]: Learn about the different server responses to ensure your requests were successful.
-* Constants
+* **Constants:**
   * [[Mod visibility]]
   * [[Mod status]]
   * [[Modfile states]]
   * [[Debug level]]
+  * [[Response Codes]]
 * **C Compatibility:** The mod.io SDK has multilanguage support using the C interface.
   * **Methods:**
     * [[Initialization and Shutdown (C compatible)]]: Initialize the SDK before accessing the functionality.
