@@ -1,4 +1,4 @@
-Object needed to create and update [[Mods]].
+Object needed to update a [[Mod]] using the [[editMod|Mod#editmod]] function.
 
 # ModEditor
 
