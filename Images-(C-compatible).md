@@ -44,7 +44,7 @@ modioDownloadImage(NULL, mod.logo.original, (char*)"mods_dir/full.png", &onImage
 # modioEditModLogo
 
 ```c++
-void MODIO_DLL modioEditModLogo(void* object, int mod_id, char* path, void (*callback)(void* object, ModioResponse response, int mod_id));
+void MODIO_DLL modioEditModLogo(void* object, u32 mod_id, char* path, void (*callback)(void* object, ModioResponse response, u32 mod_id));
 ```
 
 Wrapped by: [[Media#modioeditmodlogo]]
@@ -58,9 +58,9 @@ Uploads a new logo image to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
-| mod_id   | `int` | Mod's unique identifier. |
+| mod_id   | `u32` | Mod's unique identifier. |
 | path     | `char*` | Image's local path to be uploaded. |
-| callback | `void (*callback)(void* object, ModioResponse response, int mod_id)` | Function called once the process finished. |
+| callback | `void (*callback)(void* object, ModioResponse response, u32 mod_id)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -68,12 +68,12 @@ Uploads a new logo image to a corresponding mod.
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_id   | `int` | Mod's unique identifier. |
+| mod_id   | `u32` | Mod's unique identifier. |
 
 ## Example
 
 ```c++
-void onModLogoEdited(void* object, ModioResponse response, int mod_id)
+void onModLogoEdited(void* object, ModioResponse response, u32 mod_id)
 {
   if(response.code == 201)
   {
