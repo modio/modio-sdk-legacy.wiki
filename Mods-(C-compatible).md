@@ -8,7 +8,7 @@ Wrapped by: [[Mods#modiogetmods]]
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
 
-Browse mods on mod.io, can be filtered using the [[ModioFilterCreator]] handle.
+Browse mods on mod.io, can be filtered using the [[ModioFilterCreator]].
 
 ## Function parameters
 
