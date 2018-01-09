@@ -1,7 +1,7 @@
 # modioGetTags
 
 ```c++
-void modioGetTags(void* object, int mod_id, void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size));
+void modioGetTags(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
 ```
 
 Wrapped by: [[Tags#modiogettags]]
@@ -15,8 +15,8 @@ Returns all the tags corresponding a mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object   | `void*` | Context paramter. |
-| mod_id   | `int` | Mod's unique identifier. |
-| callback | `void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished. |
+| mod_id   | `u32` | Mod's unique identifier. |
+| callback | `void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -24,14 +24,14 @@ Returns all the tags corresponding a mod.
 | ---- | ---- | ----------- |
 | object          | `void*` | Context paramter. |
 | response        | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_id          | `int` | Mod's unique identifier. |
+| mod_id          | `u32` | Mod's unique identifier. |
 | tags_array      | `ModioTag*` | Array containing the [[ModioTag]] objects returned. |
-| tags_array_size | `int` | Tags array size. |
+| tags_array_size | `u32` | Tags array size. |
 
 ## Example
 
 ```c++
-void onGetTags(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size)
+void onGetTags(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size)
 {
   if(response.code == 200)
   {
@@ -47,7 +47,7 @@ modioGetTags(NULL, mod.id, &onGetTags);
 # modioAddTags
 
 ```c++
-void modioAddTags(void* object, int mod_id, char** tags_array, int tags_array_size, void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size));
+void modioAddTags(void* object, u32 mod_id, char** tags_array, u32 tags_array_size, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
 ```
 
 Wrapped by: [[Tags#modioaddtags]]
@@ -61,10 +61,10 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object     | `void*` | Context paramter. |
-| mod_id     | `int` | Mod's unique identifier. |
+| mod_id     | `u32` | Mod's unique identifier. |
 | tags_array | `char**` | Array containing the tags to be added. |
-| tags_array_size | `int` | Tags array size. |
-| callback   | `void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished. |
+| tags_array_size | `u32` | Tags array size. |
+| callback   | `void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -72,14 +72,14 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 | ---- | ---- | ----------- |
 | object     | `void*` | Context paramter. |
 | response   | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_id     | `int` | Mod's unique identifier. |
+| mod_id     | `u32` | Mod's unique identifier. |
 | tags_array      | `ModioTag*` | Array containing the resulting [[ModioTag]] objects. |
-| tags_array_size | `int` | Tags array size. |
+| tags_array_size | `u32` | Tags array size. |
 
 ## Example
 
 ```c++
-void onAddTags(void* object, ModioResponse response, int mod_id)
+void onAddTags(void* object, ModioResponse response, u32 mod_id)
 {
   if(response.code == 201)
   {
@@ -99,7 +99,7 @@ modioAddTags(NULL, mod.id, (char**)tags_array, 1, &onAddTags);
 # modioDeleteTags
 
 ```c++
-void modioDeleteTags(void* object, int mod_id, char** tags_array, int tags_array_size, void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size));
+void modioDeleteTags(void* object, u32 mod_id, char** tags_array, u32 tags_array_size, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
 ```
 
 Wrapped by: [[Tags#modiodeletetags]]
@@ -113,10 +113,10 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object          | `void*` | Context paramter. |
-| mod_id          | `int` | Mod's unique identifier. |
+| mod_id          | `u32` | Mod's unique identifier. |
 | tags_array      | `char**` | Array containing the tags to be deleted. |
-| tags_array_size | `int` | Tags array size. |
-| callback        | `void (*callback)(void* object, ModioResponse response, int mod_id, ModioTag* tags_array, int tags_array_size)` | Function called once the process finished. |
+| tags_array_size | `u32` | Tags array size. |
+| callback        | `void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -124,15 +124,15 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 | ---- | ---- | ----------- |
 | object          | `void*` | Context paramter. |
 | response        | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_id          | `int` | Mod's unique identifier. |
+| mod_id          | `u32` | Mod's unique identifier. |
 | tags_array      | `ModioTag*` | Array containing the resulting [[ModioTag]] objects. |
-| tags_array_size | `int` | Tags array size. |
+| tags_array_size | `u32` | Tags array size. |
 
 ## Example
 
 ```c++
 
-void onDeleteTags(void* object, ModioResponse response, int mod_id)
+void onDeleteTags(void* object, ModioResponse response, u32 mod_id)
 {
   if(response.code == 201)
   {
