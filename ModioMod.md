@@ -5,9 +5,11 @@ struct ModioMod
 {
   u32 id;
   u32 game_id;
+  u32 status;
+  u32 visible;
   long date_added;
-  long date_live;
   long date_updated;
+  long date_live;
   char* homepage;
   char* name;
   char* name_id;
@@ -17,9 +19,9 @@ struct ModioMod
   char* profile_url;
   ModioLogo logo;
   ModioUser submitted_by;
-  ModioMedia media;
   ModioModfile modfile;
-  ModioRatings ratings;
+  ModioMedia media;
+  ModioRatingSummary rating_summary;
   ModioTag* tags_array;
   u32 tags_array_size;
 };
@@ -33,6 +35,8 @@ C++ Wrapper: [[Mod]]
 | ---- | ---- | ----------- |
 | id | `u32` | Unique mod identifier |
 | game_id | `u32` | Unique game identifier |
+| status | `u32` | Status of the mod. See [[Mod status]] |
+| visibility | `u32` | Visibility of the mod. See [[Mod visibility]] |
 | date_added | `long` | Unix timestamp of date registered |
 | date_live | `long` | Unix timestamp of date when set live |
 | dateup | `u32` | Unix timestamp of date last updated |
