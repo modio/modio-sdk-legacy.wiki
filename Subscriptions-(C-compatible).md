@@ -32,15 +32,6 @@ ModioResponse* response, ModioMod* mods, u32 mods_size)
 ## Example
 
 ```c++
-
-void onModsGet(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)
-{
-  if(response.code == 200)
-  {
-    //Mods retrieved successfully
-  }
-}
-
 void onModSubscribed(void* object, ModioResponse response, ModioMod mod)
 {
   if(response.code == 201)
