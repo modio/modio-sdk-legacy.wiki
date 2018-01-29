@@ -4,6 +4,8 @@
 void Instance::subscribeMod(u32 mod_id, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback);
 ```
 
+API endpoint used: [Subscribe to Mod](https://docs.mod.io/#subscribe-to-mod)
+
 Subscribe the authenticated user to a corresponding mod.
 
 ## Function parameters
@@ -37,6 +39,8 @@ modio_instance.subscribeMod(mod_id, [&](const modio::Response& response, const m
 ```c++
 void Instance::unsubscribeMod(u32 mod_id, const std::function<void(const modio::Response& response)>& callback);
 ```
+
+API endpoint used: [Unsubscribe from Mod](https://docs.mod.io/#unsubscribe-to-mod)
 
 Unsubscribe the authenticated user from the corresponding mod.
 
