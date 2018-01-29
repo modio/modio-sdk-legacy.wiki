@@ -18,7 +18,7 @@ Downloads an image to a desired path given the image url.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -55,7 +55,7 @@ Uploads a new logo image to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `ModioResponse*` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
 | mod_id   | `u32` | Mod's unique identifier. |
 
 ## Example
