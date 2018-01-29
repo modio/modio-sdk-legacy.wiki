@@ -53,9 +53,9 @@ void modioUnsubscribeMod(void* object, u32 mod_id, void (*callback)(void* object
 
 Wrapped by: [[Subscriptions#subscribemod]]
 
-API endpoint used: [Subscribe to Mod](https://docs.mod.io/#subscribe-to-mod)
+API endpoint used: [Subscribe from Mod](https://docs.mod.io/#unsubscribe-to-mod)
 
-Subscribe the authenticated user to a corresponding mod.
+Unsubscribe the authenticated user from the corresponding mod.
 
 ## Function parameters
 
