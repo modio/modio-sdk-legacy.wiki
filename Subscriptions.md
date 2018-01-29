@@ -34,7 +34,7 @@ modio_instance.subscribeMod(mod_id, [&](const modio::Response& response, const m
 });
 ```
 
-# subscribeMod
+# unsubscribeMod
 
 ```c++
 void Instance::unsubscribeMod(u32 mod_id, const std::function<void(const modio::Response& response)>& callback);
