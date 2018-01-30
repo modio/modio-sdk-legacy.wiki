@@ -9,6 +9,7 @@
   * [[Modfiles]]
   * [[Images]]
   * [[Subscriptions]]
+  * [[Ratings]]
   * [[Tags]]
 * Creators
   * [[FilterCreator]]
@@ -45,6 +46,7 @@
     * [[Modfiles (C compatible)]]
     * [[Images (C compatible)]]
     * [[Subscriptions (C compatible)]]
+    * [[Ratings (C compatible)]]
     * [[Tags (C compatible)]]
     * [[Logs (C compatible)]]
   * Creators
