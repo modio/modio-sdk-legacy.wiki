@@ -1,0 +1,42 @@
+# modioAddModRating
+
+```c++
+void modioAddModRating(void* object, u32 mod_id, bool vote_up, void (*callback)(void* object, ModioResponse response));
+```
+
+Wrapped by: [[Ratings#addmodrating]]
+
+API endpoint used: [Add Mod Rating](https://docs.mod.io/#add-mod-rating)
+
+Submit a positive or negative rating for a mod.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| vote_up  | `bool` | `true` represents a positive vote and `false` a negative one. |
+| callback | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object    | `void*` | Context parameter. |
+| response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+void onAddModRating(void* object, ModioResponse response)
+{
+  if(response.code == 201)
+  {
+    //Mod rating added
+  }
+}
+
+[...]
+
+modioUnsubscribeMod(NULL, mod_id, &onAddModRating);
+```
