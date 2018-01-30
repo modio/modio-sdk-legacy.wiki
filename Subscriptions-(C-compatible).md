@@ -21,8 +21,6 @@ Subscribe the authenticated user to a corresponding mod.
 
 ## Callback parameters
 
-ModioResponse* response, ModioMod* mods, u32 mods_size)
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object    | `void*` | Context parameter. |
