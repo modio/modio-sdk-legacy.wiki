@@ -20,8 +20,6 @@ Browse mods on mod.io, can be filtered using the [[ModioFilterCreator]].
 
 ## Callback parameters
 
-ModioResponse* response, ModioMod* mods, u32 mods_size)
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | object    | `void*` | Context parameter. |
