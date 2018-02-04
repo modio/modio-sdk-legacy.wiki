@@ -4,7 +4,7 @@
 void modioGetModEvents(void* object, u32 mod_id, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModEvent* mod_events_array, u32 mod_events_array_size));
 ```
 
-Wrapped by: [[Events#modiogetmodevents]]
+Wrapped by: [[Events#getmodevents]]
 
 API endpoint used: [Get All Mod Events](https://docs.mod.io/#get-mod-events)
 
@@ -54,7 +54,7 @@ modioGetModEvents(NULL, mod_id, filter, &onGetModEvents);
 void modioGetAllModEvents(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModEvent* mod_events_array, u32 mod_events_array_size));
 ```
 
-Wrapped by: [[Events#modiogetallmodevents]]
+Wrapped by: [[Events#getallmodevents]]
 
 API endpoint used: [Get All Mod Events](https://docs.mod.io/#get-all-mod-events)
 
