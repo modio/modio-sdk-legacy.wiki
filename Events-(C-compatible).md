@@ -25,7 +25,7 @@ Returns all the tags corresponding a mod.
 | ---- | ---- | ----------- |
 | object                | `void*` | Context paramter. |
 | response              | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_events_array      | `ModioModEvent*` | Array containing the [[ModioModEvents]] objects returned. |
+| mod_events_array      | `ModioModEvent*` | Array containing the [[ModioModEvent]] objects returned. |
 | mod_events_array_size | `u32` | Mod events array size. |
 
 ## Example
@@ -74,7 +74,7 @@ Returns all the tags corresponding a mod.
 | ---- | ---- | ----------- |
 | object                | `void*` | Context paramter. |
 | response              | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_events_array      | `ModioModEvent*` | Array containing the [[ModioModEvents]] objects returned. |
+| mod_events_array      | `ModioModEvent*` | Array containing the [[ModioModEvent]] objects returned. |
 | mod_events_array_size | `u32` | Mod events array size. |
 
 ## Example
