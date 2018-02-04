@@ -46,7 +46,7 @@ void getModfiles(u32 mod_id, modio::FilterCreator& filter, const std::function<v
 
 API endpoint used: [Get All Modfiles](https://docs.mod.io/#get-all-modfiles)
 
-Browse mods on mod.io, can be filtered using the [[FilterCreator]].
+Browse modfiles on mod.io, can be filtered using the [[FilterCreator]].
 
 ## Function parameters
 
