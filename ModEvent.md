@@ -1,4 +1,4 @@
-The ModioTag object is returned by the [[Events]] functions. They represent events triggered by mods.
+The ModEvent object is returned by the [[Events]] functions. They represent events triggered by mods.
 
 ```c++
 class ModEvent
