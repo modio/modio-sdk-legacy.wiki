@@ -41,7 +41,7 @@
   * [[Modfile states]]
   * [[Debug level]]
   * [[Environment]]
-  * [[Event types]]
+  * [[Event type]]
 * [[C Compatibility]]
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
