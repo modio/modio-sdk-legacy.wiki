@@ -1,3 +1,49 @@
+# modioGetModfile
+
+```c++
+void modioGetModfile(void* object, u32 mod_id, u32 modfile_id, void (*callback)(void* object, ModioResponse response, ModioModfile modfile));
+```
+
+C++ wrapper: [[Modfiles#modiogetmodfile]]
+
+API endpoint used: [Get Mod File](https://docs.mod.io/#get-modfile)
+
+Get a file.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object          | `void*` | Context parameter. |
+| mod_id          | `u32` | Mod's unique identifier. |
+| modfile_id      | `u32` | Modfile's unique identifier. |
+| callback        | `void (*callback)(void* object, ModioResponse response, ModioModfile modfile)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| modfile  | `ModioModfile` | Resulting [[ModioModfile]] object.  |
+
+
+## Example:
+
+```c++
+void onGetModfile(void* object, ModioResponse response, ModioModfile modfile)
+{
+  if(response.code == 200)
+  {
+    //Modfile returned successfully
+  }
+}
+
+[...]
+
+modioGetModfile(NULL, mod_id, modfile_id, &onGetModfile);
+```
+
 # modioAddModfile
 
 ```c++
