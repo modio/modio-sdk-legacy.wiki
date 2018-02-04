@@ -37,6 +37,47 @@ modio_instance.getModfile(mod_id, modfile_id, [&](const modio::Response& respons
 });
 ```
 
+# getModfiles
+
+```c++
+void getModfiles(u32 mod_id, modio::FilterCreator& filter, const std::function<void(const modio::Response& response, const std::vector<modio::Modfile> & modfiles)>& callback);
+
+```
+
+API endpoint used: [Get All Modfiles](https://docs.mod.io/#get-all-modfiles)
+
+Browse mods on mod.io, can be filtered using the [[FilterCreator]].
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id         | `u32` | Mod's unique identifier. |
+| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Modfile> & modfiles)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| mods     | `const std::vector<modio::Modfile>` | Vector containing the returned [Modfile] objects. |
+
+## Example
+
+```c++
+modio::FilterCreator filter_creator;
+filter_creator.setFilterLimit(3);
+
+modio_instance.getModfiles(filter_creator, [&](const modio::Response& response, const std::vector<modio::Modfiles> & modfiles)
+{
+  if(response.code == 200)
+  {
+    //Mod data successfully retrieved
+  }
+});
+```
+
 # addModfile
 
 ```c++
