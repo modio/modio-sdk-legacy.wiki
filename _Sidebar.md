@@ -11,6 +11,7 @@
   * [[Subscriptions]]
   * [[Ratings]]
   * [[Tags]]
+  * [[Events]]
 * Creators
   * [[FilterCreator]]
   * [[ModCreator]]
@@ -31,6 +32,7 @@
   * [[Logo]]
   * [[RatingSummary]]
   * [[Filehash]]
+  * [[ModEvent]]
 * Debugging
   * [[Response Codes]]
 * Constants
@@ -50,6 +52,7 @@
     * [[Ratings (C compatible)]]
     * [[Tags (C compatible)]]
     * [[Logs (C compatible)]]
+    * [[Events (C compatible)]]
   * Creators
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
@@ -70,4 +73,5 @@
     * [[ModioLogo]]
     * [[ModioRatingSummary]]
     * [[ModioFilehash]]
+    * [[ModioModEvent]]
 * [[Building]]
