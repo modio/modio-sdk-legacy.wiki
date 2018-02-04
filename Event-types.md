@@ -1,4 +1,4 @@
-Event types are returned from the [[Events]] methods under the [[Mod Event]] schema.
+Event types are returned from the [[Events]] methods under the [[ModEvent]] schema.
 
 | Name | Value | Description |
 | ---- | ---- | ----------- |
