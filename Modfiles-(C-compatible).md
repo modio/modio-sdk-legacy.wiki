@@ -4,7 +4,7 @@
 void modioGetModfile(void* object, u32 mod_id, u32 modfile_id, void (*callback)(void* object, ModioResponse response, ModioModfile modfile));
 ```
 
-C++ wrapper: [[Modfiles#modiogetmodfile]]
+C++ wrapper: [[Modfiles#getmodfile]]
 
 API endpoint used: [Get Mod File](https://docs.mod.io/#get-modfile)
 
@@ -50,7 +50,7 @@ modioGetModfile(NULL, mod_id, modfile_id, &onGetModfile);
 void modioGetModfiles(void* object, u32 mod_id, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size));
 ```
 
-Wrapped by: [[Modfiles#modiogetmodfiles]]
+Wrapped by: [[Modfiles#getmodfiles]]
 
 API endpoint used: [Get All Modfiles](https://docs.mod.io/#get-all-modfiles)
 
@@ -102,7 +102,7 @@ void modioAddModfile(void* object, u32 mod_id, ModioModfileCreator* modfile_crea
 (void* object, ModioResponse response, const ModioModfile& modfile));
 ```
 
-C++ wrapper: [[Modfiles#modioaddmodfile]]
+C++ wrapper: [[Modfiles#addmodfile]]
 
 API endpoint used: [Add Mod File](https://docs.mod.io/#add-mod-file)
 
@@ -154,7 +154,7 @@ modioAddModfile(NULL, mod.id, modfile_creator, &onModfileAdded);
 void modioEditModfile(void* object, u32 mod_id, u32 modfile_id, ModioModfileEditor* modfile_editor, void (*callback)(void* object, ModioResponse response, const ModioModfile& modfile));
 ```
 
-C++ wrapper: [[Modfiles#modioeditmodfile]]
+C++ wrapper: [[Modfiles#editmodfile]]
 
 API endpoint used: [Edit Mod File](https://docs.mod.io/#edit-mod-file)
 
