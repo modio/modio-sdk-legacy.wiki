@@ -35,13 +35,64 @@ void onGetModfile(void* object, ModioResponse response, ModioModfile modfile)
 {
   if(response.code == 200)
   {
-    //Modfile returned successfully
+    //Modfile retrieved successfully
   }
 }
 
 [...]
 
 modioGetModfile(NULL, mod_id, modfile_id, &onGetModfile);
+```
+
+# modioGetModfiles
+
+```c++
+void modioGetModfiles(void* object, u32 mod_id, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size));
+```
+
+Wrapped by: [[Modfiles#modiogetmodfiles]]
+
+API endpoint used: [Get All Modfiles](https://docs.mod.io/#get-all-modfiles)
+
+Browse modfiles on mod.io, can be filtered using the [[ModioFilterCreator]].
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| mod_id   | `u32` | Mod's unique identifier. |
+| filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object        | `void*` | Context parameter. |
+| response      | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| modfiles      | `ModioModfile*` | [[ModioModfile]] array containing the returned mods. |
+| modfiles_size | `u32` | Modfiles array size. |
+
+## Example
+
+```c++
+
+void onGetModfiles(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size)
+{
+  if(response.code == 200)
+  {
+    //Modfiles retrieved successfully
+  }
+}
+
+[...]
+
+ModioFilterCreator filter;
+modioInitFilter(&filter);
+modioSetFilterLimit(&filter,3);
+
+modioGetModfiles(NULL, mod_id, filter, &onGetModfiles);
 ```
 
 # modioAddModfile
