@@ -13,7 +13,7 @@ API filtering parameter: [_sort (Sort)](https://docs.mod.io/#_sort-sort)
 Sort by a column, on ascending or descending order.
 
 | Name | Type | Description |
-| ---- | ---- | ----------- |
+| --- | --- | --- |
 | field     | `const std::string&` | Column where the sorting is applied. |
 | ascending | `bool` | If set to true the result will be sorted on ascending order, otherwise on descending order. |
 
