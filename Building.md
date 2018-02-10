@@ -47,7 +47,7 @@ Install the following dependencies:
     apt-get install g++ zlib1g-dev libcurl4-gnutls-dev
 
     #Fedora
-    dnf install gcc-c++
+    dnf install gcc-c++ libcurl-devel zlib-devel
 
 ### Build
 
