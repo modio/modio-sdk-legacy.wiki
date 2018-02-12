@@ -42,6 +42,7 @@
   * [[Debug level]]
   * [[Environment]]
   * [[Event type]]
+  * [[Presentation option]]
 * [[C Compatibility]]
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
