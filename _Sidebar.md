@@ -12,6 +12,7 @@
   * [[Ratings]]
   * [[Tags]]
   * [[Events]]
+  * [[Me]]
 * Creators
   * [[FilterCreator]]
   * [[ModCreator]]
