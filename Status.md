@@ -1,4 +1,4 @@
-## Mod status constants
+## Status constants
 
 | Name | Value | Description |
 | ---- | ---- | ----------- |
