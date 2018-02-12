@@ -1,4 +1,4 @@
-The ModioGame structure is handled by the [[Games (C compatible)]] functions. They represent games using the mod.io interface.
+The Game structure is handled by the [[Games]] functions. They represent games using the mod.io interface.
 
 ```c++
 class Game
@@ -29,32 +29,33 @@ public:
   std::vector<GameTagOption> game_tag_options;
 };
 ```
+
 API schemas: [Game Object](https://docs.mod.io/#game-object)
 
-C++ wrapper: [[Game]]
+C compatible base object: [[ModioGame]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id                         | `u32` | Unique modfile id. |
-| status                     | `u32` | Status of the game. See the [[Status]] constants. |
-| date_added                 | `u32` | Unix timestamp of date game was registered. |
-| date_updated               | `u32` | Unix timestamp of date game was updated. |
-| date_live                  | `u32` | Unix timestamp of date game was updated. |
-| presentation_option        | `u32` | Status of the game. See the [[Presentation option]] constants. |
-| community_options          | `u32` | Community features enabled on the mod.io website. See [[Community options]]. |
-| submission_option          | `u32` | Submission process modders must follow. See [[Submission option]]. |
-| curation_option            | `u32` | Curation process used to approve mods. See [[Curation Option]]. |
-| revenue_options            | `u32` | Revenue capabilities mods can enable. See [[Revenue options]]. |
-| api_access_options         | `u32` | Level of API access allowed by this game. See [[API Access options]]. |
-| ugc_name                   | `std::string` | Word used to describe user-generated content (mods, items, addons etc). |
-| homepage                   | `std::string` | Official homepage of the game. |
-| name                       | `std::string` | Name of the game. |
-| name_id                    | `std::string` | Subdomain for the game on mod.io. |
-| summary                    | `std::string` | Summary of the game. |
-| instructions               | `std::string` | A guide about creating and uploading mods for this game to mod.io (applicable if submission_option = 0). |
-| profile_url                | `std::string` | URL to the game's mod.io page. |
-| submitted_by               | `User` | [[User]] object. |
-| icon                       | `Icon` | [[Icon]] object. |
-| logo                       | `Logo` | [[Logo]] object. |
-| header                     | `Header` | [[Header]] object. |
-| game_tag_option_array      | `std::vector<GameTagOption>` | [[ModioGameTagOption]] vector. Groups of tags configured by the game developer, that mods can select. |
+| id                  | `u32` | Unique modfile id. |
+| status              | `u32` | Status of the game. See the [[Status]] constants. |
+| date_added          | `u32` | Unix timestamp of date game was registered. |
+| date_updated        | `u32` | Unix timestamp of date game was updated. |
+| date_live           | `u32` | Unix timestamp of date game was updated. |
+| presentation_option | `u32` | Status of the game. See the [[Presentation option]] constants. |
+| community_options   | `u32` | Community features enabled on the mod.io website. See [[Community options]]. |
+| submission_option   | `u32` | Submission process modders must follow. See [[Submission option]]. |
+| curation_option     | `u32` | Curation process used to approve mods. See [[Curation Option]]. |
+| revenue_options     | `u32` | Revenue capabilities mods can enable. See [[Revenue options]]. |
+| api_access_options  | `u32` | Level of API access allowed by this game. See [[API Access options]]. |
+| ugc_name            | `std::string` | Word used to describe user-generated content (mods, items, addons etc). |
+| homepage            | `std::string` | Official homepage of the game. |
+| name                | `std::string` | Name of the game. |
+| name_id             | `std::string` | Subdomain for the game on mod.io. |
+| summary             | `std::string` | Summary of the game. |
+| instructions        | `std::string` | A guide about creating and uploading mods for this game to mod.io (applicable if submission_option = 0). |
+| profile_url         | `std::string` | URL to the game's mod.io page. |
+| submitted_by        | `User` | [[User]] object. |
+| icon                | `Icon` | [[Icon]] object. |
+| logo                | `Logo` | [[Logo]] object. |
+| header              | `Header` | [[Header]] object. |
+| game_tag_options    | `std::vector<GameTagOption>` | [[ModioGameTagOption]] vector. Groups of tags configured by the game developer, that mods can select. |
