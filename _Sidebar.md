@@ -19,20 +19,26 @@
 * Editors
   * [[ModEditor]]
   * [[ModfileEditor]]
-* Data Structures
-  * [[Response]]
-  * [[Mod]]
-  * [[Modfile]]
-  * [[Tag]]
-  * [[Error]]
-  * [[Media]]
-  * [[User]]
-  * [[Image]]
+* Schemas
   * [[Avatar]]
-  * [[Logo]]
-  * [[RatingSummary]]
+  * [[Download]]
+  * [[Error]]
   * [[Filehash]]
+  * [[Game]]
+  * [[GameTagOption]]
+  * [[Header]]
+  * [[Icon]]
+  * [[Image]]
+  * [[Logo]]
+  * [[Media]]
+  * [[MetadataKVP]]
+  * [[Mod]]
   * [[ModEvent]]
+  * [[Modfile]]
+  * [[RatingSummary]]
+  * [[Response]]
+  * [[Tag]]
+  * [[User]]
 * Debugging
   * [[Response Codes]]
 * Constants
@@ -67,7 +73,7 @@
   * Editors
     * [[ModioModEditor]]
     * [[ModioModfileEditor]]
-  * Data Structures
+  * Schemas
     * [[ModioAvatar]]
     * [[ModioDependency]]
     * [[ModioDownload]]
