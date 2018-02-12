@@ -1,4 +1,4 @@
-The ModioMetadataKPV structure is handled by the [[ModioMetadataKVP (C compatible)]] functions. They represent metadata key value pairs associated with mods.
+The ModioMetadataKVP structure is handled by the [[ModioMetadataKVP (C compatible)]] functions. They represent metadata key value pairs associated with mods.
 
 ```c++
 struct ModioMetadataKVP
