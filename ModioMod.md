@@ -35,7 +35,7 @@ C++ Wrapper: [[Mod]]
 | ---- | ---- | ----------- |
 | id              | `u32` | Unique mod identifier |
 | game_id         | `u32` | Unique game identifier |
-| status          | `u32` | Status of the mod. See [[Mod status]] |
+| status          | `u32` | Status of the mod. See [[Status]] |
 | visibility      | `u32` | Visibility of the mod. See [[Mod visibility]] |
 | date_added      | `long` | Unix timestamp of date registered |
 | date_updated    | `long` | Unix timestamp of date last updated |
