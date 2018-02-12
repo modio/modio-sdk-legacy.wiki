@@ -88,7 +88,7 @@
     * [[ModioListNode]]
     * [[ModioLogo]]
     * [[ModioMedia]]
-    * [[ModioMetadataKPV]]
+    * [[ModioMetadataKVP]]
     * [[ModioMod]]
     * [[ModioModEvent]]
     * [[ModioModfile]]
