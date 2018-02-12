@@ -57,5 +57,5 @@ C++ wrapper: [[Game]]
 | icon                       | `ModioIcon` | [[ModioIcon]] object. |
 | logo                       | `ModioLogo` | [[ModioLogo]] object. |
 | header                     | `ModioHeader` | [[ModioHeader]] object. |
-| game_tag_option_array      | `ModioGameTagOption*` | [[ModioGameTagOption]] object. Groups of tags configured by the game developer, that mods can select. |
+| game_tag_option_array      | `ModioGameTagOption*` | [[ModioGameTagOption]] array. Groups of tags configured by the game developer, that mods can select. |
 | game_tag_option_array_size | `u32` | Game tag option array size. |
