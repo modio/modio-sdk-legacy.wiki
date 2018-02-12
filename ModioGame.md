@@ -41,7 +41,7 @@ C++ wrapper: [[Avatar]]
 | date_updated | `u32` | Unix timestamp of date game was updated. |
 | date_live | `u32` | Unix timestamp of date game was updated. |
 | presentation_option | `u32` | Status of the game. See the [[Presentation option]] constants. |
-| community_options | `u32` | Community features enabled on the mod.io website. See [[Community option]]. |
+| community_options | `u32` | Community features enabled on the mod.io website. See [[Community options]]. |
 | submission_option | `u32` | Submission process modders must follow. See [[Submission option]]. |
 | curation_option | `u32` | Curation process used to approve mods. See [[Curation Option]]. |
 | revenue_options | `u32` | Revenue capabilities mods can enable. See [[Revenue options]]. |
