@@ -37,7 +37,7 @@
   * [[Response Codes]]
 * Constants
   * [[Mod visibility]]
-  * [[Mod status]]
+  * [[Status]]
   * [[Modfile states]]
   * [[Debug level]]
   * [[Environment]]
