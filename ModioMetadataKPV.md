@@ -10,7 +10,7 @@ struct ModioMetadataKVP
 
 API schemas: [Metadata KVP Object](https://docs.mod.io/#metadata-kvp-object)
 
-C++ wrapper: [[Download]]
+C++ wrapper: [[MetadataKVP]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
