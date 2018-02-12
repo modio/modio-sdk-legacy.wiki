@@ -1,4 +1,4 @@
-The ModioAvatar structure contained by the [[ModioUser]] object.
+The ModioGame structure is handled by the [[Games (C compatible)]] functions. They represent games using the mod.io interface.
 
 ```c++
 struct ModioGame
@@ -29,9 +29,9 @@ struct ModioGame
   u32 game_tag_option_array_size;
 };
 ```
-API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
+API schemas: [Game Object](https://docs.mod.io/#game-object)
 
-C++ wrapper: [[Avatar]]
+C++ wrapper: [[Game]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
