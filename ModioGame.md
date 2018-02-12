@@ -36,18 +36,13 @@ C++ wrapper: [[Avatar]]
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id | `u32` | Unique modfile id. |
-| status | `u32` | Status of the game. See the [Status] constants. |
+| status | `u32` | Status of the game. See the [[Status]] constants. |
 | date_added | `u32` | Unix timestamp of date game was registered. |
 | date_updated | `u32` | Unix timestamp of date game was updated. |
 | date_live | `u32` | Unix timestamp of date game was updated. |
-| presentation_option | `u32` | Status of the game. See the [Presentation option] constants. |
-| community_options | `u32` | Community features enabled on the mod.io website. See [Community option]. |
-| submission_option | `u32` | Submission process modders must follow. See [Submission option]. |
-| curation_option | `u32` | Curation process used to approve mods. See [Curation Option]. |
-| revenue_options | `u32` | Revenue capabilities mods can enable. See [Revenue options]. |
-| api_access_options | `u32` | Level of API access allowed by this game. See [API Access options]. |
-
-| filename | `char*` | Avatar filename including extension. |
-| original | `char*` | URL to the full-sized avatar. |
-| thumb_50x50 | `char*` | URL to the small thumbnail image. |
-| thumb_100x100 | `char*` | URL to the medium thumbnail image. |
+| presentation_option | `u32` | Status of the game. See the [[Presentation option]] constants. |
+| community_options | `u32` | Community features enabled on the mod.io website. See [[Community option]]. |
+| submission_option | `u32` | Submission process modders must follow. See [[Submission option]]. |
+| curation_option | `u32` | Curation process used to approve mods. See [[Curation Option]]. |
+| revenue_options | `u32` | Revenue capabilities mods can enable. See [[Revenue options]]. |
+| api_access_options | `u32` | Level of API access allowed by this game. See [[API Access options]]. |
