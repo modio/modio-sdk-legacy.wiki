@@ -43,6 +43,11 @@
   * [[Environment]]
   * [[Event type]]
   * [[Presentation option]]
+  * [[Submission option]]
+  * [[Curation option]]
+  * [[Community options]]
+  * [[Revenue options]]
+  * [[API Access options]]
 * [[C Compatibility]]
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
