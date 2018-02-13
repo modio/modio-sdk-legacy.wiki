@@ -32,7 +32,7 @@ void onGetAuthenticatedUser(void* object, ModioResponse response, ModioUser user
 {
   if(response.code == 200)
   {
-    //Mod retrieved successfully
+    //User retrieved successfully
   }
 }
 
@@ -77,7 +77,7 @@ void onGetUserSubscriptions(void* object, ModioResponse response, ModioMod* mods
 {
   if(response.code == 200)
   {
-    //Mods retrieved successfully
+    //User subscriptions retrieved successfully
   }
 }
 
@@ -114,10 +114,10 @@ Browse mods on mod.io, can be filtered using the [[ModioFilterCreator]].
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| object    | `void*` | Context parameter. |
-| response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| games     | `ModioGame[]` | [[ModioGame]] array. |
-| mods_size | `u32` | Game array size. |
+| object     | `void*` | Context parameter. |
+| response   | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| games      | `ModioGame[]` | [[ModioGame]] array. |
+| games_size | `u32` | Games array size. |
 
 ## Example
 
@@ -137,4 +137,102 @@ modioInitFilter(&filter);
 modioSetFilterLimit(&filter,3);
 
 modioGetUserGames(NULL, filter, &onGetUserGames);
+```
+
+# modioGetUserMods
+
+```c++
+void modioGetUserMods(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioMod mods[], u32 mods_size));
+```
+
+Wrapped by: [[Mods#modiogetusermods]]
+
+API endpoint used: [Get User Mods](https://docs.mod.io/#get-user-mods)
+
+Get all mods the authenticated user added or is a team member of. Successful request will return an array of [[ModioMod]] Objects.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioMod mods[], u32 mods_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object    | `void*` | Context parameter. |
+| response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| mods      | `ModioMod[]` | [[ModioMod]] array. |
+| mods_size | `u32` | Mods array size. |
+
+## Example
+
+```c++
+void onGetUserMods(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)
+{
+  if(response.code == 200)
+  {
+    //User mods retrieved successfully
+  }
+}
+
+[...]
+
+ModioFilterCreator filter;
+modioInitFilter(&filter);
+modioSetFilterLimit(&filter,3);
+
+modioGetUserMods(NULL, filter, &onGetUserMods);
+```
+
+# modioGetUserModfiles
+
+```c++
+void modioGetUserModfiles(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size));
+```
+
+Wrapped by: [[Mods#modiogetusermodfiles]]
+
+API endpoint used: [Get User Modfiles](https://docs.mod.io/#get-user-modfiles)
+
+Get all modfiles the authenticated user uploaded. Successful request will return an array of [[ModioModfile]] Objects.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object        | `void*` | Context parameter. |
+| response      | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| modfiles      | `ModioMofile[]` | [[ModioModfile]] array. |
+| modfiles_size | `u32` | Modfile array size. |
+
+## Example
+
+```c++
+void onGetUserModfiles(void* object, ModioResponse response, ModioModfile* modfiles, u32 modfiles_size)
+{
+  if(response.code == 200)
+  {
+    //User modfiles retrieved successfully
+  }
+}
+
+[...]
+
+ModioFilterCreator filter;
+modioInitFilter(&filter);
+modioSetFilterLimit(&filter,3);
+
+modioGetUserModfiles(NULL, filter, &onGetUserModfiles);
 ```
