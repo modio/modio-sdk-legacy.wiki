@@ -102,7 +102,7 @@ Get a mod by providing its id.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod     | `const modio::Mod& mod` | Returned mod. |
+| mod      | `const modio::Mod&` | Returned mod. |
 
 ## Example
 
