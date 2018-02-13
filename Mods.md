@@ -12,15 +12,15 @@ Browse mods on mod.io, can be filtered using the [[FilterCreator]].
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator   | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
-| callback | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>&` | Function called once the process finished. |
+| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mods     | `const std::vector<modio::Mod>` | Vector containing the returned mods. |
+| mods     | `const std::vector<modio::Mod>&` | Vector containing the returned mods. |
 
 ## Example
 
