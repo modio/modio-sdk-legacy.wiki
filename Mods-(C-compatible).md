@@ -141,7 +141,7 @@ void onModGet(void* object, ModioResponse response, ModioMod mod)
 
 [...]
 
-modioGetMod(&context_object.wait, mod_id, &onModGet);
+modioGetMod(NULL, mod_id, &onModGet);
 ```
 
 # modioAddMod
