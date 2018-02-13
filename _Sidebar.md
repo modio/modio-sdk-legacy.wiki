@@ -67,6 +67,7 @@
     * [[Tags (C compatible)]]
     * [[Logs (C compatible)]]
     * [[Events (C compatible)]]
+    * [[Me (C compatible)]]
   * Creators
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
