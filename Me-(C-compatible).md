@@ -47,7 +47,7 @@ modioGetAuthenticatedUser(NULL, &onGetAuthenticatedUser);
 void modioGetUserSubscriptions(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioMod mods[], u32 mods_size));
 ```
 
-Wrapped by: [[Mods#getusersubscriptions]]
+Wrapped by: [[Me#getusersubscriptions]]
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
 
@@ -96,7 +96,7 @@ modioGetUserSubscriptions(NULL, filter, &onGetUserSubscriptions);
 void modioGetUserGames(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioGame games[], u32 games_size));
 ```
 
-Wrapped by: [[Mods#modiogetusergames]]
+Wrapped by: [[Me#modiogetusergames]]
 
 API endpoint used: [Get User Games](https://docs.mod.io/#get-user-games)
 
@@ -145,7 +145,7 @@ modioGetUserGames(NULL, filter, &onGetUserGames);
 void modioGetUserMods(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioMod mods[], u32 mods_size));
 ```
 
-Wrapped by: [[Mods#modiogetusermods]]
+Wrapped by: [[Me#modiogetusermods]]
 
 API endpoint used: [Get User Mods](https://docs.mod.io/#get-user-mods)
 
@@ -194,7 +194,7 @@ modioGetUserMods(NULL, filter, &onGetUserMods);
 void modioGetUserModfiles(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size));
 ```
 
-Wrapped by: [[Mods#modiogetusermodfiles]]
+Wrapped by: [[Me#modiogetusermodfiles]]
 
 API endpoint used: [Get User Modfiles](https://docs.mod.io/#get-user-modfiles)
 
