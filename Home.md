@@ -13,6 +13,8 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * [[Modfiles]]: Download, upload and edit modfiles.
   * [[Images]]: Download images from mod.io.
   * [[Tags]]: Manage mod's tags.
+  * [[Events]]: Query and listen to game and mod events.
+  * [[Me]]: Query games and mods related to the authenticated user.
 * **Creators:** Customizables that help us creating filters and objects.
   * [[FilterCreator]]
   * [[ModCreator]]
@@ -20,34 +22,52 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 * **Editors:** Customizables that help us editing objects.
   * [[ModEditor]]
   * [[ModfileEditor]]
-* **Data Structures:** List of all C++ classes representing mod.io schemas.
-  * [[Response]]
-  * [[Mod]]
-  * [[Modfile]]
-  * [[Tag]]
-  * [[Error]]
-  * [[Media]]
-  * [[User]]
-  * [[Image]]
+* **Schemas:** List of all C++ classes representing mod.io schemas.
   * [[Avatar]]
-  * [[Logo]]
-  * [[RatingSummary]]
+  * [[Download]]
+  * [[Error]]
   * [[Filehash]]
+  * [[Game]]
+  * [[GameTagOption]]
+  * [[Header]]
+  * [[Icon]]
+  * [[Image]]
+  * [[Logo]]
+  * [[Media]]
+  * [[MetadataKVP]]
+  * [[Mod]]
+  * [[ModEvent]]
+  * [[Modfile]]
+  * [[RatingSummary]]
+  * [[Response]]
+  * [[Tag]]
+  * [[User]]
 * **Constants:** Learn about the constant definitions values expected as parameters or returned by the SDK.
   * [[Mod visibility]]
-  * [[Mod status]]
+  * [[Status]]
   * [[Modfile states]]
   * [[Debug level]]
-  * [[Response Codes]]
+  * [[Environment]]
+  * [[Event type]]
+  * [[Presentation option]]
+  * [[Submission option]]
+  * [[Curation option]]
+  * [[Community options]]
+  * [[Revenue options]]
+  * [[API Access options]]
 * **C Compatibility:** The mod.io SDK has multilanguage support using the C interface.
   * **Methods:**
-    * [[Initialization and Shutdown (C compatible)]]: Initialize the SDK before accessing the functionality.
-    * [[User Authentication (C compatible)]]: Login using our simple email authentication flow.
-    * [[Mods (C compatible)]]: Browse, Download, create, update and delete mods.
-    * [[Modfiles (C compatible)]]: Download, upload and edit modfiles.
-    * [[Images (C compatible)]]: Download images from mod.io.
-    * [[Tags (C compatible)]]: Manage mod's tags.
-    * [[Logs (C compatible)]]: Setup the debug level.
+    * [[Initialization and Shutdown (C compatible)]]
+    * [[User Authentication (C compatible)]]
+    * [[Mods (C compatible)]]
+    * [[Modfiles (C compatible)]]
+    * [[Images (C compatible)]]
+    * [[Subscriptions (C compatible)]]
+    * [[Ratings (C compatible)]]
+    * [[Tags (C compatible)]]
+    * [[Logs (C compatible)]]
+    * [[Events (C compatible)]]
+    * [[Me (C compatible)]]
   * **Creators:** Customizables that help us creating filters and objects.
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
@@ -55,17 +75,27 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * **Editors:** Customizables that help us editing objects.
     * [[ModioModEditor]]
     * [[ModioModfileEditor]]
-  * **Data Structures:** List of all C structs representing mod.io schemas.
-    * [[ModioResponse]]
-    * [[ModioMod]]
-    * [[ModioModfile]]
-    * [[ModioTag]]
-    * [[ModioError]]
-    * [[ModioMedia]]
-    * [[ModioUser]]
-    * [[ModioImage]]
+  * **Schemas:** List of all C structs representing mod.io schemas.
     * [[ModioAvatar]]
-    * [[ModioLogo]]
-    * [[ModioRatingSummary]]
+    * [[ModioDependency]]
+    * [[ModioDownload]]
+    * [[ModioError]]
     * [[ModioFilehash]]
+    * [[ModioGame]]
+    * [[ModioGameTagOption]]
+    * [[ModioHeader]]
+    * [[ModioIcon]]
+    * [[ModioFilehash]]
+    * [[ModioImage]]
+    * [[ModioListNode]]
+    * [[ModioLogo]]
+    * [[ModioMedia]]
+    * [[ModioMetadataKVP]]
+    * [[ModioMod]]
+    * [[ModioModEvent]]
+    * [[ModioModfile]]
+    * [[ModioRatingSummary]]
+    * [[ModioResponse]]
+    * [[ModioTag]]
+    * [[ModioUser]]
 * [[Building]]: Learn how to build mod.io dynamic libraries in different platforms.
