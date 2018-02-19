@@ -72,6 +72,42 @@ modio_instance.getUserSubscriptions(filter, [&](const modio::Response& response,
 });
 ```
 
+# getUserEvents
+
+```c++
+void getUserEvents(modio::FilterCreator& filter, const std::function<void(const modio::Response&, const std::vector<modio::Event> & events)>& callback);
+```
+
+API endpoint used: [Get User Events](https://docs.mod.io/#get-user-events)
+
+Get events that have been fired specific to the user. The result can be filtered using the [[FilterCreator]].
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| callback       | `const std::function<void(const modio::Response&, const std::vector<modio::Event> & events)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| mod_events | `std::vector<modio::Event>` | Vector containing the [[Event]] objects returned. |
+
+## Example
+
+```c++
+modio_instance.getUserEvents(filter, [&](const modio::Response& response, const std::vector<modio::Event> & events)
+{
+  if(response.code == 200)
+  {
+    //User events successfully retrieved
+  }
+});
+```
+
 # getUserGames
 
 ```c++
