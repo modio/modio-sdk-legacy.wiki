@@ -1,4 +1,4 @@
-The Event object is returned by the [[Events (C compatible)]] functions. They represent events triggered by mods.
+The ModioEvent object is returned by the [[Events (C compatible)]] functions. They represent events triggered by mods.
 
 ```c++
 struct ModioEvent
