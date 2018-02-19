@@ -1,7 +1,7 @@
-The ModEvent object is returned by the [[Events (C compatible)]] functions. They represent events triggered by mods.
+The Event object is returned by the [[Events (C compatible)]] functions. They represent events triggered by mods.
 
 ```c++
-struct ModioModEvent
+struct ModioEvent
 {
   u32 id;
   u32 mod_id;
@@ -10,13 +10,13 @@ struct ModioModEvent
   long date_added;
 };
 ```
-API schema: [Mod Event Object](https://docs.mod.io/#mod-event-object)
+API schema: [Event Object](https://docs.mod.io/#event-object)
 
-C++ wrapper: [[ModEvent]]
+C++ wrapper: [[Event]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id         | `u32` | ModEvent's unique identifier |
+| id         | `u32` | Event's unique identifier |
 | mod_id     | `u32` | Parrent Mod's unique identifier |
 | user_id    | `u32` | Unique id of the user who performed the action. |
 | user_id    | `u32` | User's unique identifier |
