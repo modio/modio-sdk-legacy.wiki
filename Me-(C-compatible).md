@@ -94,7 +94,6 @@ modioGetUserSubscriptions(NULL, filter, &onGetUserSubscriptions);
 
 ```c++
 void modioGetUserEvents(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioEvent* events_array, u32 events_array_size));
-
 ```
 
 Wrapped by: [[Events#getuserevents]]
@@ -123,11 +122,11 @@ Get events that have been fired specific to the user. The result can be filtered
 ## Example
 
 ```c++
-void onGetAllModEvents(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size)
+void onGetUserEvents(void* object, ModioResponse response, ModioEvent* events_array, u32 events_array_size)
 {
   if(response.code == 200)
   {
-    //Mod events retrieved successfully
+    //User events retrieved successfully
   }
 }
 
@@ -137,7 +136,7 @@ ModioFilterCreator filter_creator;
 modioInitFilter(&filter_creator);
 modioSetFilterLimit(&filter_creator,3);
 
-modioGetModEvents(NULL, filter, &onGetAllModEvents);
+modioGetUserEvents(NULL, filter, &onGetAllModEvents);
 ```
 
 # modioGetUserGames
