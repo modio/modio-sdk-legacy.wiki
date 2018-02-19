@@ -94,5 +94,5 @@ ModioFilterCreator filter_creator;
 modioInitFilter(&filter_creator);
 modioSetFilterLimit(&filter_creator,3);
 
-modioGetModEvents(NULL, filter, &onGetAllModEvents);
+modioGetAllModEvents(NULL, filter, &onGetAllModEvents);
 ```
