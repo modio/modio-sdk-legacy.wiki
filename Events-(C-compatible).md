@@ -8,7 +8,7 @@ Wrapped by: [[Events#getmodevents]]
 
 API endpoint used: [Get All Mod Events](https://docs.mod.io/#get-mod-events)
 
-Returns all the tags corresponding a mod.
+Get the event log for a mod, showing changes made sorted by latest event first. The result can be filtered using the [[ModioFilterCreator]].
 
 ## Function parameters
 
@@ -35,7 +35,7 @@ void onGetModEvents(void* object, ModioResponse response, ModioEvent* mod_events
 {
   if(response.code == 200)
   {
-    //Tags retrieved successfully
+    //Mod events retrieved successfully
   }
 }
 
@@ -58,7 +58,7 @@ Wrapped by: [[Events#getallmodevents]]
 
 API endpoint used: [Get All Mod Events](https://docs.mod.io/#get-all-mod-events)
 
-Returns all the tags corresponding a mod.
+Get all mods events for the corresponding game sorted by latest event first. The result can be filtered using the [[ModioFilterCreator]].
 
 ## Function parameters
 
@@ -84,7 +84,7 @@ void onGetAllModEvents(void* object, ModioResponse response, ModioEvent* mod_eve
 {
   if(response.code == 200)
   {
-    //Tags retrieved successfully
+    //Mod events retrieved successfully
   }
 }
 
