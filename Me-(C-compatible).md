@@ -90,6 +90,56 @@ modioSetFilterLimit(&filter,3);
 modioGetUserSubscriptions(NULL, filter, &onGetUserSubscriptions);
 ```
 
+# modioGetUserEvents
+
+```c++
+void modioGetUserEvents(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioEvent* events_array, u32 events_array_size));
+
+```
+
+Wrapped by: [[Events#getuserevents]]
+
+API endpoint used: [Get User Events](https://docs.mod.io/#get-user-events)
+
+Get events that have been fired specific to the user. The result can be filtered using the [[ModioFilterCreator]].
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context paramter. |
+| filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object                | `void*` | Context paramter. |
+| response              | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| mod_events_array      | `ModioEvent*` | Array containing the [[ModioEvent]] objects returned. |
+| mod_events_array_size | `u32` | Mod events array size. |
+
+## Example
+
+```c++
+void onGetAllModEvents(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size)
+{
+  if(response.code == 200)
+  {
+    //Mod events retrieved successfully
+  }
+}
+
+[...]
+
+ModioFilterCreator filter_creator;
+modioInitFilter(&filter_creator);
+modioSetFilterLimit(&filter_creator,3);
+
+modioGetModEvents(NULL, filter, &onGetAllModEvents);
+```
+
 # modioGetUserGames
 
 ```c++
