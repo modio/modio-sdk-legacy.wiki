@@ -30,7 +30,7 @@ modio_instance.getModEvents(mod_id, filter, [&](const modio::Response& response,
 {
   if(response.code == 200)
   {
-    //The tags can be browsed on the mod_events vector
+    //Mod events successfully retrieved
   }
 });
 ```
@@ -67,7 +67,7 @@ modio_instance.getAllModEvents(filter, [&](const modio::Response& response, cons
 {
   if(response.code == 200)
   {
-    //The tags can be browsed on the mod_events vector
+    //Mod events successfully retrieved
   }
 });
 ```
