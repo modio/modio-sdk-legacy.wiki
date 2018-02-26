@@ -13,6 +13,7 @@
   * [[Tags]]
   * [[Events]]
   * [[Me]]
+  * [[Downloads]]
   * [[Dependencies]]
 * Creators
   * [[FilterCreator]]
@@ -23,6 +24,7 @@
   * [[ModfileEditor]]
 * Schemas
   * [[Avatar]]
+  * [[Dependency]]
   * [[Download]]
   * [[Error]]
   * [[Filehash]]
