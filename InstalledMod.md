@@ -12,9 +12,9 @@ public:
 };
 ```
 
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
+API schema: n/a
 
-C compatible base object: [[ModioMod]]
+C compatible base object: [[ModioInstalledMod]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
