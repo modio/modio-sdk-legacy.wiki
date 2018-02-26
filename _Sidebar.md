@@ -13,6 +13,7 @@
   * [[Tags]]
   * [[Events]]
   * [[Me]]
+  * [[Dependencies]]
 * Creators
   * [[FilterCreator]]
   * [[ModCreator]]
@@ -30,6 +31,7 @@
   * [[Header]]
   * [[Icon]]
   * [[Image]]
+  * [[InstalledMod]]
   * [[Logo]]
   * [[Media]]
   * [[MetadataKVP]]
@@ -68,6 +70,7 @@
     * [[Logs (C compatible)]]
     * [[Events (C compatible)]]
     * [[Me (C compatible)]]
+    * [[Dependencies (C compatible)]]
   * Creators
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
@@ -87,6 +90,7 @@
     * [[ModioIcon]]
     * [[ModioFilehash]]
     * [[ModioImage]]
+    * [[ModioInstalledMod]]
     * [[ModioListNode]]
     * [[ModioLogo]]
     * [[ModioMedia]]
