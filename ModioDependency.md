@@ -1,4 +1,4 @@
-The ModioDependency structure is returned by the [[Dependeincies (C compatible)]] functions. They represent mods soft dependencies.
+The ModioDependency structure is returned by the [[Dependencies (C compatible)]] functions. They represent mods soft dependencies.
 
 ```c++
 struct ModioDependency
