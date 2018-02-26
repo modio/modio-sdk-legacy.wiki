@@ -72,6 +72,7 @@
     * [[Logs (C compatible)]]
     * [[Events (C compatible)]]
     * [[Me (C compatible)]]
+    * [[Downloads(C compatible)]]
     * [[Dependencies (C compatible)]]
   * Creators
     * [[ModioFilterCreator]]
