@@ -62,7 +62,7 @@
   * [[Community options]]
   * [[Revenue options]]
   * [[API Access options]]
-  * [[Reports]]
+  * [[Report type]]
 * [[C Compatibility]]
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
