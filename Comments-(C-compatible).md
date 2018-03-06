@@ -25,7 +25,7 @@ et all comments posted in the mods profile, can be filtered using the [[ModioFil
 | ---- | ---- | ----------- |
 | object        | `void*` | Context parameter. |
 | response      | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mods          | `ModioComment*` | [[ModioComment]] array containing the returned comments. |
+| comments      | `ModioComment*` | [[ModioComment]] array containing the returned comments. |
 | comments_size | `u32` | Comments array size. |
 
 ## Example
@@ -47,4 +47,48 @@ modioInitFilter(&filter);
 modioSetFilterLimit(&filter,3);
 
 modioGetAllModComments(NULL, mod_id, filter, &onGetAllModComments);
+```
+
+# modioDeleteModComment
+
+```c++
+void modioDeleteModComment(void* object, u32 mod_id, u32 comment_id, void(*callback)(void* object, ModioResponse response));
+```
+
+Wrapped by: [[Comments#modiodeletemodcomment]]
+
+API endpoint used: [Delete Mod Comment](https://docs.mod.io/#delete-mod-comment)
+
+Delete a comment from a mod profile.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object     | `void*` | Context parameter. |
+| mod_id     | `u32` | Unique id of the mod. |
+| comment_id | `u32` | Unique id of the comment. |
+| callback   | `void(*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object        | `void*` | Context parameter. |
+| response      | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+void onDeleteModComment(void* object, ModioResponse response)
+{
+  if(response.code == 200)
+  {
+    //Comment successfully deleted
+  }
+}
+
+[...]
+
+modioDeleteModComment(NULL, mod_id, comment_id, &onDeleteModComment);
 ```
