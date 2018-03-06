@@ -21,7 +21,7 @@ Get all comments posted in the mods profile, can be filtered using the [[FilterC
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| comments | `const std::vector<modio::Comment>&` | Vector containing the returned mods. |
+| comments | `const std::vector<modio::Comment>&` | Vector containing the returned comments. |
 
 ## Example
 
