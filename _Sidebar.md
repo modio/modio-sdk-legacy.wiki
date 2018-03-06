@@ -15,6 +15,8 @@
   * [[Me]]
   * [[Downloads]]
   * [[Dependencies]]
+  * [[Comments]]
+  * [[Reports]]
 * Creators
   * [[FilterCreator]]
   * [[ModCreator]]
@@ -25,6 +27,7 @@
 * Schemas
   * [[Avatar]]
   * [[Dependency]]
+  * [[Comment]]
   * [[Download]]
   * [[Error]]
   * [[Filehash]]
@@ -59,6 +62,7 @@
   * [[Community options]]
   * [[Revenue options]]
   * [[API Access options]]
+  * [[Reports]]
 * [[C Compatibility]]
   * Methods
     * [[Initialization and Shutdown (C compatible)]]
@@ -74,6 +78,8 @@
     * [[Me (C compatible)]]
     * [[Downloads(C compatible)]]
     * [[Dependencies (C compatible)]]
+    * [[Comments (C compatible)]]
+    * [[Reports (C compatible)]]
   * Creators
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
@@ -84,6 +90,7 @@
   * Schemas
     * [[ModioAvatar]]
     * [[ModioDependency]]
+    * [[ModioComment]]
     * [[ModioDownload]]
     * [[ModioError]]
     * [[ModioFilehash]]
