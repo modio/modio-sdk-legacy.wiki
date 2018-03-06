@@ -12,7 +12,7 @@ Get all comments posted in the mods profile, can be filtered using the [[FilterC
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mid_id         | `u32` | Unique id of the mod. |
+| mod_id         | `u32` | Unique id of the mod. |
 | filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
 | callback       | `const modio::Response &response, const std::vector<modio::Comment>& comments)>&` | Function called once the process finished. |
 
@@ -46,7 +46,7 @@ void Instance::deleteModComment(u32 mod_id, u32 comment_id, const std::function<
 
 API endpoint used: [Delete Mod Comment](https://docs.mod.io/#delete-mod-comment)
 
-Delete a comment from a mod profile, can be filtered using the [[FilterCreator]].
+Delete a comment from a mod profile.
 
 ## Function parameters
 
