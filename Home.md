@@ -10,11 +10,15 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * [[Initialization]]: Initialize the SDK before accessing the functionality.
   * [[User Authentication]]: Login using our simple email authentication flow.
   * [[Mods]]: Browse, Download, create, update and delete mods.
-  * [[Modfiles]]: Download, upload and edit modfiles.
+  * [[Modfiles]]: Upload and edit modfiles.
   * [[Images]]: Download images from mod.io.
   * [[Tags]]: Manage mod's tags.
   * [[Events]]: Query and listen to game and mod events.
   * [[Me]]: Query games and mods related to the authenticated user.
+  * [[Downloads]]: Install, uninstall and manage the mod download queue.
+  * [[Dependencies]]: Manage mod's soft dependencies.
+  * [[Comments]]: Get and delete comments.
+  * [[Reports]]: Report content violating the terms of use.
 * **Creators:** Customizables that help us creating filters and objects.
   * [[FilterCreator]]
   * [[ModCreator]]
@@ -24,6 +28,8 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * [[ModfileEditor]]
 * **Schemas:** List of all C++ classes representing mod.io schemas.
   * [[Avatar]]
+  * [[Dependency]]
+  * [[Comment]]
   * [[Download]]
   * [[Error]]
   * [[Filehash]]
@@ -32,6 +38,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * [[Header]]
   * [[Icon]]
   * [[Image]]
+  * [[InstalledMod]]
   * [[Logo]]
   * [[Media]]
   * [[MetadataKVP]]
@@ -55,6 +62,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * [[Community options]]
   * [[Revenue options]]
   * [[API Access options]]
+  * [[Report type]]
 * **C Compatibility:** The mod.io SDK has multilanguage support using the C interface.
   * **Methods:**
     * [[Initialization and Shutdown (C compatible)]]
@@ -68,6 +76,10 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
     * [[Logs (C compatible)]]
     * [[Events (C compatible)]]
     * [[Me (C compatible)]]
+    * [[Downloads(C compatible)]]
+    * [[Dependencies (C compatible)]]
+    * [[Comments (C compatible)]]
+    * [[Reports (C compatible)]]
   * **Creators:** Customizables that help us creating filters and objects.
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
@@ -78,6 +90,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
   * **Schemas:** List of all C structs representing mod.io schemas.
     * [[ModioAvatar]]
     * [[ModioDependency]]
+    * [[ModioComment]]
     * [[ModioDownload]]
     * [[ModioError]]
     * [[ModioFilehash]]
@@ -87,6 +100,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
     * [[ModioIcon]]
     * [[ModioFilehash]]
     * [[ModioImage]]
+    * [[ModioInstalledMod]]
     * [[ModioListNode]]
     * [[ModioLogo]]
     * [[ModioMedia]]
