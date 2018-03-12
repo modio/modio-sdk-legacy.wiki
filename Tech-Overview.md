@@ -36,7 +36,7 @@ You can browse Mod's data and filter the result so you retrieve only the mods yo
 3. Call the [getMods](Mods#getmods) by sending the [[FilterCreator]] as parameters.
 4. The callback [Response Code](Responde-Codes) should be `200 OK`.
 
-Additionally you can obtain the autenticated user's Mods using the [getUserMods](Me#getusermods) and [getUserSubscriptions](Me#getusersubscriptions) method or a specific mod by using the [getMod](Mods#getmod) method.
+Additionally you can obtain the autenticated user's Mods using the [getUserMods](Me#getusermods) and [getUserSubscriptions](Me#getusersubscriptions) methods or a specific mod by using the [getMod](Mods#getmod) method.
 
 # Deleting
 
