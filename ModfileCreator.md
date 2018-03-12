@@ -1,6 +1,6 @@
 Object needed to create a [[Modfile]] using the [[addModfile|Modfiles#addmodfile]] method.
 
-# ModfileHandler
+# ModfileCreator
 
 ```c++
 ModfileCreator::ModfileCreator()
