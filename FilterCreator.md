@@ -39,25 +39,11 @@ void FilterCreator::setOffset(`u32` offset)
 
 API filtering parameter: [_offset](https://docs.mod.io/#offset)
 
-Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [setLimit](#setlimit). Alternatively, use [setCursor](#setcursor) which offers a better performance.
+Excludes a given amount of registers ordered by id. Use this to paginate your results combined with [setLimit](#setlimit).
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | offset | `u32` | Amount to registers to be excluded from the result ordered by id. |
-
-# setCursor
-
-```c++
-void FilterCreator::setCursor(`u32` cursor)
-```
-
-API filtering parameter: [_cursor](https://docs.mod.io/#cursor)
-
-Excludes registers with an id lesser that the cursor value. Use this to paginate your results combined with [setLimit](#setlimit). Alternatively, use [setOffset](#setoffset) which offers a simpler interface.
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| cursor | `u32` | Cursor value. |
 
 # setFullTextSearch
 
