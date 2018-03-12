@@ -41,3 +41,11 @@ Additionally you can obtain the autenticated user's Mods using the [getUserMods]
 # Deleting
 
 Mods can not be permanently delete a Mod but it can be archived so its only seen by the modder. You can delete a Mod by calling [deleteMod](Mods#deletemod) by sending the mod ID as parameter.
+
+# Examples
+
+Each method in the documentation displays an example but  If you want a complete working example you could go to the [official examples list](https://github.com/DBolical/modioSDK/tree/master/examples/c%2B%2B).
+
+# Errors and Logging
+
+Every callback returns an HTTP response code so you can check if there were mistakes in your request, you could also go to the log placed in `.modio/log` for details.
