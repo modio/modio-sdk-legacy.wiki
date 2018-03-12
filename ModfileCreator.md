@@ -3,15 +3,15 @@ Object needed to create a [[Modfile]] using the [[addModfile|Modfiles#addmodfile
 # ModfileHandler
 
 ```c++
-ModfileHandler::ModfileHandler()
+ModfileCreator::ModfileCreator()
 ```
 
-ModfileHandler constructor.
+ModfileCreator constructor.
 
 # setPath
 
 ```c++
-void ModfileHandler::setPath(const std::string& path)
+void ModfileCreator::setPath(const std::string& path)
 ```
 
 | Name | Type | Description |
@@ -21,7 +21,7 @@ void ModfileHandler::setPath(const std::string& path)
 # setVersion
 
 ```c++
-void ModfileHandler::setVersion(const std::string& path version)
+void ModfileCreator::setVersion(const std::string& path version)
 ```
 
 | Name | Type | Description |
@@ -31,7 +31,7 @@ void ModfileHandler::setVersion(const std::string& path version)
 # setChangelog
 
 ```c++
-void ModfileHandler::setChangelog(const std::string& path changelog)
+void ModfileCreator::setChangelog(const std::string& path changelog)
 ```
 
 | Name | Type | Description |
@@ -41,7 +41,7 @@ void ModfileHandler::setChangelog(const std::string& path changelog)
 # setActive
 
 ```c++
-void ModfileHandler::setActive(bool active)
+void ModfileCreator::setActive(bool active)
 ```
 
 | Name | Type | Description |
@@ -51,7 +51,7 @@ void ModfileHandler::setActive(bool active)
 # setFilehash
 
 ```c++
-void ModfileHandler::setFilehash(const std::string& filehash)
+void ModfileCreator::setFilehash(const std::string& filehash)
 ```
 
 | Name | Type | Description |
