@@ -48,4 +48,4 @@ Each method in the documentation displays an example but  If you want a complete
 
 # Errors and Logging
 
-Every callback returns an HTTP response code so you can check if there were mistakes in your request, you could also go to the log placed in `.modio/log` for details.
+Every callback returns an HTTP [Response Code](Response-Code) so you can check if there were mistakes in your request, you could also go to the log placed in `.modio/log` for details.
