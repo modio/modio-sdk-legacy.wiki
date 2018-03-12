@@ -1,4 +1,4 @@
-This page explains how to setup mod.io SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for OS X.
+This page explains how to setup mod.io SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for MacOS.
 
 ![](https://static.mod.io/v1/images/home/sdk-setup-color.png)
 
@@ -30,7 +30,7 @@ Link the the provided shared library `libmodio.so` located in the `lib/linux/` d
 
 **Note:** mod.io SDK is built using C++11 so you will need to add the `-std=c++11` compiler flag.
 
-## OS X
+## MacOS
 
 Install Clang shipped with the XCode build essentials. This will install all mod.io SDK dependencies so no additional setup is required.
 
@@ -51,7 +51,7 @@ That's it! You should be able to use the mod.io SDK on your project.
 
 int main()
 {
-  modio::Instance modio_instance(7, "e91c01b8882f4affeddd56c96111977b");
+  modio::Instance modio_instance(MODIO_ENVIRONMENT_TEST, 7, "e91c01b8882f4affeddd56c96111977b");
   return 0;
 }
 ```
