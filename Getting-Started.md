@@ -44,7 +44,7 @@ Add the provided `include/` directory to your compiler's include path.
 
 # Step 4: Initialize mod.io SDK
 
-That's it! You should be able to use the mod.io SDK on your project.
+That's it! Once you have initialized the SDK instance, you should be able to use all the mod.io functionality on your project.
 
 ```c++
 #include "modio.h"
