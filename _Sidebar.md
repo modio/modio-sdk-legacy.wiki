@@ -53,7 +53,7 @@
 * Constants
   * [[Mod visibility]]
   * [[Status]]
-  * [[Modfile states]]
+  * [[Mod states]]
   * [[Debug level]]
   * [[Environment]]
   * [[Event type]]
