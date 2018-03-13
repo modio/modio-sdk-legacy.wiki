@@ -58,7 +58,7 @@ When a mod is updated through any method (web, API, SDK or plugin) it also updat
 
 # Deleting
 
-Mods can not be permanently delete a Mod but it can be archived so its only seen by the modder. You can delete a Mod by calling [deleteMod](Mods#deletemod) by sending the mod ID as parameter.
+Mods can not be permanently deleted but they can be archived so its only seen by the modder. You can delete a Mod by calling [deleteMod](Mods#deletemod) by sending the mod ID as parameter.
 
 # Examples
 
