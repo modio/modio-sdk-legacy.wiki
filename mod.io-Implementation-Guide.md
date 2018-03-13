@@ -50,7 +50,7 @@ Additionally you can obtain the autenticated user's Mods using the [getUserMods]
 
 # Installing Mods
 
-The mod.io SDK features with a download queue and an installed mod list which gives you a variety of functions to handle them. See the [[Downloads]] documentation for details.
+The mod.io SDK features with a download queue and an installed mod list which gives you a variety of functions to handle local mods. See the [[Downloads]] documentation for details.
 
 ## Automatic Updates
 
