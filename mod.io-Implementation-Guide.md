@@ -6,7 +6,7 @@ mod.io offers two different environments: testing and live. Testing is located i
 
 # User Authentication
 
-Users need to be authenticated to accomplish certain task such as creating, editing or subscribing to mods. mod.io offers a simple and easy authentication flow through email. You can find more information in [[User Authentication]].
+Users need to be authenticated to accomplish certain task such as creating, editing or subscribing to mods. mod.io offers a secure and easy authentication flow through email. You can find more information in [[User Authentication]].
 
 # Creating Mods and Uploading Modfiles
 
