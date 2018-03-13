@@ -20,7 +20,7 @@ C compatible base object: [[ModioQueuedModDownload]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| state      | `u32` | [[Mod State]] constant. |
+| state      | `u32` | See [[Mod States]] constants. |
 | mod_id     | `u32` | Unique mod identifier. |
 | current_progress | `u32` | Number of bytes downloaded. |
 | total_size       | `u32` | Total number of bytes. |
