@@ -27,7 +27,7 @@ In case changes are wanted it follows a similar process as creating a mod.
 3. Call the function [editMod](Mods#editmod) by sending [[ModEditor]] and the mod's id as a parameters.
 4. The callback [Response Code](Response-Codes) should be `200 OK`.
 
-# Browsing 
+# Browsing
 
 You can browse Mod's data and filter the result so you retrieve only the mods you want.
 
@@ -37,6 +37,14 @@ You can browse Mod's data and filter the result so you retrieve only the mods yo
 4. The callback [Response Code](Responde-Codes) should be `200 OK`.
 
 Additionally you can obtain the autenticated user's Mods using the [getUserMods](Me#getusermods) and [getUserSubscriptions](Me#getusersubscriptions) methods or a specific mod by using the [getMod](Mods#getmod) method.
+
+# Installing Mods
+
+mod.io features with a download queue and an installed mod list which gives you a variety of functions to handle them. See the [[Downloads]] documentation for details.
+
+## Automatic Updates
+
+When a mod is updated it also updates itself locally. This will happen as long as the automatic option is enabled, additionally if a user subscribes to a mod it will be installed automatically. 
 
 # Deleting
 
