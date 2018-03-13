@@ -2,7 +2,7 @@
 
 | Name | Value | Description |
 | ---- | ---- | ----------- |
-| MODIO_MOD_UNDEFINED         | 0 | An error ocurred. |
+| MODIO_MOD_UNDEFINED         | 0 | An error ocurred. Review the logs for details. |
 | MODIO_MOD_NOT_INSTALLED     | 1 | The mod is not installed locally and not being downloaded. |
 | MODIO_MOD_QUEUED            | 2 | The mod is on the download queue. |
 | MODIO_MOD_STARTING_DOWNLOAD | 3 | The mod download just started. |
