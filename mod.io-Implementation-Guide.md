@@ -1,6 +1,12 @@
+The mod.io SDK provides all the functionality needed to access the mod.io backend. See the [[Getting Started]] guide to start integrating the SDK on your project.
+
 # Testing Environment
 
 mod.io offers two different environments: testing and live. Testing is located in [test.mod.io](https://test.mod.io) it will only be visible for the developers, its meant to be a safe sandbox to prepare before going to the Live environment. The environment is set as a parameter in the [[Initialization]] method.
+
+# User Authentication
+
+Users need to be authenticated to accomplish certain task such as creating, editing or subscribing to mods. mod.io offers a simple and easy authentication flow through email. You can find more information in [[User Authentication]].
 
 # Creating Mods and Uploading Modfiles
 
@@ -48,7 +54,7 @@ mod.io features with a download queue and an installed mod list which gives you 
 
 ## Automatic Updates
 
-When a mod is updated it also updates itself locally. This will happen as long as the automatic option is enabled, additionally if a user subscribes to a mod it will be installed automatically. 
+When a mod is updated through any method (web, API, SDK or plugin) it also updates itself locally. This will happen as long as the automatic option is enabled, additionally if a user subscribes to a mod it will be installed automatically. 
 
 # Deleting
 
