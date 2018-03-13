@@ -61,52 +61,18 @@ modio_instance.setDownloadListener([&](u32 response_code, u32 mod_id) {
 });
 ```
 
-# getModfileState
+# getModDownloadQueue
 
 ```c++
-u32 Instance::getModfileState(u32 modfile_id)
+std::list<QueuedModDownload*> getModDownloadQueue();
 ```
 
-Returns the current state of the downloads. See all the possible [[Modfile states]] returned.
+Returns a `std::list` of [[QueuedModDownload]] objects which represents the mods that are currently queued to be installed.
 
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_id | u32 | Modfile unique identifier. |
-
-# getModfileDownloadPercentage
+# getInstalledMods
 
 ```c++
-double Instance::getModfileDownloadPercentage(u32 modfile_id)
+std::vector<modio::InstalledMod> getInstalledMods();
 ```
 
-Returns the current percentage of the modfile downloaded. Returns -1 if the modfile is not being currently downloaded.
-
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_id | u32 | Modfile unique identifier. |
-
-# uninstallModfile
-
-```c++
-bool uninstallModfile(u32 modfile_id)
-```
-
-Removes the locally installed modfile folder.
-
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_id | u32 | Modfile unique identifier. |
-
-# getInstalledModfileIds
-
-```c++
-std::vector<u32> getInstalledModfileIds()
-```
-
-Returns a std::vector containing the ids of the modfiles installed locally.
+Returns a `std::vector` of [[InstalledMod]] objects which represents the mods that are locally installed.
