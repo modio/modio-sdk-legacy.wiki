@@ -1,4 +1,4 @@
-#Testing Environment
+# Testing Environment
 
 mod.io offers two different environments: testing and live. Testing is located in [test.mod.io](https://test.mod.io) it will only be visible for the developers, its meant to be a safe sandbox to prepare before going to the Live environment. The environment is set as a parameter in the [[Initialization]] method.
 
@@ -61,3 +61,7 @@ Each method in the documentation displays an example but  If you want a complete
 # Errors and Logging
 
 Every callback returns an HTTP [Response Code](Response-Codes) so you can check if there were any errors in your request, you could also review the log placed in `.modio/log` for details.
+
+# mod.io API
+ 
+The SDK wraps the mod.io API end points. You may achieve the same functionalities by connecting to the API without using the SDK, however it makes the work easier by taking care of automatic tasks and providing an easier interface in C++. See [mod.io API Documentation](https://docs.mod.io) for details.
