@@ -22,8 +22,8 @@ C compatible base object: [[ModioQueuedModDownload]]
 | ---- | ---- | ----------- |
 | state      | `u32` | See [[Mod States]] constants. |
 | mod_id     | `u32` | Unique mod identifier. |
-| current_progress | `u32` | Number of bytes downloaded. |
-| total_size       | `u32` | Total number of bytes. |
+| current_progress | `double` | Number of bytes downloaded. |
+| total_size       | `double` | Total number of bytes. |
 | url              | `std::string` | Mod's binary URL. |
 | path             | `std::string` | Local path where the mod will be installed. |
 | mod              | `modio::Mod` | [[Mod]] object. |
