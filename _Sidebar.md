@@ -37,6 +37,7 @@
   * [[Icon]]
   * [[Image]]
   * [[InstalledMod]]
+  * [[QueuedModDownload]]
   * [[Logo]]
   * [[Media]]
   * [[MetadataKVP]]
