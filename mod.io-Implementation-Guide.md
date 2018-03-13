@@ -1,3 +1,7 @@
+#Testing Environment
+
+mod.io offers two different environments: testing and live. Testing is located in [test.mod.io](https://test.mod.io) it will only be visible for the developers, its meant to be a safe sandbox to prepare before going to the Live environment. The environment is set as a parameter in the [[Initialization]] method.
+
 # Creating Mods and Uploading Modfiles
 
 ## Creating a Mod
