@@ -77,7 +77,7 @@
     * [[Logs (C compatible)]]
     * [[Events (C compatible)]]
     * [[Me (C compatible)]]
-    * [[Downloads(C compatible)]]
+    * [[Downloads (C compatible)]]
     * [[Dependencies (C compatible)]]
     * [[Comments (C compatible)]]
     * [[Reports (C compatible)]]
