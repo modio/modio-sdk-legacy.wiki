@@ -52,7 +52,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 * **Constants:** Learn about the constant definitions values expected as parameters or returned by the SDK.
   * [[Mod visibility]]
   * [[Status]]
-  * [[Modfile states]]
+  * [[Mod states]]
   * [[Debug level]]
   * [[Environment]]
   * [[Event type]]
@@ -76,7 +76,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
     * [[Logs (C compatible)]]
     * [[Events (C compatible)]]
     * [[Me (C compatible)]]
-    * [[Downloads(C compatible)]]
+    * [[Downloads (C compatible)]]
     * [[Dependencies (C compatible)]]
     * [[Comments (C compatible)]]
     * [[Reports (C compatible)]]
