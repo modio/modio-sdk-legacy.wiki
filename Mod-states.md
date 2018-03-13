@@ -1,6 +1,7 @@
 ## Mod states
 
 | Name | Value | Description |
+| ---- | ---- | ----------- |
 | MODIO_MOD_UNDEFINED         | 0 | An error ocurred. |
 | MODIO_MOD_NOT_INSTALLED     | 1 | The mod is not installed locally and not being downloaded. |
 | MODIO_MOD_QUEUED            | 2 | The mod is on the download queue. |
