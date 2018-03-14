@@ -44,7 +44,7 @@ You can browse Mod's data and filter the result so you retrieve only the mods yo
 1. Initialize a [[FilterCreator]] to define which would be the query criteria.
 2. Fill the filters data using the [[FilterCreator]] function on the request you want to make.
 3. Call [getMods](Mods#getmods) by sending the [[FilterCreator]] as parameter.
-4. The callback [Response Code](Responde-Codes) should be `200 OK`.
+4. The callback [Response Code](Responde-Codes) should be `200 OK` and a collection of Mods should be returned.
 
 Additionally you can obtain the autenticated user's Mods using the [getUserMods](Me#getusermods) and [getUserSubscriptions](Me#getusersubscriptions) methods or a specific mod by using the [getMod](Mods#getmod) method.
 
