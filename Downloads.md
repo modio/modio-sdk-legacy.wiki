@@ -157,7 +157,7 @@ std::vector installed_mods = modio_instance.getInstalledMods();
 u32 Instance::getModState(u32 mod_id);
 ```
 
-Returns the state of the corresponding mod, see [Mod states].
+Returns the state of the corresponding mod, see [[Mod states]].
 
 ## Examples
 
