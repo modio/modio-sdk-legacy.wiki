@@ -135,58 +135,92 @@ void onModInstalled(u32 response_code, u32 mod_id)
 modioSetDownloadListener(&onModInstalled);
 ```
 
-
-
-
-
-# modioGetModfileState
+# modioGetModDownloadQueueSize
 
 ```c++
-u32 modioGetModfileState(u32 modfile_id);
+u32 modioGetModDownloadQueueSize();
 ```
 
-C++ wrapper: [[Modfiles#modiogetmodfilestate]]
+C++ wrapper: [[Downloads#getmoddownloadqueuesize]]
 
-Returns the current state of the downloads. See all the possible [[Modfile states]] returned.
+Returns the size of the download queue.
+
+## Examples
+
+```c++
+u32 queue_size = modioGetModDownloadQueueSize();
+```
+
+# modioGetModDownloadQueue
+
+```c++
+void modioGetModDownloadQueue(ModioQueuedModDownload* download_queue);
+```
+
+C++ wrapper: [[Downloads#getmoddownloadqueue]]
+
+Registers a function to be called every time a mod is installed.
+
+Returns an array of [[ModioQueuedModDownload]] objects which represents the mods that are currently queued to be installed.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_id | u32 | Modfile unique identifier. |
+| download_queue | `ModioQueuedModDownload*` | Array where the contents of the queue will be copied. |
 
-# modioGetModfileDownloadPercentage
+## Examples
 
 ```c++
-double modioGetModfileDownloadPercentage(u32 modfile_id);
+u32 queue_size = modioGetModDownloadQueueSize();
+ModioQueuedModDownload *download_queue = malloc(queue_size * sizeof(*download_queue));
+modioGetModDownloadQueue(download_queue);
+
+[...]
+
+free(download_queue);
 ```
 
-C++ wrapper: [[Modfiles#modiogetmodfiledownloadpercentage]]
+# modioGetInstalledModsSize
 
-Returns the current percentage of the modfile downloaded. Returns -1 if the modfile is not being currently downloaded.
+```c++
+u32 modioGetInstalledModsSize();
+```
+
+C++ wrapper: [[Downloads#getinstalledmodssize]]
+
+Returns the amounts of mods installed locally.
+
+## Examples
+
+```c++
+u32 installed_mods_size = modioGetInstalledModsSize();
+```
+
+# modioGetInstalledMods
+
+```c++
+void modioGetInstalledMods(ModioInstalledMod* installed_mods);
+```
+
+C++ wrapper: [[Downloads#getinstalledmods]]
+
+Returns an array of [[ModioInstalledMod]] objects which represents the mods that are locally installed.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| modfile_id | u32 | Modfile unique identifier. |
+| installed_mods | `ModioInstalledMod*` | Array where the contents of the installed mods data will be copied. |
 
-# modioGetInstalledModfilesCount
-
-```c++
-u32 modioGetInstalledModfilesCount();
-```
-
-C++ wrapper: [[Modfiles#getinstalledmodfileids]]
-
-Returns the amount of modfiles installed locally.
-
-# modioGetInstalledModfileId
+## Examples
 
 ```c++
-u32 modioGetInstalledModfileId(u32 index);
+u32 installed_mods_size = modioGetInstalledModsSize();
+ModioInstalledMod* installed_mods = malloc(installed_mods_size * sizeof(*installed_mods));
+modioGetInstalledMods(installed_mods);
+
+[...]
+
+free(installed_mods);
 ```
-
-C++ wrapper: [[Modfiles#getinstalledmodfileids]]
-
-Returns the modfile id given the index. Use with [modioGetInstalledModfilesCount](Modfiles-(C-compatible)#modiogetinstalledmodfilescount) to know how many modfiles are currently installed.
