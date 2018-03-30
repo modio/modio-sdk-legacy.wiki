@@ -104,8 +104,8 @@ Registers a function to be called every time a mod is installed.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod_id     | `u32` | Id of the mod that was just installed. |
+| response_code | `u32` | Response code from mod.io backend. See [[Response Codes]]. |
+| mod_id        | `u32` | Id of the mod that was just installed. |
 
 ## Examples
 
