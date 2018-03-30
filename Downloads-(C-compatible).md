@@ -1,46 +1,143 @@
-# modioInstallModfile
+# modioInstallMod
 
 ```c++
-void modioInstallModfile(void* object, u32 modfile_id, char* modfile_download, char* destination_path, void (*callback)(void* object, ModioResponse response, char* path));
+void modioInstallMod(u32 mod_id);
 ```
 
-C++ wrapper: [[Modfiles#modioinstallmodfile]]
+C++ wrapper: [[Downloads#installmod]]
 
-Downloads and decompress a mod file into a provided directory.
+Adds the corresponding mod to download queue to be installed locally.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| object           | `void*` | Context parameter. |
-| modfile_id       | `u32` | [[ModioModfile]] object id. |
-| modfile_download | `char*` | Modfile download url. |
-| destination_path | `char*` | Directory where the modfile will be installed. |
-| callback         | `void (*callback)(void* object, ModioResponse response, char* path)` | Function called once the process finished. |
-
-## Callback parameteres
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| object   | `void*` | Context parameter. |
-| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| path     | `char*` | Path where the modfile was installed. |
+| mod_id | `u32` | Mod's unique identifier. |
 
 ## Examples
 
 ```c++
-void onModfileInstalled(void* object, ModioResponse response)
+modioInstallMod(mod_id);
+```
+
+# modioUninstallMod
+
+```c++
+void modioUninstallMod(u32 mod_id);
+```
+
+C++ wrapper: [[Downloads#uninstallmod]]
+
+Removes the corresponding mod from the local storage.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `u32` | Mod's unique identifier. |
+
+## Examples
+
+```c++
+modioUninstallMod(mod_id);
+```
+
+# modioPauseDownloads
+
+```c++
+void modioPauseDownloads();
+```
+
+C++ wrapper: [[Downloads#pausedownloads]]
+
+Pauses the current downloads. The state of the download queue is stored to it can be continued even after the mod.io SDK is shutdown.
+
+## Examples
+
+```c++
+modioPauseDownloads();
+```
+
+# modioResumeDownloads
+
+```c++
+void modioResumeDownloads();
+```
+
+C++ wrapper: [[Downloads#resumedownloads]]
+
+Resumes the downloads after a pause.
+
+## Examples
+
+```c++
+modioResumeDownloads();
+```
+
+# modioPrioritizeModDownload
+
+```c++
+void modioPrioritizeModDownload(u32 mod_id);
+```
+
+C++ wrapper: [[Downloads#prioritizemoddownload]]
+
+Puts the corresponding mod download to the front of the download queue.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `u32` | Mod's unique identifier. |
+
+## Examples
+
+```c++
+modioPrioritizeModDownload(mod_id);
+```
+
+# modioSetDownloadListener
+
+```c++
+void modioSetDownloadListener(void (*callback)(u32 response_code, u32 mod_id));
+```
+
+C++ wrapper: [[Downloads#setdownloadlistener]]
+
+Registers a function to be called every time a mod is installed.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| callback | `void (*callback)(u32 response_code, u32 mod_id)` | Function to be called every time a mod is installed. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response_code | `u32` | Response code from mod.io backend. See [[Response Codes]]. |
+| mod_id        | `u32` | Id of the mod that was just installed. |
+
+## Examples
+
+```c++
+void onModInstalled(u32 response_code, u32 mod_id)
 {
-  if(response.code == 200)
+  if (response_code == 200)
   {
-    //Modfile installed successfully
+    //Mod installed successfully
   }
 }
 
 [...]
 
-modioInstallModfile(NULL, modfile.id, modfile.download_url, (char*)"mods_directory/mod_example", &onModfileInstalled);
+modioSetDownloadListener(&onModInstalled);
 ```
+
+
+
+
 
 # modioGetModfileState
 
@@ -67,22 +164,6 @@ double modioGetModfileDownloadPercentage(u32 modfile_id);
 C++ wrapper: [[Modfiles#modiogetmodfiledownloadpercentage]]
 
 Returns the current percentage of the modfile downloaded. Returns -1 if the modfile is not being currently downloaded.
-
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| modfile_id | u32 | Modfile unique identifier. |
-
-# modioUninstallModfile
-
-```c++
-bool modioUninstallModfile(u32 modfile_id);
-```
-
-C++ wrapper: [[Modfiles#uninstallmodfile]]
-
-Removes the locally installed modfile folder.
 
 ## Function parameters
 
