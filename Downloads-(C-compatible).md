@@ -224,3 +224,25 @@ modioGetInstalledMods(installed_mods);
 
 free(installed_mods);
 ```
+
+# modioGetModState
+
+```c++
+u32 modioGetModState(u32 mod_id);
+```
+
+C++ wrapper: [[Downloads#getmodstate]]
+
+Returns the state of the corresponding mod, see [[Mod states]].
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `u32` | Mod's unique identifier. |
+
+## Examples
+
+```c++
+u32 mod_state = modioGetModState(mod_id);
+```
