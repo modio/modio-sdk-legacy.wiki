@@ -78,4 +78,4 @@ The SDK wraps the mod.io API end points. You may achieve the same functionalitie
 
 # Going Further
 
-If you want an integration with more features, you could see the complete method list in the [Table of Content](Home#contents).
+If you want an integration with more features, you could see the complete method list in the [[Table of Contents]].
