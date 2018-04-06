@@ -1,7 +1,7 @@
 # Contents
 
 * [[Home]]
-* [[Table of contents]]
+* [[Table of Contents]]
 * [[Getting Started]]
 * SDK Methods
   * [[Initialization]]
