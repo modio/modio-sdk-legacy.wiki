@@ -74,7 +74,7 @@ Every callback returns an HTTP [Response Code](Response-Codes) so you can check 
 
 # mod.io API
  
-The SDK wraps the mod.io API end points. You may achieve the same functionalities by connecting to the API without using the SDK, however it makes the work easier by taking care of automatic tasks and providing an easier interface in C++. See [mod.io API Documentation](https://docs.mod.io) for details.
+The SDK wraps the mod.io API endpoints. You may achieve the same functionalities by connecting to the API without using the SDK, however it makes the work easier by taking care of automatic tasks and providing an easier interface in C++. See [mod.io API Documentation](https://docs.mod.io) for details.
 
 # Going Further
 
