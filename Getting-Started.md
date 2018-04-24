@@ -1,4 +1,4 @@
-This page explains how to setup mod.io SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for MacOS.
+This page explains how to setup mod.io SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for MacOS. Also, you can take a look at our [Sample Projects](https://github.com/DBolical/modioSDK/tree/master/examples/sample-projects) showing the minimum setup required to start using mod.io on specific compilers.
 
 ![](https://static.mod.io/v1/images/home/sdk-setup-color.png)
 
