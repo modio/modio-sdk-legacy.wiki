@@ -56,6 +56,8 @@ int main()
 }
 ```
 
+Please refer to the [[mod.io documentation|Home]] and [Code Samples](https://github.com/DBolical/modioSDK/tree/master/examples/code-samples) in order to customize your integration.
+
 # Compliation Examples
 
 The following are complete Makefile examples that shows how to link and import mod.io SDK into your project.
