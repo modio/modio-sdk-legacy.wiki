@@ -2,7 +2,7 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 
 ![](https://static.mod.io/v1/images/home/sdk.png)
 
-The mod.io SDK provides all the functionality needed to access the mod.io backend. See the [[Getting Started]] guide to start integrating the SDK on your project.
+The mod.io SDK provides all the functionality needed to access the mod.io backend. See the [[Getting Started]] guide to start integrating the SDK on your project. Before diving into the SDK you should see if there is an existing plug in for your specific engine. The SDK simplifies the integration, working as an intermediary. This can also be achieved by using the API directly, for more information see the API documentation. 
 
 # Testing Environment
 
@@ -66,7 +66,7 @@ Mods can not be permanently deleted but they can be archived so its only seen by
 
 # Examples
 
-Each method in the documentation displays an example but  If you want a complete working example you could go to the [official examples list](https://github.com/DBolical/modioSDK/tree/master/examples/c%2B%2B).
+Each method in the documentation displays an example but  If you want a complete working example you could go to the [official examples list](https://github.com/DBolical/modioSDK/tree/master/examples/code-samples/c%2B%2B).
 
 # Errors and Logging
 
