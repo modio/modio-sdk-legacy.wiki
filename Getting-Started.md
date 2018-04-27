@@ -56,7 +56,7 @@ int main()
 }
 ```
 
-Please refer to the [[mod.io documentation|Home]] and [Code Samples](https://github.com/DBolical/modioSDK/tree/master/examples/code-samples) in order to customize your integration.
+Now that mod.io has been integrated into your project, please refer to the [[mod.io documentation|Home]] and [Code Samples](https://github.com/DBolical/modioSDK/tree/master/examples/code-samples) in order to customize your integration.
 
 # Compliation Examples
 
