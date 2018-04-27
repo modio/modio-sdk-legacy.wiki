@@ -1,4 +1,4 @@
-This page shows how to compile the mod.io SDK shared library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started Guide|Home]] instead.
+This page shows how to compile the mod.io SDK shared library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started|Getting Started]] instead.
 
 Mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/) and [Zlib](https://zlib.net/). VisualC++, MinGW, GCC and Clang are supported. In order to build it run the makefile compatible with your compiler.
 
