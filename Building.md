@@ -1,6 +1,6 @@
-This page shows how to compile the mod.io SDK shared library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started|Getting Started]] instead.
+This page shows how to compile the mod.io SDK shared library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started]] guide instead.
 
-Mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/) and [Zlib](https://zlib.net/). VisualC++, MinGW, GCC and Clang are supported. In order to build it run the makefile compatible with your compiler.
+Mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/) and [Zlib](https://zlib.net/). VisualC++, MinGW, GCC and Clang are supported. In order to build it use CMake combined with your compiler of choice.
 
 # Windows
 
@@ -20,14 +20,13 @@ We ship the Zlib and Curl binaries under the `lib/MSVC` directory but feel free 
     cmake -G"Nmake Makefiles" ..
     nmake
 
-This will generate the import library `modio.lib` and the dynamic library `modio.dll` under the src/ directory.
+This will generate the import library `modio.lib` and the dynamic library `modio.dll`.
 
 ## MinGW
 
 ### Setup
 
-* Download and install the [MinGW](http://www.mingw.org/) with MinGW32-Make support. Then add mingw32-make.exe to your environment path.
-* Install the [32 bits Microsoft Visual C++ Redistributable](http://www.microsoft.com/download/en/details.aspx?id=5555)
+Download and install the [MinGW](http://www.mingw.org/) with MinGW32-Make support. Then add the MinGW `bin/` directory to your environment path.
 
 We ship the Zlib and Curl binaries under the `lib/MinGW` directory but feel free to build them yourself by following [our guide](https://github.com/DBolical/modioSDK/tree/master/lib).
 
@@ -39,7 +38,7 @@ We ship the Zlib and Curl binaries under the `lib/MinGW` directory but feel free
     cmake -G"MinGW Makefiles" ..
     mingw32-make
 
-This will generate the import library `modio.a` and the dynamic library `modio.dll` under the src/ directory.
+This will generate the import library `libmodio.a` and the dynamic library `libmodio.dll`.
 
 # Linux
 
@@ -60,7 +59,7 @@ Install the following dependencies:
     cmake ..
     make
 
-This will generate the shared library `libmodio.so` library under the build/ directory.
+This will generate the shared library `libmodio.so` library.
 
 # OSX
 
@@ -75,4 +74,4 @@ Install the build essentials shipped with XCode.
     cmake ..
     make
 
-This will generate the shared library `libmodio.dylib` library under the build/ directory.
+This will generate the shared library `libmodio.dylib` library.
