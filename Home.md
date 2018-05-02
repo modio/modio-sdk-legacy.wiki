@@ -1,8 +1,8 @@
-Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [mod.io SDK](https://sdk.mod.io) in your game or modding tool.
+Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [mod.io SDK](https://sdk.mod.io) in your game or modding tool. 
 
 ![](https://static.mod.io/v1/images/home/sdk.png)
 
-The SDK simplifies the integration, working as an intermediary. However, this can also be achieved by using the API directly, for more information see the [API documentation](https://docs.mod.io/#getting-started). 
+The SDK simplifies the mod.io integration, working as an intermediary. However, this can also be achieved by using the API directly or by using engine specific plugins, for more information visit our [Getting Started guide](https://github.com/DBolical/modioSDK/wiki/Getting-Started).
 
 The mod.io SDK provides all the functionality needed to access the mod.io backend. See the [[Getting Started]] guide to start integrating the SDK on your project. Before diving into the SDK you should see if there is an [existing plugin](https://apps.mod.io/) for your specific engine. 
 
@@ -74,9 +74,6 @@ Each method in the documentation displays an example but  If you want a complete
 
 Every callback returns an HTTP [Response Code](Response-Codes) so you can check if there were any errors in your request, you could also review the log placed in `.modio/log` for details.
 
-# mod.io API
- 
-The SDK wraps the mod.io API endpoints. You may achieve the same functionalities by connecting to the API without using the SDK, however it makes the work easier by taking care of automatic tasks and providing an easier interface in C++. See [mod.io API Documentation](https://docs.mod.io) for details.
 
 # Going Further
 
