@@ -262,7 +262,7 @@ modioEditMod(NULL, mod.id, mod_editor, &onModEdited);
 # modioDeleteMod
 
 ```c++
-void MODIO_DLL modioDeleteMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, u32 mod_id));
+void MODIO_DLL modioDeleteMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response));
 ```
 
 Wrapped by: [[Mods#modiodeletemod]]
@@ -277,7 +277,7 @@ Deletes a mod profile.
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | mod_id   | `u32` | Mod's unique identifier. |
-| callback | `void (*callback)(void* object, ModioResponse response, u32 mod_id)` | Function called once the process finished. |
+| callback | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -285,12 +285,11 @@ Deletes a mod profile.
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod      | `u32` | Deleted mod id. |
 
 ## Example
 
 ```c++
-void onModDeleted(void* object, ModioResponse response, u32 mod_id)
+void onModDeleted(void* object, ModioResponse response)
 {
   if(response.code == 204)
   {
