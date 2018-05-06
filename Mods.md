@@ -206,7 +206,7 @@ modio_instance.editMod(requested_mod.id, mod_editor, [&](const modio::Response& 
 # deleteMod
 
 ```c++
-void Instance::deleteMod(u32 mod_id, const std::function<void(const modio::Response& response, u32 mod_id)>& callback)
+void Instance::deleteMod(u32 mod_id, const std::function<void(const modio::Response& response)>& callback)
 ```
 
 API endpoint used: [Delete Mod](https://docs.mod.io/#delete-mod)
@@ -218,19 +218,18 @@ Deletes a mod profile.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id   | `u32` | Mod's unique identifier. |
-| callback | `const std::function<void(const modio::Response& response, u32 mod_id)>&` | Function called once the process finished. |
+| callback | `const std::function<void(const modio::Response& response)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod      | `u32` | Deleted mod id. |
 
 ## Example
 
 ```c++
-modio_instance.deleteMod(requested_mod.id, [&](const modio::Response& response, u32 mod_id)
+modio_instance.deleteMod(requested_mod.id, [&](const modio::Response& response)
 {
   if(response.code == 204)
   {
