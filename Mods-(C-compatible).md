@@ -4,7 +4,7 @@
 void modioGetMods(void* object, ModioFilterCreator* filter, void (*callback)(void* object, ModioResponse response, ModioMod* mods, u32 mods_size));
 ```
 
-Wrapped by: [[Mods#modiogetmods]]
+Wrapped by: [[Mods#getmods]]
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
 
@@ -55,7 +55,7 @@ void modioGetUserMods(void* object, ModioFilterCreator filter, void (*callback)(
 
 ```
 
-Wrapped by: [[Mods#modiogetusermods]]
+Wrapped by: [[Mods#getusermods]]
 
 API endpoint used: [Get User Mods](https://docs.mod.io/#get-user-mods)
 
@@ -105,7 +105,7 @@ modioGetUserMods(NULL,filter, &onModsGet);
 void modioGetMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMod mods));
 ```
 
-Wrapped by: [[Mods#modiogetusermods]]
+Wrapped by: [[Mods#getusermods]]
 
 API endpoint used: [Get Mod](https://docs.mod.io/#get-mod)
 
@@ -150,7 +150,7 @@ modioGetMod(NULL, mod_id, &onModGet);
 void MODIO_DLL modioAddMod(void* object, ModioModCreator* mod_creator, void (*callback)(void* object, ModioResponse response, ModioMod* mod));
 ```
 
-Wrapped by: [[Mods#modioaddmod]]
+Wrapped by: [[Mods#addmod]]
 
 API endpoint used: [Add Mod](https://docs.mod.io/#add-mod)
 
@@ -209,7 +209,7 @@ modioAddMod(NULL, mod_creator, &onModAdded);
 void MODIO_DLL modioEditMod(void* object, u32 mod_id, ModioModEditor* mod_editor, void (*callback)(void* object, ModioResponse response, ModioMod* mod));
 ```
 
-Wrapped by: [[Mods#modioeditmod]]
+Wrapped by: [[Mods#editmod]]
 
 API endpoint used: [Edit Mod](https://docs.mod.io/#edit-mod)
 
@@ -265,7 +265,7 @@ modioEditMod(NULL, mod.id, mod_editor, &onModEdited);
 void MODIO_DLL modioDeleteMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Mods#modiodeletemod]]
+Wrapped by: [[Mods#deletemod]]
 
 API endpoint used: [Delete Mod](https://docs.mod.io/#delete-mod)
 
