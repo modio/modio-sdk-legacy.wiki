@@ -1,38 +1,3 @@
-# downloadImage
-
-```c++
-void Instance::downloadImage(const std::string& image_url, const std::string& path, const std::function<void(const modio::Response&)>& callback);
-```
-
-Downloads an image to a desired path given the image url.
-
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| image_url | `const std::string&` | Image url. |
-| path      | `const std::string&` | Path where the image will be downloaded. |
-| callback  | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
-
-## Callback parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-
-## Example
-
-```c++
-modio_instance.downloadImage(mod.logo.original, "mods_dir/original.png", [&](const modio::Response& response)
-{
-  if(response.code == 200)
-  {
-    //Image downloaded successfully
-  }
-});
-
-```
-
 # addModLogo
 
 ```c++
@@ -307,4 +272,39 @@ modio_instance.deleteModSketchfabLinks(mod_id, sketchfab_links, [&](const modio:
     //Images deleted successfully
   }
 });
+```
+
+# downloadImage
+
+```c++
+void Instance::downloadImage(const std::string& image_url, const std::string& path, const std::function<void(const modio::Response&)>& callback);
+```
+
+Downloads an image to a desired path given the image url.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| image_url | `const std::string&` | Image url. |
+| path      | `const std::string&` | Path where the image will be downloaded. |
+| callback  | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+modio_instance.downloadImage(mod.logo.original, "mods_dir/original.png", [&](const modio::Response& response)
+{
+  if(response.code == 200)
+  {
+    //Image downloaded successfully
+  }
+});
+
 ```
