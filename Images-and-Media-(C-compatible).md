@@ -47,7 +47,7 @@ modioDownloadImage(NULL, mod.logo.original, (char*)"mods_dir/full.png", &onImage
 void modioAddModLogo(void* object, u32 mod_id, char* logo_path, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Media and Images#modioaddmodlogo]]
+Wrapped by: [[Images and Media#modioaddmodlogo]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
@@ -91,7 +91,7 @@ modioAddModLogo(NULL, mod_id, (char*)"ModExample/logo.png", &onModLogoEdited);
 void modioAddModImages(void* object, u32 mod_id, char** image_paths_array, u32 image_paths_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Media and Images#modioaddmodimages]]
+Wrapped by: [[Images and Media#modioaddmodimages]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
