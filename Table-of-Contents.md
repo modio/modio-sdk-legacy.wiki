@@ -5,7 +5,7 @@
   * [[User Authentication]]: Login using our simple email authentication flow.
   * [[Mods]]: Browse, Download, create, update and delete mods.
   * [[Modfiles]]: Upload and edit modfiles.
-  * [[Images]]: Download images from mod.io.
+  * [[Images and Media]]: Upload, edit and download images and media in mod.io.
   * [[Tags]]: Manage mod's tags.
   * [[Events]]: Query and listen to game and mod events.
   * [[Me]]: Query games and mods related to the authenticated user.
@@ -63,7 +63,7 @@
     * [[User Authentication (C compatible)]]
     * [[Mods (C compatible)]]
     * [[Modfiles (C compatible)]]
-    * [[Images (C compatible)]]
+    * [[Images and Media (C compatible)]]
     * [[Subscriptions (C compatible)]]
     * [[Ratings (C compatible)]]
     * [[Tags (C compatible)]]
