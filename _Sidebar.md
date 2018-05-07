@@ -72,7 +72,6 @@
     * [[Mods (C compatible)]]
     * [[Images and Media (C compatible)]]
     * [[Modfiles (C compatible)]]
-    * [[Images (C compatible)]]
     * [[Subscriptions (C compatible)]]
     * [[Ratings (C compatible)]]
     * [[Tags (C compatible)]]
