@@ -7,6 +7,7 @@
   * [[Initialization]]
   * [[User Authentication]]
   * [[Mods]]
+  * [[Media]]
   * [[Modfiles]]
   * [[Images]]
   * [[Subscriptions]]
