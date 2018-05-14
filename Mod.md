@@ -1,4 +1,4 @@
-The ModioMod structure is returned by the [[Mods]] functions. They represent mods created by the mod.io users.
+The Mod structure is returned by the [[Mods]] functions. They represent mods created by the mod.io users.
 
 ```c++
 class Mod
