@@ -1,6 +1,6 @@
 This page shows how to compile the mod.io SDK shared library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started]] guide instead.
 
-Mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/) and [Zlib](https://zlib.net/). VisualC++, MinGW, GCC and Clang are supported. In order to build it use CMake combined with your compiler of choice.
+Mod.io SDK is built on the top of [Zlib](https://zlib.net/), [LibCurl](https://curl.haxx.se/libcurl/) and [JSON for Modern C++](https://github.com/nlohmann/json). VisualC++, MinGW, GCC and Clang are supported. In order to build it use CMake combined with your compiler of choice.
 
 [[https://github.com/DBolical/modioSDK/blob/master/lib/sdk-requirements-diagram.png|alt=sdk-requirements-diagram.png]]
 
