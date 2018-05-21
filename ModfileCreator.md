@@ -16,7 +16,7 @@ void ModfileCreator::setPath(const std::string& path)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| path | `const std::string& path` | Local modfile path. |
+| path | `const std::string& path` | Local mod directory path. |
 
 # setVersion
 
