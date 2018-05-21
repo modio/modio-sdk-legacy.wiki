@@ -32,7 +32,7 @@ modio_instance.getModfile(mod_id, modfile_id, [&](const modio::Response& respons
 {
   if(response.code == 200)
   {
-    //Modfile successfully added
+    //Modfile successfully retrieved
   }
 });
 ```
@@ -81,12 +81,12 @@ modio_instance.getModfiles(filter_creator, [&](const modio::Response& response, 
 # addModfile
 
 ```c++
-void Instance::addModfile(u32 mod_id, modio::ModfileCreator& modfile_creator, const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>& callback)
+void Instance::addModfile(u32 mod_id, modio::ModfileCreator& modfile_creator)
 ```
 
 API endpoint used: [Add Mod File](https://docs.mod.io/#add-mod-file)
 
-Uploads a file to a corresponding mod.
+Uploads a file to a corresponding mod. 
 
 ## Function parameters
 
@@ -96,14 +96,6 @@ Uploads a file to a corresponding mod.
 | modfile_creator | `modio::ModfileCreator&` | [[ModfileCreator]] object containing the data that will be added. |
 | callback        | `const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>&` | Function called once the process finished. |
 
-## Callback parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| response | `const modio::Response& response` | [[Response]] object that contains the mod.io response status. |
-| modfile  | `const modio::Modfile&` | Resulting [[Modfile]] object.  |
-
-
 ## Example:
 
 ```c++
@@ -112,13 +104,7 @@ modfile_creator.setModfilePath("ModExample/modfile/");
 modfile_creator.setModfileVersion("v1.1.0");
 modfile_creator.setModfileChangelog("This is a change log, this is a changelog , this is a changelog , this is a changelog , this is a changelog , this is a changelog, this is a changelog , this is a changelog , this is a changelog");
 
-modio_instance.addModfile(requested_mod.id, modfile_creator, [&](const modio::Response& response, const modio::Modfile& modfile)
-{
-  if(response.code == 201)
-  {
-    //Modfile successfully added
-  }
-});
+modio_instance.addModfile(requested_mod.id, modfile_creator);
 ```
 
 # editModfile
