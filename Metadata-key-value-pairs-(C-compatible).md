@@ -4,7 +4,7 @@
 void modioGetMetadataKVP(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMetadataKVP* metadata_kvp_array, u32 metadata_kvp_array_size));
 ```
 
-Wrapped by: [[Tags#modiogettags]]
+Wrapped by: [[Metadata-key-value-pairs#getmetadatakvp]]
 
 API endpoint used: [Get All Mod KVP Metadata](https://docs.mod.io/#get-all-mod-kvp-metadata)
 
@@ -41,4 +41,54 @@ void onGetMetadataKVP(void *object, ModioResponse response, ModioMetadataKVP *me
 [...]
 
 modioGetMetadataKVP(NULL, mod_id, &onGetMetadataKVP);
+```
+
+
+# modioAddMetadataKVP
+
+```c++
+void modioAddMetadataKVP(void* object, u32 mod_id, char** metadata_kvp_array, u32 metadata_kvp_array_size, void (*callback)(void* object, ModioResponse response));
+```
+
+Wrapped by: [[Metadata-key-value-pairs#addmetadatakvp]]
+
+API endpoint used: [Add Mod KVP Metadata](https://docs.mod.io/#add-mod-kvp-metadata)
+
+Adds the metadata key value pairs provided to the corresponding mod.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object                  | `void*` | Context paramter. |
+| mod_id                  | `u32` | Mod's unique identifier. |
+| metadata_kvp_array      | `char**` | Array containing the metadata key value pairs to be added. |
+| metadata_kvp_array_size | `u32` | Metadata key value pairs array size. |
+| callback                | `(*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context paramter. |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+void onAddMetadataKVP(void *object, ModioResponse response)
+{
+  if(response.code == 201)
+  {
+    //Metadata KVP added successfully
+  }
+}
+
+[...]
+
+char **metadata_kvp_array = (char **)malloc(1);
+metadata_kvp_array[0] = (char *)malloc(100);
+strcpy(metadata_kvp_array[0], "pistol-dmg:800\0");
+
+modioAddMetadataKVP(NULL, mod_id, (char **)metadata_kvp_array, 1, &onAddMetadataKVP);
 ```
