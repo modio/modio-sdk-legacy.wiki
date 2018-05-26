@@ -9,6 +9,7 @@
   * [[Mods]]
   * [[Images and Media]]
   * [[Modfiles]]
+  * [[Metadata key value pairs]]
   * [[Subscriptions]]
   * [[Ratings]]
   * [[Tags]]
