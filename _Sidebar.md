@@ -73,6 +73,7 @@
     * [[Mods (C compatible)]]
     * [[Images and Media (C compatible)]]
     * [[Modfiles (C compatible)]]
+    * [[Metadata key value pairs (C compatible)]]
     * [[Subscriptions (C compatible)]]
     * [[Ratings (C compatible)]]
     * [[Tags (C compatible)]]
