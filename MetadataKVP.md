@@ -1,4 +1,4 @@
-The MetadataKVP structure is handled by the [[ModioMetadataKVP]] functions. They represent metadata key value pairs associated with mods.
+The MetadataKVP structure is handled by the [[Metadata key value pairs]] functions. They represent metadata key value pairs associated with mods.
 
 ```c++
 class MetadataKVP
