@@ -18,6 +18,16 @@ void ModEditor::setLogoPath(u32 visible)
 | ---- | ---- | ----------- |
 | visible | `u32` | [[Mod visibility]] value. |
 
+# setMaturityOption
+
+```c++
+void ModEditor::setMaturityOption(u32 maturity_option)
+```
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| maturity_option | `u32` | [[Maturity option]] value. |
+
 # setStatus
 
 ```c++
