@@ -68,7 +68,7 @@ Sets the mod creators' maturity_option.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| maturity_option | `u32` | Mod's maturity option. |
+| maturity_option | `u32` | Mod's [[Maturity option]]. |
 
 ## modioSetModCreatorLogoPath
 
