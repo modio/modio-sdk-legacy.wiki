@@ -16,20 +16,6 @@ struct ModioModCreator
 };
 ```
 
-# Struct attributes
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| logo_path | `char*` | Logo local path |
-| name | `char*` | Name of the mod |
-| homepage | `char*` | Mod homepage URL |
-| summary | `char*` | Brief summary of the mod |
-| description | `char*` | Description of the mod |
-| metadata_blob | `char*` | Metadata for the mod |
-| name_id | `char*` | Unique SEO-friendly mod uri |
-| modfile | `char*` | Modfile unique identifier |
-| tag | `ModioListNode*` | Add a tag to the mod |
-
 # Functions
 
 ## modioInitModCreator
@@ -55,7 +41,7 @@ Sets the mod creator's visibility.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| visible | `u32` | Mod's visibility |
+| visible     | `u32` | Mod's visibility |
 
 ## modioSetModCreatorMaturityOption
 
@@ -67,7 +53,7 @@ Sets the mod creators' maturity_option.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| mod_creator     | `ModioModCreator*` | [[ModioModCreator]] object to customize |
 | maturity_option | `u32` | Mod's [[Maturity option]]. |
 
 ## modioSetModCreatorLogoPath
@@ -81,7 +67,7 @@ Sets the logo local path for the mod creator.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| logo_path | `char*` | Logo local path |
+| logo_path   | `char*` | Logo local path |
 
 ## modioSetModCreatorName
 
@@ -94,7 +80,7 @@ Sets the mod creator's name.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| name | `char*` | Name of the mod |
+| name        | `char*` | Name of the mod |
 
 ## modioSetModCreatorNameid
 
@@ -107,7 +93,7 @@ Sets the mod creator's name id.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| name_id | `char*` | Unique SEO-friendly mod uri |
+| name_id     | `char*` | Unique SEO-friendly mod uri |
 
 ## modioSetModCreatorSummary
 
@@ -120,7 +106,7 @@ Sets the mod creator's summary.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| summary | `char*` | Brief summary of the mod |
+| summary     | `char*` | Brief summary of the mod |
 
 ## modioSetModCreatorDescription
 
@@ -146,7 +132,7 @@ Sets the mod creator's homepage url.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| homepage | `char*` | Mod homepage URL |
+| homepage    | `char*` | Mod homepage URL |
 
 ## modioSetModCreatorMetadataBlob
 
@@ -158,7 +144,7 @@ Sets the mod creator's metadata blob.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| mod_creator   | `ModioModCreator*` | [[ModioModCreator]] object to customize |
 | metadata_blob | `char*` | Metadata for the mod |
 
 ## modioAddModCreatorTag
@@ -172,7 +158,7 @@ Adds a tag to the mod creator.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| tag | `char*` | Add a tag to the mod |
+| tag         | `char*` | Add a tag to the mod |
 
 ## modioFreeModCreator
 
