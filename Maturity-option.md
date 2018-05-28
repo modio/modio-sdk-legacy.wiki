@@ -1,5 +1,3 @@
-## Maturity option
-
 | Name | Value | Description |
 | ---- | ---- | ----------- |
 | MODIO_MATURITY_NONE     | 0 | The corresponing mod does not contain maturity content. |
