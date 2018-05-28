@@ -1,4 +1,4 @@
-## Maturity options
+## Maturity option
 
 | Name | Value | Description |
 | ---- | ---- | ----------- |
