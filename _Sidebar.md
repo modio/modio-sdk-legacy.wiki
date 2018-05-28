@@ -56,6 +56,7 @@
   * [[Mod visibility]]
   * [[Status]]
   * [[Mod states]]
+  * [[Maturity options]]
   * [[Debug level]]
   * [[Environment]]
   * [[Event type]]
