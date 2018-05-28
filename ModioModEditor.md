@@ -3,30 +3,18 @@ Object needed to create and update [[Mods (C compatible)]]. Instead of editing t
 ```c++
 struct ModioModEditor
 {
+  char* visible;
+  char* status;
+  char* maturity_option;
   char* name;
-  char* homepage;
+  char* name_id;
   char* summary;
   char* description;
-  char* metadata_blob;
-  char* name_id;
+  char* homepage_url;
   char* modfile;
-  ModioListNode* tags;
+  char* metadata_blob;
 };
 ```
-
-# Struct attributes
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| logo_path | `char*` | Logo local path |
-| name | `char*` | Name of the mod |
-| homepage | `char*` | Mod homepage URL |
-| summary | `char*` | Brief summary of the mod |
-| description | `char*` | Description of the mod |
-| metadata_blob | `char*` | Metadata for the mod |
-| name_id | `char*` | Unique SEO-friendly mod uri |
-| modfile | `char*` | Modfile unique identifier |
-| tag | `ModioListNode*` | Add a tag to the mod |
 
 # Functions
 
@@ -35,6 +23,8 @@ struct ModioModEditor
 ```c++
 void modioInitModEditor(ModioModEditor* mod_editor)
 ```
+
+Initializes the ModioModEditor object. Call this before any other mod editor function.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -46,10 +36,25 @@ void modioInitModEditor(ModioModEditor* mod_editor)
 void modioSetModEditorVisible(ModioModCreator* mod_creator, u32 visible)
 ```
 
+Sets the mod editor's visibility.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| visible | `u32` | Mod's visibility |
+| visible     | `u32` | Mod's visibility |
+
+## modioSetModEditorMaturityOption
+
+```c++
+void modioSetModEditorMaturityOption(ModioModCreator* mod_creator, u32 maturity_option)
+```
+
+Set's the mod editor's maturity option.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_creator     | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| maturity_option | `u32` | Mod's [[Maturity option]]. |
 
 ## modioSetModEditorStatus
 
@@ -57,10 +62,12 @@ void modioSetModEditorVisible(ModioModCreator* mod_creator, u32 visible)
 void modioSetModEditorStatus(ModioModCreator* mod_creator, u32 visible)
 ```
 
+Set's the mod editor status.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| visible | `u32` | Mod's visibility |
+| status      | `u32` | Mod's status |
 
 ## modioSetModEditorName
 
@@ -68,10 +75,12 @@ void modioSetModEditorStatus(ModioModCreator* mod_creator, u32 visible)
 void modioSetModEditorName(ModioModEditor* mod_editor, char* name)
 ```
 
+Set's the mod editor's name.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_editor | `ModioModEditor*` | [[ModioModEditor]] object to customize |
-| name | `char*` | Name of the mod |
+| name       | `char*` | Mod's name |
 
 ## modioSetModEditorNameid
 
@@ -79,10 +88,12 @@ void modioSetModEditorName(ModioModEditor* mod_editor, char* name)
 void modioSetModEditorNameid(ModioModEditor* mod_editor, char* name_id)
 ```
 
+Sets the mod editor's name id.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_editor | `ModioModEditor*` | [[ModioModEditor]] object to customize |
-| name_id | `char*` | Unique SEO-friendly mod uri |
+| name_id    | `char*` | Unique SEO-friendly mod uri. |
 
 ## modioSetModEditorSummary
 
@@ -90,16 +101,20 @@ void modioSetModEditorNameid(ModioModEditor* mod_editor, char* name_id)
 void modioSetModEditorSummary(ModioModEditor* mod_editor, char* summary)
 ```
 
+Set's the mod editor's summary.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_editor | `ModioModEditor*` | [[ModioModEditor]] object to customize |
-| summary | `char*` | Brief summary of the mod |
+| summary | `char*` | Brief summary of the mod. |
 
 ## modioSetModEditorDescription
 
 ```c++
 void modioSetModEditorDescription(ModioModEditor* mod_editor, char* description)
 ```
+
+Set's the mod editor's description.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -112,6 +127,8 @@ void modioSetModEditorDescription(ModioModEditor* mod_editor, char* description)
 void modioSetModEditorHomepage(ModioModEditor* mod_editor, char* homepage)
 ```
 
+Sets the mod editor's homepage URL.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_editor | `ModioModEditor*` | [[ModioModEditor]] object to customize |
@@ -123,10 +140,12 @@ void modioSetModEditorHomepage(ModioModEditor* mod_editor, char* homepage)
 void modioSetModEditorModfile(ModioModCreator* mod_creator, u32 modfile)
 ```
 
+Sets the mod editor's modfile id.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
-| modfile | `u32` | Modfile unique identifier |
+| modfile     | `u32` | Modfile unique identifier |
 
 ## modioSetModEditorMetadataBlob
 
@@ -134,9 +153,11 @@ void modioSetModEditorModfile(ModioModCreator* mod_creator, u32 modfile)
 void modioSetModEditorMetadataBlob(ModioModEditor* mod_editor, char* metadata_blob)
 ```
 
+Sets the mod editor's metadata blob.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_editor | `ModioModEditor*` | [[ModioModEditor]] object to customize |
+| mod_editor    | `ModioModEditor*` | [[ModioModEditor]] object to customize |
 | metadata_blob | `char*` | Metadata for the mod |
 
 ## modioFreeModEditor
@@ -144,6 +165,8 @@ void modioSetModEditorMetadataBlob(ModioModEditor* mod_editor, char* metadata_bl
 ```c++
 void modioFreeModEditor(ModioModEditor* mod_editor)
 ```
+
+Frees the mod editor object memory. Use this after calling the edit mod function. Note: You don't have to wait for the callback to use this function.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
