@@ -1,4 +1,4 @@
-Object needed to create and update [[Mods (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the ModioModEditor [functions](#functions).
+Object needed to update [[Mods (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the ModioModEditor [functions](#functions).
 
 ```c++
 struct ModioModEditor
