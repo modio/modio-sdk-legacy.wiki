@@ -1,16 +1,17 @@
-Object needed to create and update [[Mods (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the ModioModCreator [functions](#functions).
+Object needed to create [[Mods (C compatible)]]. Instead of editing the struct directly, we recommend you customize it using the ModioModCreator [functions](#functions).
 
 ```c++
 struct ModioModCreator
 {
+  char* visible;
+  char* maturity_option;
   char* logo;
   char* name;
-  char* homepage;
+  char* name_id;
   char* summary;
   char* description;
+  char* homepage_url;
   char* metadata_blob;
-  char* name_id;
-  char* modfile;
   ModioListNode* tags;
 };
 ```
@@ -37,6 +38,8 @@ struct ModioModCreator
 void modioInitModCreator(ModioModCreator* mod_creator)
 ```
 
+Initializes the mod creator object. Call this before any other ModioModCreator function.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
@@ -47,16 +50,33 @@ void modioInitModCreator(ModioModCreator* mod_creator)
 void modioSetModCreatorVisible(ModioModCreator* mod_creator, bool visible)
 ```
 
+Sets the mod creator's visibility.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
 | visible | `u32` | Mod's visibility |
+
+## modioSetModCreatorMaturityOption
+
+```c++
+void modioSetModCreatorMaturityOption(ModioModCreator* mod_creator, u32 maturity_option)
+```
+
+Sets the mod creators' maturity_option.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
+| maturity_option | `u32` | Mod's maturity option. |
 
 ## modioSetModCreatorLogoPath
 
 ```c++
 void modioSetModCreatorLogoPath(ModioModCreator* mod_creator, char* logo_path)
 ```
+
+Sets the logo local path for the mod creator.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -69,6 +89,8 @@ void modioSetModCreatorLogoPath(ModioModCreator* mod_creator, char* logo_path)
 void modioSetModCreatorName(ModioModCreator* mod_creator, char* name)
 ```
 
+Sets the mod creator's name.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
@@ -79,6 +101,8 @@ void modioSetModCreatorName(ModioModCreator* mod_creator, char* name)
 ```c++
 void modioSetModCreatorNameid(ModioModCreator* mod_creator, char* name_id)
 ```
+
+Sets the mod creator's name id.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -91,6 +115,8 @@ void modioSetModCreatorNameid(ModioModCreator* mod_creator, char* name_id)
 void modioSetModCreatorSummary(ModioModCreator* mod_creator, char* summary)
 ```
 
+Sets the mod creator's summary.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
@@ -101,6 +127,8 @@ void modioSetModCreatorSummary(ModioModCreator* mod_creator, char* summary)
 ```c++
 void modioSetModCreatorDescription(ModioModCreator* mod_creator, char* description)
 ```
+
+Sets the mod creator's description.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -113,6 +141,8 @@ void modioSetModCreatorDescription(ModioModCreator* mod_creator, char* descripti
 void modioSetModCreatorHomepage(ModioModCreator* mod_creator, char* homepage)
 ```
 
+Sets the mod creator's homepage url.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
@@ -123,6 +153,8 @@ void modioSetModCreatorHomepage(ModioModCreator* mod_creator, char* homepage)
 ```c++
 void modioSetModCreatorMetadataBlob(ModioModCreator* mod_creator, char* metadata_blob)
 ```
+
+Sets the mod creator's metadata blob.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -135,6 +167,8 @@ void modioSetModCreatorMetadataBlob(ModioModCreator* mod_creator, char* metadata
 void modioAddModCreatorTag(ModioModCreator* mod_creator, char* tag)
 ```
 
+Adds a tag to the mod creator.
+
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModioModCreator*` | [[ModioModCreator]] object to customize |
@@ -145,6 +179,8 @@ void modioAddModCreatorTag(ModioModCreator* mod_creator, char* tag)
 ```c++
 void modioFreeModCreator(ModioModCreator* mod_creator)
 ```
+
+Frees the mod creator object memory. Use this after calling the edit mod function. Note: You don't have to wait for the callback to use this function.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
