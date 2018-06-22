@@ -1,11 +1,11 @@
-# modioSubscribeMod
+# modioSubscribeToMod
 
 ```c++
-void modioSubscribeMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMod mod));
+void modioSubscribeToMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMod mod));
 
 ```
 
-Wrapped by: [[Subscriptions#subscribemod]]
+Wrapped by: [[Subscriptions#subscribetomod]]
 
 API endpoint used: [Subscribe to Mod](https://docs.mod.io/#subscribe-to-mod)
 
@@ -30,7 +30,7 @@ Subscribe the authenticated user to a corresponding mod.
 ## Example
 
 ```c++
-void onModSubscribed(void* object, ModioResponse response, ModioMod mod)
+void onSubscribeToMod(void* object, ModioResponse response, ModioMod mod)
 {
   if(response.code == 201)
   {
@@ -40,18 +40,18 @@ void onModSubscribed(void* object, ModioResponse response, ModioMod mod)
 
 [...]
 
-modioSubscribeMod(NULL, mod_id, &onModSubscribed);
+modioSubscribeToMod(NULL, mod_id, &onSubscribeToMod);
 ```
 
-# modioUnsubscribeMod
+# modioUnsubscribeFromMod
 
 ```c++
-void modioUnsubscribeMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response));
+void modioUnsubscribeFromMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Subscriptions#subscribemod]]
+Wrapped by: [[Subscriptions#unsubscribefrommod]]
 
-API endpoint used: [Subscribe from Mod](https://docs.mod.io/#unsubscribe-to-mod)
+API endpoint used: [Subscribe from Mod](https://docs.mod.io/#unsubscribe-from-mod)
 
 Unsubscribe the authenticated user from the corresponding mod.
 
@@ -73,7 +73,7 @@ Unsubscribe the authenticated user from the corresponding mod.
 ## Example
 
 ```c++
-void onModUnsubscribed(void* object, ModioResponse response)
+void onUsubscribeFromMod(void* object, ModioResponse response)
 {
   if(response.code == 204)
   {
@@ -83,5 +83,5 @@ void onModUnsubscribed(void* object, ModioResponse response)
 
 [...]
 
-modioUnsubscribeMod(NULL, mod_id, &onModUnsubscribed);
+modioUnsubscribeFromMod(NULL, mod_id, &onUsubscribeFromMod);
 ```
