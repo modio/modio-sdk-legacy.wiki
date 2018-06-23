@@ -188,16 +188,16 @@ void onModAdded(void* object, ModioResponse response, ModioMod mod)
 
 ModioModCreator mod_creator;
 modioInitModCreator(&mod_creator);
-modioSetLogoPath(&mod_creator, (char*)"ModExample/logo.png");
-modioSetName(&mod_creator, (char*)"Example Mod Test");
-modioSetHomepage(&mod_creator, (char*)"http://www.webpage.com");
-modioSetSummary(&mod_creator, (char*)"Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples.");
+modioSetModCreatorLogoPath(&mod_creator, (char*)"ModExample/logo.png");
+modioSetModCreatorName(&mod_creator, (char*)"Example Mod Test");
+modioSetModCreatorHomepage(&mod_creator, (char*)"http://www.webpage.com");
+modioSetModCreatorSummary(&mod_creator, (char*)"Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples. Mod added via the SDK examples.");
 modioAddTag(&mod_creator, (char*)"Easy");
 modioAddTag(&mod_creator, (char*)"Medium");
-modioSetPrice(&mod_creator, 1.99);
-modioSetStock(&mod_creator, 25);
-modioSetDescription(&mod_creator, (char*)"This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
-modioSetMetadata(&mod_creator, (char*)"Optional metadata");
+modioSetModCreatorPrice(&mod_creator, 1.99);
+modioSetModCreatorStock(&mod_creator, 25);
+modioSetModCreatorDescription(&mod_creator, (char*)"This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
+modioSetModCreatorMetadata(&mod_creator, (char*)"Optional metadata");
 
 modioAddMod(NULL, mod_creator, &onModAdded);
 
@@ -247,14 +247,14 @@ void onModEdited(void* object, ModioResponse response, ModioMod mod)
 
 ModioModEditor mod_editor;
 modioInitModEditor(&mod_editor);
-modioSetLogoPath(&mod_editor, (char*)"ModExample/logo.png");
-modioSetName(&mod_editor, (char*)"Update Example");
-modioSetHomepage(&mod_editor, (char*)"http://www.updated.com");
-modioSetSummary(&mod_editor, (char*)"Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples.");
+modioSetModEditorLogoPath(&mod_editor, (char*)"ModExample/logo.png");
+modioSetModEditorName(&mod_editor, (char*)"Update Example");
+modioSetModEditorHomepage(&mod_editor, (char*)"http://www.updated.com");
+modioSetModEditorSummary(&mod_editor, (char*)"Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples.");
 modioAddTag(&mod_editor, (char*)"Easy");
-modioSetPrice(&mod_editor, 2.99);
-modioSetDescription(&mod_editor, (char*)"This mod description was updated via the SDK examples. This mod description was updated via the SDK examples.");
-modioSetMetadata(&mod_editor, (char*)"Optional updated metadata");
+modioSetModEditorPrice(&mod_editor, 2.99);
+modioSetModEditorDescription(&mod_editor, (char*)"This mod description was updated via the SDK examples. This mod description was updated via the SDK examples.");
+modioSetModEditorMetadata(&mod_editor, (char*)"Optional updated metadata");
 
 modioEditMod(NULL, mod.id, mod_editor, &onModEdited);
 ```
