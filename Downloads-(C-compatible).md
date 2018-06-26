@@ -159,8 +159,6 @@ void modioGetModDownloadQueue(ModioQueuedModDownload* download_queue);
 
 C++ wrapper: [[Downloads#getmoddownloadqueue]]
 
-Registers a function to be called every time a mod is installed.
-
 Returns an array of [[ModioQueuedModDownload]] objects which represents the mods that are currently queued to be installed.
 
 ## Function parameters
