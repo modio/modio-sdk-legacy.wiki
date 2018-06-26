@@ -1,10 +1,10 @@
-# modioSetDownloadListener
+# modioSetUploadListener
 
 ```c++
 void modioSetUploadListener(void (*callback)(u32 response_code, u32 mod_id)); 
 ```
 
-C++ wrapper: [[Downloads#setuploadlistener]]
+C++ wrapper: [[Uploads#setuploadlistener]]
 
 Registers a function to be called every time a modfile upload finishes.
 
@@ -59,7 +59,7 @@ u32 queue_size = modioGetModUploadQueueCount();
 void modioGetModfileUploadQueue(ModioQueuedModfileUpload* upload_queue);
 ```
 
-C++ wrapper: [[Downloads#getmoduploadqueue]]
+C++ wrapper: [[Uploads#getmoduploadqueue]]
 
 Returns an array of [[ModioQueuedModfileUpload]] objects which represents the mods that are currently queued to be uploaded.
 
