@@ -23,7 +23,7 @@ Registers a function to be called every time a modfile upload finishes.
 
 ```c++
 modio_instance.setUploadListener([&](u32 response_code, u32 mod_id) {
-  if (response_code == 200)
+  if (response_code == 201)
   {
     //Mod successfully uploaded
   }
