@@ -135,20 +135,20 @@ void onModInstalled(u32 response_code, u32 mod_id)
 modioSetDownloadListener(&onModInstalled);
 ```
 
-# modioGetModDownloadQueueSize
+# modioGetModDownloadQueueCount
 
 ```c++
-u32 modioGetModDownloadQueueSize();
+u32 modioGetModDownloadQueueCount();
 ```
 
-C++ wrapper: [[Downloads#getmoddownloadqueuesize]]
+C++ wrapper: n/a
 
 Returns the size of the download queue.
 
 ## Examples
 
 ```c++
-u32 queue_size = modioGetModDownloadQueueSize();
+u32 queue_size = modioGetModDownloadQueueCount();
 ```
 
 # modioGetModDownloadQueue
@@ -172,7 +172,7 @@ Returns an array of [[ModioQueuedModDownload]] objects which represents the mods
 ## Examples
 
 ```c++
-u32 queue_size = modioGetModDownloadQueueSize();
+u32 queue_size = modioGetModDownloadQueueCount();
 ModioQueuedModDownload *download_queue = malloc(queue_size * sizeof(*download_queue));
 modioGetModDownloadQueue(download_queue);
 
@@ -181,10 +181,10 @@ modioGetModDownloadQueue(download_queue);
 free(download_queue);
 ```
 
-# modioGetInstalledModsSize
+# modioGetInstalledModsCount
 
 ```c++
-u32 modioGetInstalledModsSize();
+u32 modioGetInstalledModsCount();
 ```
 
 C++ wrapper: [[Downloads#getinstalledmodssize]]
@@ -194,7 +194,7 @@ Returns the amounts of mods installed locally.
 ## Examples
 
 ```c++
-u32 installed_mods_size = modioGetInstalledModsSize();
+u32 installed_mods_size = modioGetInstalledModsCount();
 ```
 
 # modioGetInstalledMods
@@ -216,7 +216,7 @@ Returns an array of [[ModioInstalledMod]] objects which represents the mods that
 ## Examples
 
 ```c++
-u32 installed_mods_size = modioGetInstalledModsSize();
+u32 installed_mods_size = modioGetInstalledModsCount();
 ModioInstalledMod* installed_mods = malloc(installed_mods_size * sizeof(*installed_mods));
 modioGetInstalledMods(installed_mods);
 
