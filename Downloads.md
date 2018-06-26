@@ -129,12 +129,7 @@ Returns a `std::list` of [[QueuedModDownload]] objects which represents the mods
 ## Examples
 
 ```c++
-modio_instance.setDownloadListener([&](u32 response_code, u32 mod_id) {
-  if (response_code == 200)
-  {
-    //Mod successfully installed
-  }
-});
+std::list<modio::QueuedModDownload *> mod_download_queue = modio_instance.getModDownloadQueue();
 ```
 
 # getInstalledMods
