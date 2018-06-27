@@ -15,7 +15,7 @@ public:
   std::string version;
   std::string virustotal_hash;
   std::string changelog;
-  std::string download_url;
+  modio::Download download;
   modio::Filehash filehash;
 };
 ```
@@ -26,16 +26,16 @@ C compatible base object: [[ModioModfile]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id | `u32` | Unique modfile identifier |
-| mod_id | `u32` | Unique mod identifier |
-| virus_status | `u32` | The status of the virus scan for the file |
-| virus_positive | `long` | Has the file been positively flagged as a virus? |
-| date_added | `long` | Unix timestamp of file upload time |
-| date_scanned | `long` | Unix timestamp of file virus scan |
-| filesize | `long` | Size of the file in bytes |
-| filename | `std::string` | Name of the file including file extension |
-| version | `std::string` | The release version this file represents |
+| id              | `u32` | Unique modfile identifier |
+| mod_id          | `u32` | Unique mod identifier |
+| virus_status    | `u32` | The status of the virus scan for the file |
+| virus_positive  | `long` | Has the file been positively flagged as a virus? |
+| date_added      | `long` | Unix timestamp of file upload time |
+| date_scanned    | `long` | Unix timestamp of file virus scan |
+| filesize        | `long` | Size of the file in bytes |
+| filename        | `std::string` | Name of the file including file extension |
+| version         | `std::string` | The release version this file represents |
 | virustotal_hash | `std::string` | VirusTotal proprietary hash |
-| changelog | `std::string` | List of all changes in this file release |
-| download_url | `std::string` | Link to download the file from the mod.io CDN |
-| filehash | `modio::Filehash` | [[Filehash]] object |
+| changelog       | `std::string` | List of all changes in this file release |
+| download        | `modio::Download` | [[Download]] object |
+| filehash        | `modio::Filehash` | [[Filehash]] object |
