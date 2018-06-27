@@ -47,7 +47,7 @@ C compatible base object: [[ModioMod]]
 | description    | `std::string` | Description of the mod |
 | metadata_blob  | `std::string` | Metadata for the mod |
 | profile_url    | `std::string` | Official website url for the mod |
-| logo           | `modio::Image` | [[Image]] object containing logo data |
+| logo           | `modio::Logo` | [[Logo]] object containing logo data |
 | submitted_by   | `modio::User` | [[User]] object containing user data |
 | modfile        | `modio::Modfile` | [[Modfile]] object containing file data |
 | media          | `modio::Media` | [[Media]] object containing media data |
