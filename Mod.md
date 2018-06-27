@@ -11,7 +11,7 @@ public:
   long date_added;
   long date_updated;
   long date_live;
-  std::string homepage;
+  std::string homepage_url;
   std::string name;
   std::string name_id;
   std::string summary;
@@ -40,7 +40,7 @@ C compatible base object: [[ModioMod]]
 | date_added     | `long` | Unix timestamp of date registered |
 | date_updated   | `long` | Unix timestamp of date last updated |
 | date_live      | `long` | Unix timestamp of date when set live |
-| homepage       | `std::string` | Mod homepage URL |
+| homepage_url   | `std::string` | Mod homepage URL |
 | name           | `std::string` | Name of the mod |
 | nameid         | `std::string` | Unique SEO-friendly mod uri |
 | summary        | `std::string` | Brief summary of the mod |
