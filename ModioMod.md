@@ -10,7 +10,7 @@ struct ModioMod
   long date_added;
   long date_updated;
   long date_live;
-  char* homepage;
+  char* homepage_url;
   char* name;
   char* name_id;
   char* summary;
@@ -41,7 +41,7 @@ C++ Wrapper: [[Mod]]
 | date_updated    | `long` | Unix timestamp of date last updated |
 | date_live       | `long` | Unix timestamp of date when set live |
 | dateup          | `u32` | Unix timestamp of date last updated |
-| homepage        | `char*` | Mod homepage URL |
+| homepage_url    | `char*` | Mod homepage URL |
 | name            | `char*` | Name of the mod |
 | nameid          | `char*` | Unique SEO-friendly mod uri |
 | summary         | `char*` | Brief summary of the mod |
