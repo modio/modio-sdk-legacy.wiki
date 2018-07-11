@@ -1,7 +1,8 @@
 # modio::Instance
 
 ```c++
-Instance(u32 environment, u32 id, const std::string& guid);
+Instance::Instance(u32 environment, u32 game_id, const std::string& api_key)
+Instance::Instance(u32 environment, u32 game_id, const std::string& api_key, const std::string& root_path)
 ```
 
 | Name | Type | Description |
@@ -9,6 +10,7 @@ Instance(u32 environment, u32 id, const std::string& guid);
 | environment | `u32` | Server [[Environment]]. |
 | game_id     | `u32` | Your game unique identifier. |
 | api_key     | const std::string& | Your game unique API key, grab this from the [mod.io](https://mod.io/apikey) website. |
+| root_path   | const std::string& | Optional parameter: You can change the root path where the `.modio` directory will reside. It `./modio` directory contains the installed mods as well as all the files the mod.io needs. The root path will be the working directory if not explicitly defined. |
 
 Initializes mod.io SDK on your project to access API functionality. This will setup a `.modio/` directory as mod.io working directory in your project's path.
 
@@ -21,7 +23,7 @@ modio::Instance modio_instance(MODIO_ENVIRONMENT_TEST, 7, "e91c01b8882f4affeddd5
 # process
 
 ```c++
-Instance::process();
+void Instance::process();
 ```
 
 Processes callbacks and downloads. You should call this regularly, we recommend to call it every render frame.
