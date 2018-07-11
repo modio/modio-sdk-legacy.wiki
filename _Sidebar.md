@@ -4,7 +4,7 @@
 * [[Table of Contents]]
 * [[Getting Started]]
 * SDK Methods
-  * [[Initialization]]
+  * [[Initialization and process]]
   * [[User Authentication]]
   * [[Mods]]
   * [[Images and Media]]
