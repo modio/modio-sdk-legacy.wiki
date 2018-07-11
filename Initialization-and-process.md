@@ -18,7 +18,7 @@ Initializes mod.io SDK on your project to access API functionality. This will se
 modio::Instance modio_instance(MODIO_ENVIRONMENT_TEST, 7, "e91c01b8882f4affeddd56c96111977b");
 ```
 
-# modio::process
+# process
 
 ```c++
 Instance::process();
