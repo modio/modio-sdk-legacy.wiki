@@ -10,7 +10,7 @@ Instance::Instance(u32 environment, u32 game_id, const std::string& api_key, con
 | environment | `u32` | Server [[Environment]]. |
 | game_id     | `u32` | Your game unique identifier. |
 | api_key     | const std::string& | Your game unique API key, grab this from the [mod.io](https://mod.io/apikey) website. |
-| root_path   | const std::string& | Optional parameter: You can change the root path where the `.modio` directory will reside. It `./modio` directory contains the installed mods as well as all the files the mod.io needs. The root path will be the working directory if not explicitly defined. |
+| root_path   | const std::string& | Optional parameter: You can change the root path where the `.modio` directory will reside. The `./modio` directory contains the installed mods as well as all the files the mod.io handles behind the scene. The root path will be the working directory if not explicitly defined. |
 
 Initializes mod.io SDK on your project to access API functionality. This will setup a `.modio/` directory as mod.io working directory in your project's path.
 
