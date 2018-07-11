@@ -13,6 +13,8 @@ Download the latest version of the SDK from [the github releases page](https://g
 Link the provided import library `libmodio.lib` and place all the libmodio.dll next to your executable.
 The import library is located at `lib/visualc++/` and the DLL at `bin/visualc++/`.
 
+**Note:** You will need to install the [Visual C++ Redistributable for Visual Studio](https://www.microsoft.com/en-US/download/details.aspx?id=48145) in order to use the mod.io Visual C++ libraries.
+
 ## Windows MinGW
 
 Link the provided import library `libmodio.a` and place all the libmodio.dll files next to your executable.
