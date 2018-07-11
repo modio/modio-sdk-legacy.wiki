@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Getting Started]]: Setup mod.io SDK into your game or modding tool.
 * **SDK Methods:**
-  * [[Initialization]]: Initialize the SDK before accessing the functionality.
+  * [[Initialization and process]]: Initialize the SDK before accessing the functionality.
   * [[User Authentication]]: Login using our simple email authentication flow.
   * [[Mods]]: Browse, Download, create, update and delete mods.
   * [[Modfiles]]: Upload and edit modfiles.
