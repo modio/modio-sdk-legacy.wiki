@@ -1,8 +1,8 @@
 # modio::Instance
 
 ```c++
-Instance::Instance(u32 environment, u32 game_id, const std::string& api_key)
-Instance::Instance(u32 environment, u32 game_id, const std::string& api_key, const std::string& root_path)
+Instance::Instance(u32 environment, u32 game_id, const std::string& api_key);
+Instance::Instance(u32 environment, u32 game_id, const std::string& api_key, const std::string& root_path);
 ```
 
 | Name | Type | Description |
