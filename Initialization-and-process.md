@@ -28,10 +28,10 @@ void Instance::process();
 
 This function handles transfers and callbacks in an non-blocking way. You should call this regularly, we recommend doing it every render frame.
 Additionally does the following work behinds the scenes:
-* Reinstalls modfiles if updated regardless if the user is logged in.
-* Redownloads installed mods cache regardless if the user is logged in. Mod cache information is accessible through the [getIntalledMods](Downloads#getinstalledmods) function.
 * Installs mods when the logged user subscribed.
 * Uninstalls mods when the logged user unsubscribed.
+* Reinstalls modfiles if updated regardless if the user is logged in.
+* Redownloads installed mods cache regardless if the user is logged in. Mod cache information is accessible through the [getIntalledMods](Downloads#getinstalledmods) function.
 
 This functionality is achieved by polling the [API events](https://docs.mod.io/#events) endpoints. Polling occur every 15s by default so it should take about that amount of time to reflect the changes.
 
