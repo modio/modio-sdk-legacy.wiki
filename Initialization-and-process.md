@@ -26,9 +26,9 @@ modio::Instance modio_instance(MODIO_ENVIRONMENT_TEST, 7, "e91c01b8882f4affeddd5
 void Instance::process();
 ```
 
-Processes callbacks and downloads. You should call this regularly, we recommend to call it every render frame.
+This function handles transfers and callbacks in an non-blocking way. You should call this regularly, we recommend doing it every render frame.
 Additionally does the following work behinds the scenes:
-* Reinstalls modfiles if updated regardless if the user is logged in
+* Reinstalls modfiles if updated regardless if the user is logged in.
 * Redownloads installed mods cache regardless if the user is logged in. Mod cache information is accessible through the [getIntalledMods](Downloads#getinstalledmods) function.
 * Installs mods when the logged user subscribed.
 * Uninstalls mods when the logged user unsubscribed.
