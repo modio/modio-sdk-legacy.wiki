@@ -26,7 +26,7 @@ modio::Instance modio_instance(MODIO_ENVIRONMENT_TEST, 7, "e91c01b8882f4affeddd5
 void Instance::process();
 ```
 
-This function handles transfers and callbacks in an non-blocking way. You should call this regularly, we recommend doing it every render frame.
+This function handles transfers and callbacks in an non-blocking way. We recommend calling it regularly when performance is not critical, for example in menus or modding tools. Be mindful this function may impact the frame rate and online latency, we recommend not calling it in-game or better yet you could let your players decide.
 Additionally does the following work behinds the scenes:
 * Installs mods when the logged user subscribed.
 * Uninstalls mods when the logged user unsubscribed.
