@@ -1,4 +1,4 @@
-# Initialization
+# modioInit
 
 ```c++
 void modioInit(u32 environment, u32 game_id, char* api_key);
@@ -17,14 +17,6 @@ Initializes mod.io SDK on your project to access API functionality. This will se
 ```c++
 modioInit(MODIO_ENVIRONMENT_TEST, 7, (char*)"e91c01b8882f4affeddd56c96111977b");
 ```
-
-# Shutdown
-
-```c++
-void modioShutdown()
-```
-
-Call this to close and release mod.io SDK resources. No further SDK calls should be made after this.
 
 # modioProcess
 
@@ -46,3 +38,11 @@ This functionality is achieved by polling the [API events](https://docs.mod.io/#
 ```c++
 modioProcess();
 ```
+
+# modioShutdown
+
+```c++
+void modioShutdown()
+```
+
+Call this to close and release mod.io SDK resources. No further SDK calls should be made after this.
