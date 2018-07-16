@@ -59,7 +59,7 @@
   * [[Report type]]
 * **C Compatibility:** The mod.io SDK has multilanguage support using the C interface.
   * **Methods:**
-    * [[Initialization and Shutdown (C compatible)]]
+    * [[Initialization, Process and Shutdown (C compatible)]]
     * [[User Authentication (C compatible)]]
     * [[Mods (C compatible)]]
     * [[Modfiles (C compatible)]]
