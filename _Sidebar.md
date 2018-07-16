@@ -71,7 +71,7 @@
   * [[Report type]]
 * [[C Compatibility]]
   * Methods
-    * [[Initialization and Shutdown (C compatible)]]
+    * [[Initialization, Process and Shutdown (C compatible)]]
     * [[User Authentication (C compatible)]]
     * [[Mods (C compatible)]]
     * [[Images and Media (C compatible)]]
