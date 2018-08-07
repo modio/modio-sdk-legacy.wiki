@@ -1,4 +1,4 @@
-The Logo class contained by the [[Mod]] object.
+The Logo class contained by the [[Game]] and [[Mod]] object.
 
 ```c++
 class Logo
