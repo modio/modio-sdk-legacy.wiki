@@ -1,4 +1,4 @@
-The ModioGame structure is handled by the [[Games (C compatible)]] functions. They represent games using the mod.io interface.
+The ModioGame strucutre represent games using the mod.io interface.
 
 ```c++
 struct ModioGame
