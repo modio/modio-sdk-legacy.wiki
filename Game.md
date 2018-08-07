@@ -1,4 +1,4 @@
-The Game structure is handled by the [[Games]] functions. They represent games using the mod.io interface.
+The Game object represent games using the mod.io interface.
 
 ```c++
 class Game
