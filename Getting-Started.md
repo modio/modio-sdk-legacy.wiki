@@ -26,7 +26,7 @@ The import library is located at `lib/mingw/` and the DLLs at `bin/mingw/`.
 
 mod.io SDK uses LibCurl and Zlib. Usually, they are already present on your Linux distribution. If it's not the case, install them using your package manager:
 
-    apt-get install g++ libcurl4-openssl-dev zlib1g-dev libpthread-stubs0-dev
+    apt-get install g++ libcurl4-openssl-dev zlib1g-dev
 
 Link the the provided shared library `libmodio.so` located in the `lib/linux/` directory.
 
