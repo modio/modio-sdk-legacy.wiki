@@ -1,4 +1,4 @@
-The Stats structure is returned by the [[Mods (C compatible)]] functions as part of the [[Mod (C compatible)]] schema. They offer mod's statistics data.
+The Stats structure is returned by the [[Mods (C compatible)]] functions as part of the [[ModioMod]] schema. They offer mod's statistics data.
 
 ```c++
 struct ModioStats
