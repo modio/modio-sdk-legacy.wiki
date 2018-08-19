@@ -22,7 +22,7 @@ public:
   User submitted_by;
   Modfile modfile;
   Media media;
-  RatingSummary rating_summary;
+  Stats stats;
   std::vector<Tag> tags;
 };
 ```
@@ -51,5 +51,5 @@ C compatible base object: [[ModioMod]]
 | submitted_by   | `modio::User` | [[User]] object containing user data |
 | modfile        | `modio::Modfile` | [[Modfile]] object containing file data |
 | media          | `modio::Media` | [[Media]] object containing media data |
-| rating_summary | `modio::RatingSummary` | [[RatingSummary]] object containing rating data |
+| stats          | `modio::Stats` | [[Stats]] object containing stats data. |
 | tags           | `std::vector<modio::Tag>` | [[Tag]] object containing tags data |
