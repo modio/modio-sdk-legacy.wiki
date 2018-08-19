@@ -12,7 +12,6 @@
   * [[Metadata key value pairs]]
   * [[Subscriptions]]
   * [[Ratings]]
-  * [[Stats]]
   * [[Tags]]
   * [[Events]]
   * [[Me]]
@@ -51,6 +50,7 @@
   * [[Modfile]]
   * [[RatingSummary]]
   * [[Response]]
+  * [[Stats]]
   * [[Tag]]
   * [[User]]
 * Debugging
