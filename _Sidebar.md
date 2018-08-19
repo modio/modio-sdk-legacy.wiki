@@ -121,6 +121,7 @@
     * [[ModioModfile]]
     * [[ModioRatingSummary]]
     * [[ModioResponse]]
+    * [[ModioStats]]
     * [[ModioTag]]
     * [[ModioUser]]
 * [[Building]]
