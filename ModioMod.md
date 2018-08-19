@@ -21,7 +21,7 @@ struct ModioMod
   ModioUser submitted_by;
   ModioModfile modfile;
   ModioMedia media;
-  ModioRatingSummary rating_summary;
+  ModioStats stats;
   ModioTag* tags_array;
   u32 tags_array_size;
 };
@@ -52,6 +52,6 @@ C++ Wrapper: [[Mod]]
 | submitted_by    | `ModioUser` | [[ModioUser]] object containing user data |
 | modfile         | `ModioModfile` | [[ModioModfile]] object containing file data |
 | media           | `ModioMedia` | [[ModioMedia]] object containing media data |
-| ratings         | `ModioRatingSummary` | [[ModioRatingSummary]] object containing rating data |
+| stats           | `ModioStats` | [[ModioStats]] object containing stats data |
 | tags_array      | `ModioTag*` | [[ModioTag]] object containing tags data |
 | tags_array_size | `u32` | Size of the tags_array |
