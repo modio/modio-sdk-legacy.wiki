@@ -12,6 +12,7 @@
   * [[Metadata key value pairs]]
   * [[Subscriptions]]
   * [[Ratings]]
+  * [[Stats]]
   * [[Tags]]
   * [[Events]]
   * [[Me]]
