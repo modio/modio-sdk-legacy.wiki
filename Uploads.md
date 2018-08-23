@@ -1,4 +1,4 @@
-# setDownloadListener
+# setUploadListener
 
 ```c++
 void Instance::setUploadListener(const std::function<void(u32 response_code, u32 mod_id)> &callback);
@@ -30,7 +30,7 @@ modio_instance.setUploadListener([&](u32 response_code, u32 mod_id) {
 });
 ```
 
-# getModDownloadQueue
+# getModUploadQueue
 
 ```c++
 std::list<QueuedModfileUpload *> Instance::getModfileUploadQueue();
