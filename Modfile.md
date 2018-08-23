@@ -16,8 +16,8 @@ public:
   std::string virustotal_hash;
   std::string changelog;
   std::string metadata_blob;
-  modio::Download download;
   modio::Filehash filehash;
+  modio::Download download;
 };
 ```
 
@@ -38,5 +38,6 @@ C compatible base object: [[ModioModfile]]
 | version         | `std::string` | The release version this file represents |
 | virustotal_hash | `std::string` | VirusTotal proprietary hash |
 | changelog       | `std::string` | List of all changes in this file release |
-| download        | `modio::Download` | [[Download]] object |
+| metadata_blob   | `std::string` | Metadata stored by the game developer for this file. |
 | filehash        | `modio::Filehash` | [[Filehash]] object |
+| download        | `modio::Download` | [[Download]] object |
