@@ -15,6 +15,7 @@ public:
   std::string version;
   std::string virustotal_hash;
   std::string changelog;
+  std::string metadata_blob;
   modio::Download download;
   modio::Filehash filehash;
 };
