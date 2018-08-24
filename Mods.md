@@ -1,7 +1,7 @@
-# getMods
+# getAllMods
 
 ```c++
-void Instance::getMods(modio::FilterCreator& filter_creator, const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>& callback);
+void Instance::getAllMods(modio::FilterCreator& filter_creator, const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>& callback);
 ```
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
@@ -30,7 +30,7 @@ filter_creator.setFilterLimit(3);
 filter_creator.addFilterLikeField("name", "Example Mod");
 filter_creator.addFilterLikeField("description", "This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
 
-modio_instance.getMods(filter_creator, [&](const modio::Response& response, const std::vector<modio::Mod> & mods)
+modio_instance.getAllMods(filter_creator, [&](const modio::Response& response, const std::vector<modio::Mod> & mods)
 {
   if(response.code == 200)
   {
