@@ -1,10 +1,10 @@
-# modioGetMetadataKVP
+# modioGetAllMetadataKVP
 
 ```c++
-void modioGetMetadataKVP(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMetadataKVP* metadata_kvp_array, u32 metadata_kvp_array_size));
+void modioGetAllMetadataKVP(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMetadataKVP* metadata_kvp_array, u32 metadata_kvp_array_size));
 ```
 
-Wrapped by: [[Metadata-key-value-pairs#getmetadatakvp]]
+Wrapped by: [[Metadata-key-value-pairs#getallmetadatakvp]]
 
 API endpoint used: [Get All Mod KVP Metadata](https://docs.mod.io/#get-all-mod-kvp-metadata)
 
@@ -30,7 +30,7 @@ Returns an array containing all corresponding mod's [[ModioMetadataKVP]] objects
 ## Example
 
 ```c++
-void onGetMetadataKVP(void *object, ModioResponse response, ModioMetadataKVP *metadata_kvp_array, u32 metadata_kvp_array_size)
+void onGetAllMetadataKVP(void *object, ModioResponse response, ModioMetadataKVP *metadata_kvp_array, u32 metadata_kvp_array_size)
 {
   if(response.code == 200)
   {
@@ -40,7 +40,7 @@ void onGetMetadataKVP(void *object, ModioResponse response, ModioMetadataKVP *me
 
 [...]
 
-modioGetMetadataKVP(NULL, mod_id, &onGetMetadataKVP);
+modioGetAllMetadataKVP(NULL, mod_id, &onGetAllMetadataKVP);
 ```
 
 # modioAddMetadataKVP
