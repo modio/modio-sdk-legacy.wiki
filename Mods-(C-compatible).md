@@ -1,10 +1,10 @@
-# modioGetMods
+# modioGetAllMods
 
 ```c++
-void modioGetMods(void* object, ModioFilterCreator* filter, void (*callback)(void* object, ModioResponse response, ModioMod* mods, u32 mods_size));
+void modioGetAllMods(void* object, ModioFilterCreator* filter, void (*callback)(void* object, ModioResponse response, ModioMod* mods, u32 mods_size));
 ```
 
-Wrapped by: [[Mods#getmods]]
+Wrapped by: [[Mods#getallmods]]
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
 
@@ -31,7 +31,7 @@ Browse mods on mod.io, can be filtered using the [[ModioFilterCreator]].
 
 ```c++
 
-void onModsGet(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)
+void onGetAllMods(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)
 {
   if(response.code == 200)
   {
@@ -45,7 +45,7 @@ ModioFilterCreator filter;
 modioInitFilter(&filter);
 modioSetFilterLimit(&filter,3);
 
-modioGetMods(NULL,filter, &onModsGet);
+modioGetAllMods(NULL,filter, &onGetAllMods);
 ```
 
 # modioGetUserMods
