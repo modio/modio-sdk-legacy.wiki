@@ -105,7 +105,7 @@ modioGetUserMods(NULL,filter, &onModsGet);
 void modioGetMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMod mod));
 ```
 
-Wrapped by: [[Mods#getusermods]]
+Wrapped by: [[Mods#getmod]]
 
 API endpoint used: [Get Mod](https://docs.mod.io/#get-mod)
 
