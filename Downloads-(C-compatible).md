@@ -203,7 +203,7 @@ void modioGetAllInstalledMods(ModioInstalledMod* installed_mods);
 
 C++ wrapper: [[Downloads#getallinstalledmods]]
 
-Returns an array of [[ModioallInstalledMod]] objects which represents the mods that are locally installed.
+Returns an array of [[ModioInstalledMod]] objects which represents the mods that are locally installed.
 
 ## Function parameters
 
