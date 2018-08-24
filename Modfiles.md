@@ -37,10 +37,10 @@ modio_instance.getModfile(mod_id, modfile_id, [&](const modio::Response& respons
 });
 ```
 
-# getModfiles
+# getAllModfiles
 
 ```c++
-void getModfiles(u32 mod_id, modio::FilterCreator& filter, const std::function<void(const modio::Response& response, const std::vector<modio::Modfile> & modfiles)>& callback);
+void getAllModfiles(u32 mod_id, modio::FilterCreator& filter, const std::function<void(const modio::Response& response, const std::vector<modio::Modfile> & modfiles)>& callback);
 
 ```
 
@@ -69,7 +69,7 @@ Browse modfiles on mod.io, can be filtered using the [[FilterCreator]].
 modio::FilterCreator filter_creator;
 filter_creator.setFilterLimit(3);
 
-modio_instance.getModfiles(filter_creator, [&](const modio::Response& response, const std::vector<modio::Modfiles> & modfiles)
+modio_instance.getAllModfiles(filter_creator, [&](const modio::Response& response, const std::vector<modio::Modfiles> & modfiles)
 {
   if(response.code == 200)
   {
