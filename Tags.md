@@ -1,7 +1,7 @@
-# getTags
+# getAllTags
 
 ```c++
-void Instance::getTags(u32 mod_id, const std::function<void(const modio::Response& response, std::vector<modio::Tag> tags)>& callback)
+void Instance::getAllTags(u32 mod_id, const std::function<void(const modio::Response& response, std::vector<modio::Tag> tags)>& callback)
 ```
 
 API endpoint used: [Get All Mod Tags](https://docs.mod.io/#get-all-mod-tags)
@@ -25,7 +25,7 @@ Returns all the tags corresponding a mod.
 ## Example
 
 ```c++
-modio_instance.getTags(requested_mod.id, [&](const modio::Response& response, std::vector<modio::Tag> tags)
+modio_instance.getAllTags(requested_mod.id, [&](const modio::Response& response, std::vector<modio::Tag> tags)
 {
   if(response.code == 200)
   {
