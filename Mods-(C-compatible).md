@@ -102,7 +102,7 @@ modioGetUserMods(NULL,filter, &onModsGet);
 # modioGetMod
 
 ```c++
-void modioGetMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMod mods));
+void modioGetMod(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMod mod));
 ```
 
 Wrapped by: [[Mods#getusermods]]
@@ -125,7 +125,7 @@ Get a mod by providing its id.
 | ---- | ---- | ----------- |
 | object    | `void*` | Context parameter. |
 | response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod      | `ModioMod` | [[ModioMod]] object returned. |
+| mod       | `ModioMod` | [[ModioMod]] object returned. |
 
 ## Example
 
