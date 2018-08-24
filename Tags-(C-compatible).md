@@ -1,12 +1,12 @@
-# modioGetTags
+# modioGetModTags
 
 ```c++
-void modioGetTags(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
+void modioGetModTags(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
 ```
 
-Wrapped by: [[Tags#modiogettags]]
+Wrapped by: [[Tags#getmodtags]]
 
-API endpoint used: [Get All Mod Tags](https://docs.mod.io/#get-all-mod-tags)
+API endpoint used: [Get Mod Tags](https://docs.mod.io/#get-mod-tags)
 
 Returns all the tags corresponding a mod.
 
@@ -31,7 +31,7 @@ Returns all the tags corresponding a mod.
 ## Example
 
 ```c++
-void onGetTags(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size)
+void onGetModTags(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size)
 {
   if(response.code == 200)
   {
@@ -41,16 +41,16 @@ void onGetTags(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_
 
 [...]
 
-modioGetTags(NULL, mod.id, &onGetTags);
+modioGetModTags(NULL, mod.id, &onGetModTags);
 ```
 
-# modioAddTags
+# modioAddModTags
 
 ```c++
-void modioAddTags(void* object, u32 mod_id, char** tags_array, u32 tags_array_size, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
+void modioAddModTags(void* object, u32 mod_id, char** tags_array, u32 tags_array_size, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
 ```
 
-Wrapped by: [[Tags#modioaddtags]]
+Wrapped by: [[Tags#addmodtags]]
 
 API endpoint used: [Add Mod Tag](https://docs.mod.io/#add-mod-tag)
 
@@ -79,7 +79,7 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 ## Example
 
 ```c++
-void onAddTags(void* object, ModioResponse response, u32 mod_id)
+void onAddModTags(void* object, ModioResponse response, u32 mod_id)
 {
   if(response.code == 201)
   {
@@ -93,16 +93,16 @@ char** tags_array = (char**) malloc(1);
 tags_array[0] = (char*) malloc(50);
 strcpy(tags_array[0], "Hard\0");
 
-modioAddTags(NULL, mod.id, (char**)tags_array, 1, &onAddTags);
+modioAddModTags(NULL, mod.id, (char**)tags_array, 1, &onAddModTags);
 ```
 
-# modioDeleteTags
+# modioDeleteModTags
 
 ```c++
-void modioDeleteTags(void* object, u32 mod_id, char** tags_array, u32 tags_array_size, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
+void modioDeleteModTags(void* object, u32 mod_id, char** tags_array, u32 tags_array_size, void (*callback)(void* object, ModioResponse response, u32 mod_id, ModioTag* tags_array, u32 tags_array_size));
 ```
 
-Wrapped by: [[Tags#modiodeletetags]]
+Wrapped by: [[Tags#deletemodtags]]
 
 API endpoint used: [Delete Mod Tag](https://docs.mod.io/#delete-mod-tag)
 
@@ -132,7 +132,7 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 
 ```c++
 
-void onDeleteTags(void* object, ModioResponse response, u32 mod_id)
+void onDeleteModTags(void* object, ModioResponse response, u32 mod_id)
 {
   if(response.code == 201)
   {
@@ -146,5 +146,5 @@ char** tags_array = (char**) malloc(1);
 tags_array[0] = (char*) malloc(50);
 strcpy(tags_array[0], "Hard\0");
 
-modioDeleteTags(NULL, mod.id, (char**)tags_array, 1, &onDeleteTags);
+modioDeleteModTags(NULL, mod.id, (char**)tags_array, 1, &onDeleteModTags);
 ```
