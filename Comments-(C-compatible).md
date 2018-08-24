@@ -49,6 +49,52 @@ modioSetFilterLimit(&filter,3);
 modioGetAllModComments(NULL, mod_id, filter, &onGetAllModComments);
 ```
 
+# modioGetModComment
+
+```c++
+void modioGetModComment(void* object, u32 mod_id, u32 comment_id, void (*callback)(void* object, ModioResponse response, ModioComment comment));
+```
+
+Wrapped by: [[Mods#getmodcomment]]
+
+API endpoint used: [Get Mod](https://docs.mod.io/#get-mod-comment)
+
+Get a comment by providing its id.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object     | `void*` | Context parameter. |
+| mod_id     | `u32` | Mod's unique id. |
+| comment_id | `u32` | Comment's unique id. |
+| callback   | `void (*callback)(void* object, ModioResponse response, ModioComment comment)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| comment  | `ModioComment` | [[ModioComment]] object returned. |
+
+## Example
+
+```c++
+
+void onGetModComment(void* object, ModioResponse response, ModioComment comment)
+{
+  if(response.code == 200)
+  {
+    //Comment retrieved successfully
+  }
+}
+
+[...]
+
+modioGetMod(NULL, mod_id, comment, &onGetModComment);
+```
+
 # modioDeleteModComment
 
 ```c++
