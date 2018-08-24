@@ -1,7 +1,7 @@
-# getMetadataKVP
+# getAllMetadataKVP
 
 ```c++
-void Instance::getMetadataKVP(u32 mod_id, const std::function<void(const modio::Response& response, std::vector<modio::MetadataKVP> metadata_kvp)>& callback);
+void Instance::getAllMetadataKVP(u32 mod_id, const std::function<void(const modio::Response& response, std::vector<modio::MetadataKVP> metadata_kvp)>& callback);
 ```
 
 API endpoint used: [Get All Mod KVP Metadata](https://docs.mod.io/#get-all-mod-kvp-metadata)
@@ -25,7 +25,7 @@ Returns a vector containing all corresponding mod's [[MetadataKVP]] objects.
 ## Example
 
 ```c++
-modio_instance.getMetadataKVP(mod_id, [&](const modio::Response &response, std::vector<modio::MetadataKVP> metadata_kvp) {
+modio_instance.getAllMetadataKVP(mod_id, [&](const modio::Response &response, std::vector<modio::MetadataKVP> metadata_kvp) {
   if(response.code == 200)
   {
     //Metadata KVP successfully retrieved
