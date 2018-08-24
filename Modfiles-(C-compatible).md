@@ -44,13 +44,13 @@ void onGetModfile(void* object, ModioResponse response, ModioModfile modfile)
 modioGetModfile(NULL, mod_id, modfile_id, &onGetModfile);
 ```
 
-# modioGetModfiles
+# modioGetAllModfiles
 
 ```c++
-void modioGetModfiles(void* object, u32 mod_id, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size));
+void modioGetAllModfiles(void* object, u32 mod_id, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size));
 ```
 
-Wrapped by: [[Modfiles#getmodfiles]]
+Wrapped by: [[Modfiles#getallmodfiles]]
 
 API endpoint used: [Get All Modfiles](https://docs.mod.io/#get-all-modfiles)
 
@@ -78,7 +78,7 @@ Browse modfiles on mod.io, can be filtered using the [[ModioFilterCreator]].
 
 ```c++
 
-void onGetModfiles(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size)
+void onGetAllModfiles(void* object, ModioResponse response, ModioModfile modfiles[], u32 modfiles_size)
 {
   if(response.code == 200)
   {
@@ -92,7 +92,7 @@ ModioFilterCreator filter;
 modioInitFilter(&filter);
 modioSetFilterLimit(&filter,3);
 
-modioGetModfiles(NULL, mod_id, filter, &onGetModfiles);
+modioGetAllModfiles(NULL, mod_id, filter, &onGetAllModfiles);
 ```
 
 # modioAddModfile
