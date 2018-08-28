@@ -8,14 +8,16 @@ public:
   u32 game_id;
   u32 status;
   u32 visible;
-  long date_added;
-  long date_updated;
-  long date_live;
+  u32 maturity_option;
+  u32 date_added;
+  u32 date_updated;
+  u32 date_live;
   std::string homepage_url;
   std::string name;
   std::string name_id;
   std::string summary;
   std::string description;
+  std::string description_plaintext;
   std::string metadata_blob;
   std::string profile_url;
   Logo logo;
@@ -24,6 +26,7 @@ public:
   Media media;
   Stats stats;
   std::vector<Tag> tags;
+  std::vector<MetadataKVP> metadata_kvps;
 };
 ```
 
@@ -33,23 +36,26 @@ C compatible base object: [[ModioMod]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id             | `u32` | Unique mod identifier |
-| game_id        | `u32` | Unique game identifier |
-| status         | `u32` | Status of the mod. See [[Status]] |
-| visible        | `u32` | Visibility of the mod. See [[Mod visibility]] |
-| date_added     | `long` | Unix timestamp of date registered |
-| date_updated   | `long` | Unix timestamp of date last updated |
-| date_live      | `long` | Unix timestamp of date when set live |
-| homepage_url   | `std::string` | Mod homepage URL |
-| name           | `std::string` | Name of the mod |
-| nameid         | `std::string` | Unique SEO-friendly mod uri |
-| summary        | `std::string` | Brief summary of the mod |
-| description    | `std::string` | Description of the mod |
-| metadata_blob  | `std::string` | Metadata for the mod |
-| profile_url    | `std::string` | Official website url for the mod |
-| logo           | `modio::Logo` | [[Logo]] object containing logo data |
-| submitted_by   | `modio::User` | [[User]] object containing user data |
-| modfile        | `modio::Modfile` | [[Modfile]] object containing file data |
-| media          | `modio::Media` | [[Media]] object containing media data |
-| stats          | `modio::Stats` | [[Stats]] object containing stats data. |
-| tags           | `std::vector<modio::Tag>` | [[Tag]] object containing tags data |
+| id                    | `u32` | Unique mod identifier |
+| game_id               | `u32` | Unique game identifier |
+| status                | `u32` | Status of the mod. See [[Status]] |
+| visible               | `u32` | [[Mod visibility]] |
+| status                | `u32` | Mod [[Status]] |
+| date_added            | `long` | Unix timestamp of date registered |
+| date_updated          | `long` | Unix timestamp of date last updated |
+| date_live             | `long` | Unix timestamp of date when set live |
+| homepage_url          | `std::string` | Mod homepage URL |
+| name                  | `std::string` | Name of the mod |
+| nameid                | `std::string` | Unique SEO-friendly mod uri |
+| summary               | `std::string` | Brief summary of the mod |
+| description           | `std::string` | Description of the mod |
+| description_plaintext | `std::string` | Description of the mod converted into plaintext |
+| metadata_blob         | `std::string` | Metadata for the mod |
+| profile_url           | `std::string` | Official website url for the mod |
+| logo                  | `modio::Logo` | [[Logo]] object containing logo data |
+| submitted_by          | `modio::User` | [[User]] object containing user data |
+| modfile               | `modio::Modfile` | [[Modfile]] object containing file data |
+| media                 | `modio::Media` | [[Media]] object containing media data |
+| stats                 | `modio::Stats` | [[Stats]] object containing stats data. |
+| tags                  | `std::vector<modio::Tag>` | [[Tag]] vector containing tags data |
+| metadata_kvps         | `std::vector<MetadataKVP>` | [[MetadataKVP]] vector containing metadata key value pairs |
