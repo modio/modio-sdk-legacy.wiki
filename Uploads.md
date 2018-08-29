@@ -36,7 +36,7 @@ modio_instance.setUploadListener([&](u32 response_code, u32 mod_id) {
 std::list<QueuedModfileUpload *> Instance::getModfileUploadQueue();
 ```
 
-Returns a `std::list` of [[QueuedModfileUpload]] objects which represents the mods that are currently queued to be uploaded.
+Returns a `std::list` of [[modio::QueuedModfileUpload]] objects which represents the mods that are currently queued to be uploaded.
 
 ## Examples
 
