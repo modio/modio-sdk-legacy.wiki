@@ -28,4 +28,4 @@ C compatible base object: [[ModioUser]]
 | timezone | `std::string` | The Timezone of the user, shown in {Country}/{City} format |
 | language | `std::string` | The users language preference, limited to two characters |
 | profile_url | `std::string` | URL to the user's mod.io profile page |
-| avatar | `Avatar` | [[Avatar]] object containing avatar data |
+| avatar | `Avatar` | [[modio::Avatar]] object containing avatar data |
