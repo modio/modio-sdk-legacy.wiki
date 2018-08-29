@@ -1,4 +1,4 @@
-Object needed to update a [[Mod]] using the [[editMod|Mods#editmod]] function.
+Object needed to update a [[modio::Mod]] using the [[editMod|Mods#editmod]] function.
 
 # ModEditor
 
@@ -36,7 +36,7 @@ void ModEditor::setStatus(u32 status)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| status | `u32` | [[Mod status]] value. |
+| status | `u32` | [[Status]] value. |
 
 # setName
 
