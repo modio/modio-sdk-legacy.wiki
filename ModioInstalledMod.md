@@ -13,7 +13,7 @@ struct ModioInstalledMod
 
 API schema: n/a
 
-C++ Wrapper: [[InstalledMod]]
+C++ Wrapper: [[modio::InstalledMod]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
