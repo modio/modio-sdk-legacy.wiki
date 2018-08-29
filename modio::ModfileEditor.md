@@ -1,4 +1,4 @@
-Object needed to update a [[Modfile]] using the [[editModfile|Modfiles#editmodfile]] function.
+Object needed to update a [[modio::Modfile]] using the [[editModfile|Modfiles#editmodfile]] function.
 
 # ModfileEditor
 
