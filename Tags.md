@@ -19,8 +19,8 @@ Returns all the tags corresponding a mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| tags_array | `std::vector<modio::Tag>` | Vector containing the [[Tag]] objects returned. |
+| response   | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| tags_array | `std::vector<modio::Tag>` | Vector containing the [[modio::Tag]] objects returned. |
 
 ## Example
 
@@ -56,7 +56,7 @@ Adds one or more tags to a mod. Tags are supplied as a char* array.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response   | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -95,7 +95,7 @@ Deletes one or more tags to a mod. Tags are supplied as a char* array.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response   | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
