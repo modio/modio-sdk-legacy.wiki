@@ -22,4 +22,4 @@ C compatible base object: [[ModioInstalledMod]]
 | modfile_id | `u32` | Unique modfile identifier. |
 | updated_at | `u32` | Unix timestamp of date mod was updated. |
 | path       | `std::string` | Local directory installation path. |
-| mod        | `modio::Mod` | [[Mod]] object stored on cache. |
+| mod        | `modio::Mod` | [[modio::Mod]] object stored on cache. |
