@@ -1,4 +1,4 @@
-The Header class contained by the [[Game]] object.
+The Header class contained by the [[modio::Game]] object.
 
 ```c++
 class Header
