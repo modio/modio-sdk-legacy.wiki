@@ -47,7 +47,7 @@ void Instance::getUserMods(modio::FilterCreator& filter_creator, const std::func
 
 API endpoint used: [Get User Mods](https://docs.mod.io/#get-user-mods)
 
-Get all mods the authenticated user added or is a team member of, can be filtered using the [[FilterCreator]] handle.
+Get all mods the authenticated user added or is a team member of, can be filtered using the [[modio::FilterCreator]] handle.
 
 ## Function parameters
 
