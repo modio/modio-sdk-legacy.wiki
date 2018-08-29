@@ -9,7 +9,7 @@ struct ModioDownload
 ```
 API schemas: [Download Object](https://docs.mod.io/#download-object)
 
-C++ wrapper: [[Download]]
+C++ wrapper: [[modio::Download]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
