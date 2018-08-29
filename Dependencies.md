@@ -19,7 +19,7 @@ Get all dependencies the chosen mod has selected. This is useful if a mod requir
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response     | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response     | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 | dependencies | `const std::vector<modio::Dependency>&` | [Dependency] vector. |
 
 ## Example
@@ -56,7 +56,7 @@ Add mod dependencies required by the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response     | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response     | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -96,7 +96,7 @@ Add mod dependencies required by the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response     | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response     | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
