@@ -1,4 +1,4 @@
-The GameTagOption structure contained by the [[Game]] object.
+The GameTagOption structure contained by the [[modio::Game]] object.
 
 ```c++
 class GameTagOption
