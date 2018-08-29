@@ -1,4 +1,4 @@
-The Download class contained by the [[Modfile]] object.
+The Download class contained by the [[modio::Modfile]] object.
 
 ```c++
 class Download
