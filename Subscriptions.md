@@ -19,8 +19,8 @@ Subscribe the authenticated user to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod      | `const modio::Mod&` | [[Mod]] object the user just subscribed to. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mod      | `const modio::Mod&` | [[modio::Mod]] object the user just subscribed to. |
 
 ## Example
 
@@ -55,7 +55,7 @@ Unsubscribe the authenticated user from the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
