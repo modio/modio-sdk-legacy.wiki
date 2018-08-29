@@ -8,7 +8,7 @@ struct ModioHeader
 
 API schemas: [Header Object](https://docs.mod.io/#header-object)
 
-C++ wrapper: [[Header]]
+C++ wrapper: [[modio::Header]]
 
 The ModioHeader structure contained by the [[ModioGame]] object.
 
