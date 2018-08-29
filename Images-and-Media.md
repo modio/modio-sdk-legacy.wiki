@@ -20,7 +20,7 @@ Uploads a new logo image to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -56,7 +56,7 @@ Uploads a list of images to the corresponding mod's gallery.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -96,7 +96,7 @@ Adds a list of youtube links to the corresponding mod's profile.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -136,7 +136,7 @@ Adds a list of sketchfab links to the corresponding mod's profile.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -176,7 +176,7 @@ Deletes a list of images from the corresponding mod's gallery.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -216,7 +216,7 @@ Deletes a list of youtube links from the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -256,7 +256,7 @@ Deletes a list of sketchfab links from the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -294,7 +294,7 @@ Downloads an image to a desired path given the image url.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
