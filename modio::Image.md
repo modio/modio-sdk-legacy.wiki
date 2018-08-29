@@ -1,4 +1,4 @@
-The Image class contained by the [[Media]] object.
+The Image class contained by the [[modio::Media]] object.
 
 ```c++
 class Image
