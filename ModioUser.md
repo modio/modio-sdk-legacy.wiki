@@ -16,7 +16,7 @@ struct ModioUser
 
 API schema: [User Object](https://docs.mod.io/#user-object)
 
-C++ wrapper: [[User]]
+C++ wrapper: [[modio::User]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
