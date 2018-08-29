@@ -21,7 +21,7 @@ Submit a positive or negative rating for a mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
