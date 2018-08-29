@@ -52,10 +52,10 @@ C compatible base object: [[ModioMod]]
 | description_plaintext | `std::string` | Description of the mod converted into plaintext |
 | metadata_blob         | `std::string` | Metadata for the mod |
 | profile_url           | `std::string` | Official website url for the mod |
-| logo                  | `modio::Logo` | [[Logo]] object containing logo data |
-| submitted_by          | `modio::User` | [[User]] object containing user data |
-| modfile               | `modio::Modfile` | [[Modfile]] object containing file data |
-| media                 | `modio::Media` | [[Media]] object containing media data |
-| stats                 | `modio::Stats` | [[Stats]] object containing stats data. |
-| tags                  | `std::vector<modio::Tag>` | [[Tag]] vector containing tags data |
-| metadata_kvps         | `std::vector<MetadataKVP>` | [[MetadataKVP]] vector containing metadata key value pairs |
+| logo                  | `modio::Logo` | [[modio::Logo]] object containing logo data |
+| submitted_by          | `modio::User` | [[modio::User]] object containing user data |
+| modfile               | `modio::Modfile` | [[modio::Modfile]] object containing file data |
+| media                 | `modio::Media` | [[modio::Media]] object containing media data |
+| stats                 | `modio::Stats` | [[modio::Stats]] object containing stats data. |
+| tags                  | `std::vector<modio::Tag>` | [[modio::Tag]] vector containing tags data |
+| metadata_kvps         | `std::vector<MetadataKVP>` | [[modio::MetadataKVP]] vector containing metadata key value pairs |
