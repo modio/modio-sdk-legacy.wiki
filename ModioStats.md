@@ -20,7 +20,7 @@ struct ModioStats
 
 API schema: [Stats](https://docs.mod.io/#stats-object)
 
-C++ wrapper: [[Stats]]
+C++ wrapper: [[modio::Stats]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
