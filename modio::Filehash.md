@@ -1,4 +1,4 @@
-The FileHash structure is returned by the [[Modfiles]] functions as a field of the [[Modfile]] object. They help us verifying data integrity.
+The FileHash structure is returned by the [[Modfiles]] functions as a field of the [[modio::Modfile]] object. They help us verifying data integrity.
 
 ```c++
 class Filehash
