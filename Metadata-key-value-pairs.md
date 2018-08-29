@@ -6,7 +6,7 @@ void Instance::getAllMetadataKVP(u32 mod_id, const std::function<void(const modi
 
 API endpoint used: [Get All Mod KVP Metadata](https://docs.mod.io/#get-all-mod-kvp-metadata)
 
-Returns a vector containing all corresponding mod's [[MetadataKVP]] objects.
+Returns a vector containing all corresponding mod's [[modio::MetadataKVP]] objects.
 
 ## Function parameters
 
@@ -19,8 +19,8 @@ Returns a vector containing all corresponding mod's [[MetadataKVP]] objects.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response     | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| metadata_kvp | `std::vector<modio::MetadataKVP>` | Vector containing the returned [[MetadataKVP]] objects. |
+| response     | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| metadata_kvp | `std::vector<modio::MetadataKVP>` | Vector containing the returned [[modio::MetadataKVP]] objects. |
 
 ## Example
 
@@ -55,7 +55,7 @@ Adds the metadata key value pairs provided to the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response     | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response     | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
@@ -93,7 +93,7 @@ Deletes metadata key value pairs from to the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response     | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response     | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
