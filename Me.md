@@ -6,7 +6,7 @@ void Instance::getAuthenticatedUser(const std::function<void(const modio::Respon
 
 API endpoint used: [Get Authenticated User](https://docs.mod.io/#get-authenticated-user)
 
-Get the authenticated user details. Successful request will return a [[User]] Object.
+Get the authenticated user details. Successful request will return a [[modio::User]] Object.
 
 ## Function parameters
 
@@ -18,8 +18,8 @@ Get the authenticated user details. Successful request will return a [[User]] Ob
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod      | `const modio::User& user` | [[User]] object. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mod      | `const modio::User& user` | [[modio::User]] object. |
 
 ## Example
 
@@ -47,15 +47,15 @@ Get all mod's the authenticated user is subscribed to.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod>& mods)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mods     | `const std::vector<modio::Mod>&` | [[Mod]] object vector. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mods     | `const std::vector<modio::Mod>&` | [[modio::Mod]] object vector. |
 
 ## Example
 
@@ -80,21 +80,21 @@ void getUserEvents(modio::FilterCreator& filter, const std::function<void(const 
 
 API endpoint used: [Get User Events](https://docs.mod.io/#get-user-events)
 
-Get events that have been fired specific to the user. The result can be filtered using the [[FilterCreator]].
+Get events that have been fired specific to the user. The result can be filtered using the [[modio::FilterCreator]].
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response&, const std::vector<modio::Event> & events)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod_events | `std::vector<modio::Event>` | Vector containing the [[Event]] objects returned. |
+| response   | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mod_events | `std::vector<modio::Event>` | Vector containing the [[modio::Event]] objects returned. |
 
 ## Example
 
@@ -116,21 +116,21 @@ void Instance::getUserGames(modio::FilterCreator& filter, const std::function<vo
 
 API endpoint used: [Get User Games](https://docs.mod.io/#get-user-games)
 
-Get all games the authenticated user added or is a team member of. Successful request will return a vector of [[Game]] Objects.
+Get all games the authenticated user added or is a team member of. Successful request will return a vector of [[modio::Game]] Objects.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Game>& games)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| games    | `const std::vector<modio::Game>&` | [[Game]] object vector. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| games    | `const std::vector<modio::Game>&` | [[modio::Game]] object vector. |
 
 ## Example
 
@@ -155,21 +155,21 @@ void Instance::getUserMods(modio::FilterCreator& filter, const std::function<voi
 
 API endpoint used: [Get User Mods](https://docs.mod.io/#get-user-mods)
 
-Get all mods the authenticated user added or is a team member of. Successful request will return a vector of [[Mod]] Objects.
+Get all mods the authenticated user added or is a team member of. Successful request will return a vector of [[modio::Mod]] Objects.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod>& mods)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mods    | `const std::vector<modio::Mod>&` | [[Mod]] object vector. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mods    | `const std::vector<modio::Mod>&` | [[modio::Mod]] object vector. |
 
 ## Example
 
@@ -194,23 +194,23 @@ void Instance::getUserModfiles(modio::FilterCreator& filter, const std::function
 
 API endpoint used: [Get User Modfiles](https://docs.mod.io/#get-user-modfiles)
 
-Get all mods the authenticated user added or is a team member of. Successful request will return a vector of [[Mod]] Objects.
+Get all mods the authenticated user added or is a team member of. Successful request will return a vector of [[modio::Mod]] Objects.
 
-Get all modfiles the authenticated user uploaded. Successful request will return a vector of [[Modfile]] Objects.
+Get all modfiles the authenticated user uploaded. Successful request will return a vector of [[modio::Modfile]] Objects.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Modfile>& modfiles)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| modfiles | `const std::vector<modio::Modfile>&` | [[Modfile]] object vector. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| modfiles | `const std::vector<modio::Modfile>&` | [[modio::Modfile]] object vector. |
 
 ## Example
 
