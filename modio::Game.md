@@ -54,8 +54,8 @@ C compatible base object: [[ModioGame]]
 | summary             | `std::string` | Summary of the game. |
 | instructions        | `std::string` | A guide about creating and uploading mods for this game to mod.io (applicable if submission_option = 0). |
 | profile_url         | `std::string` | URL to the game's mod.io page. |
-| submitted_by        | `User` | [[User]] object. |
-| icon                | `Icon` | [[Icon]] object. |
-| logo                | `Logo` | [[Logo]] object. |
-| header              | `Header` | [[Header]] object. |
-| game_tag_options    | `std::vector<GameTagOption>` | [[ModioGameTagOption]] vector. Groups of tags configured by the game developer, that mods can select. |
+| submitted_by        | `User` | [[modio::User]] object. |
+| icon                | `Icon` | [[modio::Icon]] object. |
+| logo                | `Logo` | [[modio::Logo]] object. |
+| header              | `Header` | [[modio::Header]] object. |
+| game_tag_options    | `std::vector<GameTagOption>` | [[modio::GameTagOption]] vector. Groups of tags configured by the game developer, that mods can select. |
