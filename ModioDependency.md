@@ -9,7 +9,7 @@ struct ModioDependency
 ```
 API schemas: [Mod Dependencies Object](https://docs.mod.io/#mod-dependencies-object)
 
-C++ wrapper: [[Dependency]]
+C++ wrapper: [[modio::Dependency]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
