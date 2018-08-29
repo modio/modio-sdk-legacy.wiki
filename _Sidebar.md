@@ -21,12 +21,12 @@
   * [[Comments]]
   * [[Reports]]
 * Creators
-  * [[FilterCreator]]
-  * [[ModCreator]]
-  * [[ModfileCreator]]
+  * [[modio::FilterCreator]]
+  * [[modio::ModCreator]]
+  * [[modio::ModfileCreator]]
 * Editors
-  * [[ModEditor]]
-  * [[ModfileEditor]]
+  * [[modio::ModEditor]]
+  * [[modio::ModfileEditor]]
 * Schemas
   * [[modio::Avatar]]
   * [[modio::Dependency]]
