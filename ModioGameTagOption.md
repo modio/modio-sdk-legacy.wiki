@@ -12,7 +12,7 @@ struct ModioGameTagOption
 ```
 API schemas: [Game Tag Option Object](https://docs.mod.io/#game-tag-option-object)
 
-C++ wrapper: [[Game Tag Option]]
+C++ wrapper: [[modio::GameTagOption]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
