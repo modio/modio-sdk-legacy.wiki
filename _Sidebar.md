@@ -106,7 +106,6 @@
     * [[ModioGameTagOption]]
     * [[ModioHeader]]
     * [[ModioIcon]]
-    * [[ModioFilehash]]
     * [[ModioImage]]
     * [[ModioInstalledMod]]
     * [[ModioQueuedModDownload]]
