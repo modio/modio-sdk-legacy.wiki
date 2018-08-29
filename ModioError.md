@@ -12,7 +12,7 @@ struct ModioError
 
 API schema: [Error Object](https://docs.mod.io/#error-object)
 
-C++ wrapper: [[Error]]
+C++ wrapper: [[modio::Error]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
