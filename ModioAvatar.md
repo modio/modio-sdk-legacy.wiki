@@ -11,7 +11,7 @@ struct ModioAvatar
 ```
 API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
 
-C++ wrapper: [[Avatar]]
+C++ wrapper: [[modio::Avatar]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
