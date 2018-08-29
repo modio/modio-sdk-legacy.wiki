@@ -6,22 +6,22 @@ void getModEvents(u32 mod_id, modio::FilterCreator& filter, const std::function<
 
 API endpoint used: [Get Mod Events](https://docs.mod.io/#get-mod-events)
 
-Get the event log for a mod, showing changes made sorted by latest event first. The result can be filtered using the [[FilterCreator]].
+Get the event log for a mod, showing changes made sorted by latest event first. The result can be filtered using the [[modio::FilterCreator]].
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id         | `u32` | Mod's unique identifier. |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response&, const std::vector<modio::Event> & mod_events)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod_events | `std::vector<modio::Event>` | Vector containing the [[Event]] objects returned. |
+| response   | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mod_events | `std::vector<modio::Event>` | Vector containing the [[modio::Event]] objects returned. |
 
 ## Example
 
@@ -44,21 +44,21 @@ void getAllModEvents(modio::FilterCreator& filter, const std::function<void(cons
 
 API endpoint used: [Get All Mod Events](https://docs.mod.io/#get-all-mod-events)
 
-Get all mods events for the corresponding game sorted by latest event first. The result can be filtered using the [[FilterCreator]].
+Get all mods events for the corresponding game sorted by latest event first. The result can be filtered using the [[modio::FilterCreator]].
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response&, const std::vector<modio::Event> & mod_events)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response   | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod_events | `std::vector<modio::Event>` | Vector containing the [[Event]] objects returned. |
+| response   | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mod_events | `std::vector<modio::Event>` | Vector containing the [[modio::Event]] objects returned. |
 
 ## Example
 
