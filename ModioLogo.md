@@ -13,7 +13,7 @@ struct ModioLogo
 
 API schemas: [Logo Object](https://docs.mod.io/#logo-object)
 
-C++ wrapper: [[Logo]]
+C++ wrapper: [[modio::Logo]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
