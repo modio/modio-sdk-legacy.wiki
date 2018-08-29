@@ -6,21 +6,21 @@ void Instance::getAllModComments(u32 mod_id, modio::FilterCreator &filter, const
 
 API endpoint used: [Get All Mod Comments](https://docs.mod.io/#get-all-mod-comments)
 
-Get all comments posted in the mods profile, can be filtered using the [[FilterCreator]].
+Get all comments posted in the mods profile, can be filtered using the [[modio::FilterCreator]].
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id         | `u32` | Unique id of the mod. |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const modio::Response &response, const std::vector<modio::Comment>& comments)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 | comments | `const std::vector<modio::Comment>&` | Vector containing the returned comments. |
 
 ## Example
@@ -60,7 +60,7 @@ Get a mod comment by providing it's id.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 | mod      | `const modio::Mod&` | Returned mod. |
 
 ## Example
@@ -97,7 +97,7 @@ Delete a comment from a mod profile.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
