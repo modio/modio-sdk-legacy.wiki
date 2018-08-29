@@ -14,7 +14,7 @@ struct ModioQueuedModfileUpload
 
 API schema: n/a
 
-C++ Wrapper: [[QueuedModDownload]]
+C++ Wrapper: [[modio::QueuedModDownload]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
