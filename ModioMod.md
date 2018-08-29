@@ -33,7 +33,7 @@ struct ModioMod
 
 API schema: [Mod Object](https://docs.mod.io/#mod-object)
 
-C++ Wrapper: [[Mod]]
+C++ Wrapper: [[modio::Mod]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
