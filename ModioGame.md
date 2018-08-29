@@ -31,7 +31,7 @@ struct ModioGame
 ```
 API schemas: [Game Object](https://docs.mod.io/#game-object)
 
-C++ wrapper: [[Game]]
+C++ wrapper: [[modio::Game]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
