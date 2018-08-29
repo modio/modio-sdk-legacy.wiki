@@ -26,4 +26,4 @@ C compatible base object: [[ModioQueuedModDownload]]
 | total_size       | `double` | Total number of bytes. |
 | url              | `std::string` | Mod's binary URL. |
 | path             | `std::string` | Local path where the mod will be installed. |
-| mod              | `modio::Mod` | [[Mod]] object. |
+| mod              | `modio::Mod` | [[modio::Mod]] object. |
