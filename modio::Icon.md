@@ -1,4 +1,4 @@
-The Icon structure contained inside the [[Game]] object.
+The Icon structure contained inside the [[modio::Game]] object.
 
 ```c++
 class Icon
