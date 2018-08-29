@@ -17,7 +17,7 @@ struct ModioComment
 
 API schema: [Comment Object](https://docs.mod.io/#comment-object)
 
-C++ Wrapper: [[Comment]]
+C++ Wrapper: [[modio::Comment]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
