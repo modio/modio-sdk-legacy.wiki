@@ -21,8 +21,8 @@ Get a file.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response& response` | [[Response]] object that contains the mod.io response status. |
-| modfile  | `const modio::Modfile&` | Resulting [[Modfile]] object.  |
+| response | `const modio::Response& response` | [[modio::Response]] object that contains the mod.io response status. |
+| modfile  | `const modio::Modfile&` | Resulting [[modio::Modfile]] object.  |
 
 
 ## Example:
@@ -46,21 +46,21 @@ void getAllModfiles(u32 mod_id, modio::FilterCreator& filter, const std::functio
 
 API endpoint used: [Get All Modfiles](https://docs.mod.io/#get-all-modfiles)
 
-Browse modfiles on mod.io, can be filtered using the [[FilterCreator]].
+Browse modfiles on mod.io, can be filtered using the [[modio::FilterCreator]].
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id         | `u32` | Mod's unique identifier. |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Modfile> & modfiles)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 | mods     | `const std::vector<modio::Modfile>` | Vector containing the returned [Modfile] objects. |
 
 ## Example
@@ -93,7 +93,7 @@ Uploads a file to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id          | `u32` | Mod's unique identifier. |
-| modfile_creator | `modio::ModfileCreator&` | [[ModfileCreator]] object containing the data that will be added. |
+| modfile_creator | `modio::ModfileCreator&` | [[modio::ModfileCreator]] object containing the data that will be added. |
 | callback        | `const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>&` | Function called once the process finished. |
 
 ## Example:
@@ -123,15 +123,15 @@ Updates the details of a corresponding modfile. Only the `changelog` and `active
 | ---- | ---- | ----------- |
 | mod_id     | `u32` | Mod's unique identifier. |
 | modfile_id | `u32` | Modfile's unique identifier. |
-| modfile_editor | `modio::ModfileEditor&` | [[ModfileEditor]] object containing the data that will be edited. |
+| modfile_editor | `modio::ModfileEditor&` | [[modio::ModfileEditor]] object containing the data that will be edited. |
 | callback   | `const std::function<void(const modio::Response& response, const modio::Modfile& modfile)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| modfile  | `const modio::Modfile&` | Resulting [[Modfile]] object. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| modfile  | `const modio::Modfile&` | Resulting [[modio::Modfile]] object. |
 
 ## Example
 
