@@ -30,4 +30,4 @@ C compatible base object: [[ModioComment]]
 | karma_guest    | `i32` | Karma received for guest comments (can be postive or negative). |
 | reply_position | `std::string` | Levels of nesting in a comment thread. |
 | content        | `std::string` | Contents of the comment. |
-| submitted_by   | `User` | [[User]] object. |
+| submitted_by   | `User` | [[modio::User]] object. |
