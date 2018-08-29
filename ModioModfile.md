@@ -22,7 +22,7 @@ struct ModioModfile
 
 API schema: [Modfile Object](https://docs.mod.io/#modfile-object)
 
-C++ Wrapper: [[Modfile]]
+C++ Wrapper: [[modio::Modfile]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
