@@ -14,7 +14,7 @@ struct ModioMedia
 
 API schema: [Mod Object](https://docs.mod.io/#mod-object)
 
-C++ wrapper: [[Media]]
+C++ wrapper: [[modio::Media]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
