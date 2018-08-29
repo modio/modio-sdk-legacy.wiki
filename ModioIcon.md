@@ -1,6 +1,6 @@
 API schemas: [Icon Object](https://docs.mod.io/#icon-object)
 
-C++ wrapper: [[Icon]]
+C++ wrapper: [[modio::Icon]]
 
 ```c++
 struct ModioIcon
