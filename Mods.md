@@ -6,20 +6,20 @@ void Instance::getAllMods(modio::FilterCreator& filter_creator, const std::funct
 
 API endpoint used: [Get All Mods](https://docs.mod.io/#get-all-mods)
 
-Browse mods on mod.io, can be filtered using the [[FilterCreator]].
+Browse mods on mod.io, can be filtered using the [[modio::FilterCreator]].
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator | `modio::FilterCreator&` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 | mods     | `const std::vector<modio::Mod>&` | Vector containing the returned mods. |
 
 ## Example
@@ -53,14 +53,14 @@ Get all mods the authenticated user added or is a team member of, can be filtere
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filter_creator | `modio::FilterCreator& filter_creator` | [[FilterCreator]] object to be customized. |
+| filter_creator | `modio::FilterCreator& filter_creator` | [[modio::FilterCreator]] object to be customized. |
 | callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Mod> & mods)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 | mods     | `const std::vector<modio::Mod>` | Vector containing the returned mods. |
 
 ## Example
@@ -101,7 +101,7 @@ Get a mod by providing its id.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 | mod      | `const modio::Mod&` | Returned mod. |
 
 ## Example
@@ -124,21 +124,21 @@ void Instance::addMod(modio::ModCreator& mod_creator, const std::function<void(c
 
 API endpoint used: [Add Mod](https://docs.mod.io/#add-mod)
 
-Adds a new Mod to mod.io. Use the [[ModCreator]] to set the mods fields before uploading.
+Adds a new Mod to mod.io. Use the [[modio::ModCreator]] to set the mods fields before uploading.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_creator  | `modio::ModCreator&` | [[ModCreator]] object containing the data that will be added. |
+| mod_creator  | `modio::ModCreator&` | [[modio::ModCreator]] object containing the data that will be added. |
 | callback     | `const std::function<void(const modio::Response& response, const modio::Mod& mod)>&` | Function called once the process finished. |
 
 ## Calback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod      | `const modio::Mod&` | Resulting [[Mod]] object. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mod      | `const modio::Mod&` | Resulting [[modio::Mod]] object. |
 
 ## Example
 
@@ -175,15 +175,15 @@ Updates the details of a corresponding mod. TODO explain the media functions
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id      | `u32` | Mod's unique identifier. |
-| mod_editor | `modio::ModEditor&` | [[ModEditor]] object containing the data that will be edited. |
+| mod_editor | `modio::ModEditor&` | [[modio::ModEditor]] object containing the data that will be edited. |
 | callback    | `const std::function<void(const modio::Response& response, const modio::Mod& mod)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
-| mod      | `const modio::Mod&` | Resulting [[Mod]] object. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| mod      | `const modio::Mod&` | Resulting [[modio::Mod]] object. |
 
 ## Example
 
@@ -224,7 +224,7 @@ Deletes a mod profile.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `const modio::Response&` | [[Response]] object that contains the mod.io response status. |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
 
 ## Example
 
