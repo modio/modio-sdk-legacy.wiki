@@ -1,4 +1,4 @@
-The Stats structure is returned by the [[Mods]] functions as part of the [[Mod]] schema. They offer mod's statistics data.
+The Stats structure is returned by the [[Mods]] functions as part of the [[modio::Mod]] schema. They offer mod's statistics data.
 
 ```c++
 class Stats
