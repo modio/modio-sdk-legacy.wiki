@@ -9,7 +9,7 @@ struct ModioTag
 ```
 API schema: [Mod Tag Object](https://docs.mod.io/#mod-tag-object)
 
-C++ wrapper: [[Tag]]
+C++ wrapper: [[modio::Tag]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
