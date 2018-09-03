@@ -4,7 +4,7 @@
 void modioGetAllMetadataKVP(void* object, u32 mod_id, void (*callback)(void* object, ModioResponse response, ModioMetadataKVP* metadata_kvp_array, u32 metadata_kvp_array_size));
 ```
 
-Wrapped by: [[Metadata-key-value-pairs#getallmetadatakvp]]
+Wrapped by: [[Metadata-KVP#getallmetadatakvp]]
 
 API endpoint used: [Get All Mod KVP Metadata](https://docs.mod.io/#get-all-mod-kvp-metadata)
 
@@ -49,7 +49,7 @@ modioGetAllMetadataKVP(NULL, mod_id, &onGetAllMetadataKVP);
 void modioAddMetadataKVP(void* object, u32 mod_id, char** metadata_kvp_array, u32 metadata_kvp_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Metadata-key-value-pairs#addmetadatakvp]]
+Wrapped by: [[Metadata-KVP#addmetadatakvp]]
 
 API endpoint used: [Add Mod KVP Metadata](https://docs.mod.io/#add-mod-kvp-metadata)
 
@@ -98,7 +98,7 @@ modioAddMetadataKVP(NULL, mod_id, (char **)metadata_kvp_array, 1, &onAddMetadata
 void modioDeleteMetadataKVP(void* object, u32 mod_id, char** metadata_kvp_array, u32 metadata_kvp_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Metadata-key-value-pairs#deletemetadatakvp]]
+Wrapped by: [[Metadata-KVP#deletemetadatakvp]]
 
 API endpoint used: [Delete Mod KVP Metadata](https://docs.mod.io/#delete-mod-kvp-metadata)
 
