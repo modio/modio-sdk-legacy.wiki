@@ -79,6 +79,7 @@
     * [[Media (C compatible)]]
     * [[Subscriptions (C compatible)]]
     * [[Events (C compatible)]]
+    * [[Stats (C compatible)]]
     * [[Tags (C compatible)]]
     * [[Ratings (C compatible)]]
     * [[Metadata KVP (C compatible)]]
