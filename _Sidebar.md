@@ -14,7 +14,7 @@
   * [[Stats]]
   * [[Tags]]
   * [[Ratings]]
-  * [[Metadata key value pairs]]
+  * [[Metadata KVP]]
   * [[Dependencies]]
   * [[Comments]]
   * [[Reports]]
