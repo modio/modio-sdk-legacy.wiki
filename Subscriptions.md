@@ -1,7 +1,7 @@
-# subscribeMod
+# subscribeToMod
 
 ```c++
-void Instance::subscribeMod(u32 mod_id, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback);
+void Instance::subscribeToMod(u32 mod_id, const std::function<void(const modio::Response& response, const modio::Mod& mod)>& callback);
 ```
 
 API endpoint used: [Subscribe to Mod](https://docs.mod.io/#subscribe-to-mod)
@@ -25,7 +25,7 @@ Subscribe the authenticated user to a corresponding mod.
 ## Example
 
 ```c++
-modio_instance.subscribeMod(mod_id, [&](const modio::Response& response, const modio::Mod& mod)
+modio_instance.subscribeToMod(mod_id, [&](const modio::Response& response, const modio::Mod& mod)
 {
   if(response.code == 201)
   {
@@ -34,10 +34,10 @@ modio_instance.subscribeMod(mod_id, [&](const modio::Response& response, const m
 });
 ```
 
-# unsubscribeMod
+# unsubscribeFromMod
 
 ```c++
-void Instance::unsubscribeMod(u32 mod_id, const std::function<void(const modio::Response& response)>& callback);
+void Instance::unsubscribeFromMod(u32 mod_id, const std::function<void(const modio::Response& response)>& callback);
 ```
 
 API endpoint used: [Unsubscribe from Mod](https://docs.mod.io/#unsubscribe-to-mod)
@@ -60,7 +60,7 @@ Unsubscribe the authenticated user from the corresponding mod.
 ## Example
 
 ```c++
-modio_instance.unsubscribeMod(mod_id, [&](const modio::Response& response)
+modio_instance.unsubscribeFromMod(mod_id, [&](const modio::Response& response)
 {
   if(response.code == 204)
   {
