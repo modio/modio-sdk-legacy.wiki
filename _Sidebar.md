@@ -8,7 +8,7 @@
   * [[User Authentication]]
   * [[Mods]]
   * [[Modfiles]]
-  * [[Images and Media]]
+  * [[Media]]
   * [[Subscriptions]]
   * [[Events]]
   * [[Tags]]
