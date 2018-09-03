@@ -11,6 +11,7 @@
   * [[Media]]
   * [[Subscriptions]]
   * [[Events]]
+  * [[Stats]]
   * [[Tags]]
   * [[Ratings]]
   * [[Metadata key value pairs]]
