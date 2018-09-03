@@ -48,57 +48,6 @@ modioSetFilterLimit(&filter,3);
 modioGetAllMods(NULL,filter, &onGetAllMods);
 ```
 
-# modioGetUserMods
-
-```c++
-void modioGetUserMods(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioMod mods[], u32 mods_size));
-
-```
-
-Wrapped by: [[Mods#getusermods]]
-
-API endpoint used: [Get User Mods](https://docs.mod.io/#get-user-mods)
-
-Browse mods on mod.io, can be filtered using the [[ModioFilterCreator]].
-
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| object   | `void*` | Context parameter. |
-| filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
-| callback | `void (*callback)(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)` | Function called once the process finished. |
-
-## Callback parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| object    | `void*` | Context parameter. |
-| response  | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mods      | `ModioMod*` | [[ModioMod]] array containing the returned mods. |
-| mods_size | `u32` | Mod array size. |
-
-## Example
-
-```c++
-
-void onModsGet(void* object, ModioResponse response, ModioMod* mods, u32 mods_size)
-{
-  if(response.code == 200)
-  {
-    //Mods retrieved successfully
-  }
-}
-
-[...]
-
-ModioFilterCreator filter;
-modioInitFilter(&filter);
-modioSetFilterLimit(&filter,3);
-
-modioGetUserMods(NULL,filter, &onModsGet);
-```
-
 # modioGetMod
 
 ```c++
