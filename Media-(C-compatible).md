@@ -4,7 +4,7 @@
 void modioAddModLogo(void* object, u32 mod_id, char* logo_path, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Images and Media#modioaddmodlogo]]
+Wrapped by: [[Media#modioaddmodlogo]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
@@ -48,7 +48,7 @@ modioAddModLogo(NULL, mod_id, (char*)"ModExample/logo.png", &onAddModLogo);
 void modioAddModImages(void* object, u32 mod_id, char** image_paths_array, u32 image_paths_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Images and Media#modioaddmodimages]]
+Wrapped by: [[Media#modioaddmodimages]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
@@ -97,7 +97,7 @@ modioAddModImages(NULL, mod_id, images_array, 1, &onAddModImages);
 void modioAddModYoutubeLinks(void* object, u32 mod_id, char** youtube_links_array, u32 youtube_links_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Images and Media#modioaddmodyoutubelinks]]
+Wrapped by: [[Media#modioaddmodyoutubelinks]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
@@ -146,7 +146,7 @@ modioAddModYoutubeLinks(NULL, mod_id, youtube_links_array, 1, &onAddModYoutubeLi
 void modioAddModSketchfabLinks(void* object, u32 mod_id, char** sketchfab_links_array, u32 sketchfab_links_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Images and Media#modioaddmodsketchfablinks]]
+Wrapped by: [[Media#modioaddmodsketchfablinks]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
@@ -195,7 +195,7 @@ modioAddModSketchfabLinks(NULL, mod_id, sketchfab_links_array, 1, &onAddModSketc
 void modioDeleteModImages(void* object, u32 mod_id, char** image_paths_array, u32 image_paths_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Images and Media#modiodeletemodimages]]
+Wrapped by: [[Media#modiodeletemodimages]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
@@ -235,7 +235,7 @@ void onDeleteModImages(void* object, ModioResponse response)
 void modioDeleteModImages(void* object, u32 mod_id, char** image_paths_array, u32 image_paths_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Images and Media#modiodeletemodimages]]
+Wrapped by: [[Media#modiodeletemodimages]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
@@ -291,7 +291,7 @@ modioDeleteModImages(NULL, mod_id, images_array, 1, &onDeleteModImages);
 void modioDeleteModYoutubeLinks(void* object, u32 mod_id, char** youtube_links_array, u32 youtube_links_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Images and Media#modiodeletemodyoutubelinks]]
+Wrapped by: [[Media#modiodeletemodyoutubelinks]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
@@ -340,7 +340,7 @@ modioDeleteModYoutubeLinks(NULL, mod_id, youtube_links_array, 1, &onDeleteModYou
 void modioDeleteModSketchfabLinks(void* object, u32 mod_id, char** sketchfab_links_array, u32 sketchfab_links_array_size, void (*callback)(void* object, ModioResponse response));
 ```
 
-Wrapped by: [[Images and Media#modiodeletemodsketchfablinks]]
+Wrapped by: [[Media#modiodeletemodsketchfablinks]]
 
 API endpoint used: [Add Mod Media](https://docs.mod.io/#add-mod-media)
 
