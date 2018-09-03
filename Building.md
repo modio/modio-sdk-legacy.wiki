@@ -49,10 +49,10 @@ This will generate the import library `libmodio.a` and the dynamic library `libm
 Install the following dependencies:
 
     #Debian, Ubuntu
-    apt-get install g++ zlib1g-dev libcurl4-gnutls-dev
+    apt install cmake g++ zlib1g-dev libcurl4-gnutls-dev
 
     #Fedora
-    dnf install gcc-c++ libcurl-devel zlib-devel
+    dnf install cmake gcc-c++ libcurl-devel zlib-devel
 
 ### Build
 
