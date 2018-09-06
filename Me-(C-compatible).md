@@ -8,7 +8,7 @@ Wrapped by: [[Me#getauthenticateduser]]
 
 API endpoint used: [Get Authenticated User](https://docs.mod.io/#get-authenticated-user)
 
-Get the authenticated user details. Successful request will return a [[User]] Object.
+Get the authenticated user details. Successful request will return a [[ModioUser]] Object.
 
 ## Function parameters
 
