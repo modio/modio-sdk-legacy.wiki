@@ -1,5 +1,7 @@
 Object needed to create a [[modio::Modfile]] using the [[addModfile|Modfiles#addmodfile]] method.
 
+# ModfileCreator
+
 ```c++
 ModfileCreator::ModfileCreator()
 ```
