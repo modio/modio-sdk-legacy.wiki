@@ -1,5 +1,3 @@
-## Mod states
-
 | Name | Value | Description |
 | ---- | ---- | ----------- |
 | MODIO_MOD_UNDEFINED               | 0 | An error occurred. Review the logs for details. |
