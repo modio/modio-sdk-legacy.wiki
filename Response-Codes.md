@@ -1,4 +1,4 @@
-Response Codes indicates your last request result. They inform you if there was an error or everything worked fine. You can find them on your callbacks as part of the [[Response]] object param.
+Response Codes indicates your last request result. They inform you if there was an error or everything worked fine. You can find them on your callbacks as part of the [[modio::Response]] object param.
 
 **Example:**
 ```c++
