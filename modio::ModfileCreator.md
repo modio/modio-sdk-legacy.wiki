@@ -21,7 +21,7 @@ void ModfileCreator::setPath(const std::string& path)
 # setVersion
 
 ```c++
-void ModfileCreator::setVersion(const std::string& path version)
+void ModfileCreator::setVersion(const std::string& version)
 ```
 
 | Name | Type | Description |
@@ -31,7 +31,7 @@ void ModfileCreator::setVersion(const std::string& path version)
 # setChangelog
 
 ```c++
-void ModfileCreator::setChangelog(const std::string& path changelog)
+void ModfileCreator::setChangelog(const std::string& changelog)
 ```
 
 | Name | Type | Description |
