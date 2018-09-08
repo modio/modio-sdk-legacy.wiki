@@ -39,8 +39,8 @@ C compatible base object: [[ModioMod]]
 | id                    | `u32` | Unique mod identifier |
 | game_id               | `u32` | Unique game identifier |
 | status                | `u32` | Status of the mod. See [[Status]] |
-| visible               | `u32` | [[Mod visibility]] |
-| status                | `u32` | Mod [[Status]] |
+| visible               | `u32` | See [[Mod visibility]] |
+| maturity_option       | `u32` | See [[Maturitty option]] |
 | date_added            | `long` | Unix timestamp of date registered |
 | date_updated          | `long` | Unix timestamp of date last updated |
 | date_live             | `long` | Unix timestamp of date when set live |
