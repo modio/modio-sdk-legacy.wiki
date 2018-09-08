@@ -40,7 +40,7 @@ C compatible base object: [[ModioMod]]
 | game_id               | `u32` | Unique game identifier |
 | status                | `u32` | Status of the mod. See [[Status]] |
 | visible               | `u32` | See [[Mod visibility]] |
-| maturity_option       | `u32` | See [[Maturitty option]] |
+| maturity_option       | `u32` | See [[Maturity option]] |
 | date_added            | `long` | Unix timestamp of date registered |
 | date_updated          | `long` | Unix timestamp of date last updated |
 | date_live             | `long` | Unix timestamp of date when set live |
