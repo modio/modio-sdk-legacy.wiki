@@ -1,5 +1,3 @@
-# Debug level constants
-
 | Name | Value | Description |
 | ---- | ---- | ----------- |
 | `MODIO_DEBUGLEVEL_LOG` | 2 | Log debug level |
