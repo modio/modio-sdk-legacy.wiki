@@ -10,7 +10,7 @@ public:
 };
 ```
 
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
+API schema: [Media Object](https://docs.mod.io/#media-object)
 
 C compatible base object: [[ModioMedia]]
 
