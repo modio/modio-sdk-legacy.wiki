@@ -1,5 +1,3 @@
-## Sumbission option constants
-
 | Name | Value | Description |
 | ---- | ---- | ----------- |
 | `MODIO_MOD_UPLOADS_CONTROLED`     | 0 | Mod uploads must occur via a tool created by the game developers. |
