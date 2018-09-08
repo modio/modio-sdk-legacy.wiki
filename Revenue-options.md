@@ -1,5 +1,3 @@
-## Revenue options constants
-
 | Name | Value | Description |
 | ---- | ---- | ----------- |
 | `MODIO_ALL_OPTIONS_DISABLED`                       | 0 | All of the options below are disabled. |
