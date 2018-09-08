@@ -15,5 +15,5 @@ C compatible base object: [[ModioMetadataKVP]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| metakey   | `char*` | The key of the key-value pair. |
-| metavalue | `char*` | The value of the key-value pair. |
+| metakey   | `std::string` | The key of the key-value pair. |
+| metavalue | `std::string` | The value of the key-value pair. |
