@@ -1,5 +1,3 @@
-## Curation option constants
-
 | Name | Value | Description |
 | ---- | ---- | ----------- |
 | `MODIO_NO_CURATION`   | 0 | No curation: Mods are immediately available to play. |
