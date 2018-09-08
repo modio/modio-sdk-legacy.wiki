@@ -1,5 +1,3 @@
-## Presentation option constants
-
 | Name | Value | Description |
 | ---- | ---- | ----------- |
 | `MODIO_GRID_VIEW`  | 0 | Displays mods in a grid. |
