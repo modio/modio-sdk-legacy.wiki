@@ -2,9 +2,9 @@ Welcome to the mod.io SDK wiki. This wiki explains how to setup, use and build [
 
 ![](https://static.mod.io/v1/images/home/sdk.png)
 
-The SDK simplifies the mod.io integration, working as an intermediary. However, this can also be achieved by using the API directly or by using engine specific plugins, for more information visit our [Getting Started guide](https://github.com/DBolical/modioSDK/wiki/Getting-Started).
+The SDK simplifies the mod.io integration, working as an intermediary. However, this can also be achieved by using the API directly or by using engine specific plugins, for more information visit our [Getting Started guide](https://apps.mod.io/guides/getting-started).
 
-The mod.io SDK provides all the functionality needed to access the mod.io backend. See the [[Getting Started]] guide to start integrating the SDK on your project. Before diving into the SDK you should see if there is an [existing plugin](https://apps.mod.io/) for your specific engine. 
+The mod.io SDK provides all the functionality needed to access the mod.io backend. See the SDK [[Getting Started]] guide to start integrating the SDK on your project. Before diving into the SDK you should see if there is an [existing plugin](https://apps.mod.io/) for your specific engine. 
 
 # Testing Environment
 
