@@ -148,3 +148,39 @@ mod.editModfile(requested_mod.id, requested_mod.modfile.id, modfile_editor, [&](
   }
 });
 ```
+
+# deleteModfile
+
+```c++
+void Instance::deleteModfile(u32 mod_id, u32 modfile_id, const std::function<void(const modio::Response& response)>& callback)
+```
+
+API endpoint used: [Delete Mod File](https://docs.mod.io/#delete-mod-file)
+
+Delete a modfile.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id     | `u32` | Mod's unique identifier. |
+| modfile_id | `u32` | Modfile's unique identifier. |
+| callback   | `const std::function<void(const modio::Response& response)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+mod.deleteModfile(requested_mod.id, requested_mod.modfile.id, [&](const modio::Response& response)
+{
+  if(response.code == 204)
+  {
+    //Modfile successfully deleted
+  }
+});
+```
