@@ -194,8 +194,6 @@ void Instance::getUserModfiles(modio::FilterCreator& filter, const std::function
 
 API endpoint used: [Get User Modfiles](https://docs.mod.io/#get-user-modfiles)
 
-Get all mods the authenticated user added or is a team member of. Successful request will return a vector of [[modio::Mod]] Objects.
-
 Get all modfiles the authenticated user uploaded. Successful request will return a vector of [[modio::Modfile]] Objects.
 
 ## Function parameters
@@ -223,6 +221,45 @@ modio_instance.getUserModfiles(filter, [&](const modio::Response& response, cons
   if(response.code == 200)
   {
     //User modfiles successfully retrieved
+  }
+});
+```
+
+# getUserRatings
+
+```c++
+void Instance::getUserRatings(modio::FilterCreator& filter, const std::function<void(const modio::Response& response, const std::vector<modio::Rating> & ratings)>& callback);
+```
+
+API endpoint used: [Get User Ratings](https://docs.mod.io/#get-user-ratings)
+
+Get all mod rating's submitted by the authenticated user. Successful request will return a vector of [[modio::Rating]] Objects.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
+| callback       | `const std::function<void(const modio::Response& response, const std::vector<modio::Rating>& ratings)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+| ratings  | `const std::vector<modio::Rating>&` | [[modio::Rating]] object vector. |
+
+## Example
+
+```c++
+modio::FilterCreator filter_creator;
+filter_creator.setFilterLimit(3);
+
+modio_instance.getUserRatings(filter, [&](const modio::Response& response, const std::vector<modio::Rating> & ratings)
+{
+  if(response.code == 200)
+  {
+    //User ratings successfully retrieved
   }
 });
 ```
