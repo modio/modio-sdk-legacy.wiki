@@ -14,7 +14,7 @@ public:
 };
 ```
 
-API schema: [Rating](https://docs.mod.io/#rating-object)
+API schema: [Rating Object](https://docs.mod.io/#rating-object)
 
 C compatible base object: [[ModioRating]]
 
