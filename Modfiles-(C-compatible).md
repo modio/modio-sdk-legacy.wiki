@@ -197,3 +197,47 @@ modioSetModfileChangelog(&modfile_editor,(char*)"Stuff was changed on this mod v
 
 modioEditModfile(NULL, mod.id, modfile.id, modfile_editor, &onModfileEdited);
 ```
+
+# modioDeleteModfile
+
+```c++
+void modioDeleteModfile(void* object, u32 mod_id, u32 modfile_id, void (*callback)(void* object, ModioResponse response));
+```
+
+C++ wrapper: [[Modfiles#deletemodfile]]
+
+API endpoint used: [Delete Mod File](https://docs.mod.io/#delete-mod-file)
+
+Delete a modfile.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object          | `void*` | Mod's unique identifier. |
+| mod_id          | `u32` | Mod's unique identifier. |
+| modfile_id      | `u32` | Modfile's unique identifier. |
+| callback   | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Mod's unique identifier. |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+void onDeleteModfile(void* object, ModioResponse response, ModioModfile modfile)
+{
+  if(response.code == 204)
+  {
+    //Modfile deleted successfully
+  }
+}
+
+[...]
+
+modioDeleteModfile(NULL, mod.id, modfile.id, &onDeleteModfile);
+```
