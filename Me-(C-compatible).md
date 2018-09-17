@@ -263,7 +263,7 @@ Get all modfiles the authenticated user uploaded. Successful request will return
 | ---- | ---- | ----------- |
 | object        | `void*` | Context parameter. |
 | response      | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| modfiles      | `ModioMofile[]` | [[ModioModfile]] array. |
+| modfiles      | `ModioModfile[]` | [[ModioModfile]] array. |
 | modfiles_size | `u32` | Modfile array size. |
 
 ## Example
@@ -284,4 +284,53 @@ modioInitFilter(&filter);
 modioSetFilterLimit(&filter,3);
 
 modioGetUserModfiles(NULL, filter, &onGetUserModfiles);
+```
+
+# modioGetUserRatings
+
+```c++
+void modioGetUserRatings(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioRating ratings[], u32 ratings_size));
+```
+
+Wrapped by: [[Me#getuserratings]]
+
+API endpoint used: [Get User Ratings](https://docs.mod.io/#get-user-ratings)
+
+Get all mod rating's submitted by the authenticated user. Successful request will return an array of [[ModioRating]] Objects.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object   | `void*` | Context parameter. |
+| filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioRating ratings[], u32 ratings_size)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object       | `void*` | Context parameter. |
+| response     | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
+| ratings      | `ModioRating[]` | [[ModioRating]] array. |
+| ratings_size | `u32` | Rating array size. |
+
+## Example
+
+```c++
+void onGetUserRatings(void* object, ModioResponse response, ModioRating* rating, u32 ratings_size)
+{
+  if(response.code == 200)
+  {
+    //User ratings retrieved successfully
+  }
+}
+
+[...]
+
+ModioFilterCreator filter;
+modioInitFilter(&filter);
+modioSetFilterLimit(&filter,3);
+
+modioGetUserRatings(NULL, filter, &onGetUserRatings);
 ```
