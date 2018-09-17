@@ -28,15 +28,15 @@ Submit a positive or negative rating for a mod.
 ## Example
 
 ```c++
-void onAddModRating(void* object, ModioResponse response)
+void onAddModRating(void *object, ModioResponse response)
 {
-  if(response.code == 201)
+  if (response.code == 201)
   {
-    //Mod rating added
+    // Mod rating added
   }
 }
 
 [...]
 
-modioUnsubscribeMod(NULL, mod_id, &onAddModRating);
+modioAddModRating(NULL, mod_id, true, &onAddModRating);
 ```
