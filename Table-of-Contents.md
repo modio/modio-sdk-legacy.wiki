@@ -5,14 +5,19 @@
   * [[User Authentication]]: Login using our simple email authentication flow.
   * [[Mods]]: Browse, Download, create, update and delete mods.
   * [[Modfiles]]: Upload and edit modfiles.
-  * [[Images and Media]]: Upload, edit and download images and media in mod.io.
-  * [[Tags]]: Manage mod's tags.
+  * [[Media]]: Upload, edit and download images and media in mod.io.
+  * [[Subscribe]]: Subscribe to mods to automatically install them.
   * [[Events]]: Query and listen to game and mod events.
-  * [[Me]]: Query games and mods related to the authenticated user.
-  * [[Downloads]]: Install, uninstall and manage the mod download queue.
+  * [[Stats]]: Retrieve mod stats.
+  * [[Tags]]: Manage mod's tags.
+  * [[Ratings]]: Add ratings for mods.
+  * [[Metadata KPV]]: Manage metadata key value pairs for mods.
   * [[Dependencies]]: Manage mod's soft dependencies.
   * [[Comments]]: Get and delete comments.
   * [[Reports]]: Report content violating the terms of use.
+  * [[Me]]: Query games and mods related to the authenticated user.
+  * [[Downloads]]: Install, uninstall and manage the mod download queue.
+  * [[Upload]]: Upload and manage the mod upload queue.
 * **Creators:** Customizables that help us creating filters and objects.
   * [[modio::FilterCreator]]
   * [[modio::ModCreator]]
