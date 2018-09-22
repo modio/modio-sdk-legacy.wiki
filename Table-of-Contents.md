@@ -17,7 +17,7 @@
   * [[Reports]]: Report content violating the terms of use.
   * [[Me]]: Query games and mods related to the authenticated user.
   * [[Downloads]]: Install, uninstall and manage the mod download queue.
-  * [[Upload]]: Upload and manage the mod upload queue.
+  * [[Uploads]]: Upload and manage the mod upload queue.
 * **Creators:** Customizables that help us creating filters and objects.
   * [[modio::FilterCreator]]
   * [[modio::ModCreator]]
