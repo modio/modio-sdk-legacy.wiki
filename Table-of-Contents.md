@@ -6,12 +6,12 @@
   * [[Mods]]: Browse, Download, create, update and delete mods.
   * [[Modfiles]]: Upload and edit modfiles.
   * [[Media]]: Upload, edit and download images and media in mod.io.
-  * [[Subscribe]]: Subscribe to mods to automatically install them.
+  * [[Subscriptions]]: Subscribe to mods to automatically install them.
   * [[Events]]: Query and listen to game and mod events.
   * [[Stats]]: Retrieve mod stats.
   * [[Tags]]: Manage mod's tags.
   * [[Ratings]]: Add ratings for mods.
-  * [[Metadata KPV]]: Manage metadata key value pairs for mods.
+  * [[Metadata KVP]]: Manage metadata key value pairs for mods.
   * [[Dependencies]]: Manage mod's soft dependencies.
   * [[Comments]]: Get and delete comments.
   * [[Reports]]: Report content violating the terms of use.
