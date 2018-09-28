@@ -84,7 +84,7 @@ modio_instance.getModfile(mod_id, modfile_id, [&](const modio::Response& respons
 void Instance::addModfile(u32 mod_id, modio::ModfileCreator& modfile_creator)
 ```
 
-API endpoint used: [Add Mod File](https://docs.mod.io/#add-mod-file)
+API endpoint used: [Add Mod File](https://docs.mod.io/#add-modfile)
 
 Uploads a file to a corresponding mod. 
 
