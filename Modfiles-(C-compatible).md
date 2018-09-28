@@ -103,7 +103,7 @@ void modioAddModfile(void* object, u32 mod_id, ModioModfileCreator* modfile_crea
 
 C++ wrapper: [[Modfiles#addmodfile]]
 
-API endpoint used: [Add Mod File](https://docs.mod.io/#add-mod-file)
+API endpoint used: [Add Mod File](https://docs.mod.io/#add-modfile)
 
 Uploads a file to a corresponding mod.
 
