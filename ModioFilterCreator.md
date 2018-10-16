@@ -63,6 +63,21 @@ Full-text search is a lenient search filter that is only available if the object
 | filter | ModioFilterCreator* | [[ModioFilterCreator]] object to be customized |
 | text | char* | Searched text |
 
+# modioSetFilterCacheMaxAgeSeconds
+
+```c++
+void modioSetFilterCacheMaxAgeSeconds(ModioFilterCreator* filter, u32 max_age_seconds)
+```
+
+API filtering parameter: N/A
+
+Maximum time in seconds that a fetched response will be allowed to be reused from the local cache.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| filter          | ModioFilterCreator* | [[ModioFilterCreator]] object to be customized |
+| max_age_seconds | u32 | Maximum cache age allowed. |
+
 # modioAddFilterLikeField
 
 ```c++
