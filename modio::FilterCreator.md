@@ -59,6 +59,20 @@ Full-text search is a lenient search filter that is only available if the object
 | ---- | ---- | ----------- |
 | text | `const std::string&` | Searched text. |
 
+# setCacheMaxAgeSeconds
+
+```c++
+void FilterCreator::setCacheMaxAgeSeconds(u32 max_age_seconds)
+```
+
+API filtering parameter: N/A
+
+Maximum time in seconds that a fetched response will be allowed to be reused from the local cache.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| max_age_seconds | `u32` | Cache max age allowed. |
+
 # addFieldValue
 
 ```c++
