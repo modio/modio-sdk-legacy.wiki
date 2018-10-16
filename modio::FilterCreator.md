@@ -71,7 +71,7 @@ Maximum time in seconds that a fetched response will be allowed to be reused fro
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| max_age_seconds | `u32` | Cache max age allowed. |
+| max_age_seconds | `u32` | Maximum cache age allowed. |
 
 # addFieldValue
 
