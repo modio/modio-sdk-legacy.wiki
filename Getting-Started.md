@@ -114,3 +114,13 @@ CFLAGS=-Wall -std=c++11
 all: main.cpp
 	$(CC) $(CFLAGS) main.cpp -o example -I ./include libmodio.dylib -Wl,-rpath .
 ```
+
+# Static linking
+
+Static binaries are also provided under the `static/` lib directory. The following adjustments should be made when compiling statically.
+
+## Windows
+
+* Define the `MODIO_STATICLIB` preprocessor flag
+* Link the following dependencies from the base visual studio libraries `ws2_32.lib wldap32.lib advapi32.lib kernel32.lib comdlg32.lib crypt32.lib normaliz.lib`
+* Link the following dependencies provided by the SDK `lib/MSVC/x86/libcurl_a.lib` and `lib/MSVC/x86/zlib.lib`
