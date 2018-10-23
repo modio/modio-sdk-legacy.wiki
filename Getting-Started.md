@@ -124,3 +124,7 @@ Static binaries are also provided under the `static/` lib directory. The followi
 * Define the `MODIO_STATICLIB` and `CURL_STATICLIB` preprocessor flag. _Under Properties > C/C++ > Preprocessor Definitions_
 * Link the following dependencies from the base visual studio libraries `ws2_32.lib wldap32.lib advapi32.lib kernel32.lib comdlg32.lib crypt32.lib normaliz.lib`. _(Under Properties > Linker > Input > Additional Dependencies)_
 * Link the following dependencies provided by the SDK `lib/MSVC/x86/libcurl_a.lib` and `lib/MSVC/x86/zlib.lib`. _(Again under Properties > Linker > Input > Additional Dependencies)_
+
+## Linux and Macos
+
+* Link curl and zlib by adding the following link flags: `-lcurl` and `-lz`.
