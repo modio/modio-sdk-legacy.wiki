@@ -77,3 +77,13 @@ Install the build essentials shipped with XCode.
     make
 
 This will generate the shared library `libmodio.dylib` library.
+
+# Static linking
+
+This article refers to building mod.io as a static library. If instead you want to link a precompiled library please refer to the [Getting Started Guide](https://github.com/DBolical/modioSDK/wiki/Getting-Started#static-linking).
+
+The CMake setup will build the SDK dynamically by default. To build it statically you have to set the `mode` cache variable to `static`. For example:
+
+    cmake -D mode=static ..
+
+This will generate the `modio.lib` or `modio.a` static library depending on your target.
