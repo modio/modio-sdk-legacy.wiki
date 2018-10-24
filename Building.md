@@ -86,4 +86,4 @@ The CMake setup will build the SDK dynamically by default. To build it staticall
 
     cmake -D mode=static ..
 
-This will generate the `modio.lib` or `modio.a` static library depending on your target.
+This will generate the `modio.lib` or `libmodio.a` static library depending on your target.
