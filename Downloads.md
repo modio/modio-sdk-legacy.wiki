@@ -21,15 +21,15 @@ modio_instance.downloadMod(mod_id);
 # modioInstallDownloadedMods
 
 ```c++
-void Instance::modioInstallDownloadedMods()
+void Instance::installDownloadedMods()
 ```
 
-Extracts and installs all mods downloaded either by automatic installs or by calling [[installMod]].
+Extracts and installs all mods downloaded either by automatic installs or by calling [downloadMod](#downloadMod).
 
 ## Example
 
 ```c++
-modio_instance.modioInstallDownloadedMods();
+modio_instance.installDownloadedMods();
 ```
 
 # uninstallMod
