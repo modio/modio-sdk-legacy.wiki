@@ -1,12 +1,12 @@
-# modioInstallMod
+# modioDownloadMod
 
 ```c++
-void modioInstallMod(u32 mod_id);
+void modioDownloadMod(u32 mod_id);
 ```
 
-C++ wrapper: [[Downloads#installmod]]
+C++ wrapper: [[Downloads#downloadmod]]
 
-Adds the corresponding mod to download queue to be installed locally.
+Adds the corresponding mod to download queue to be downloaded locally. Once downloaded it will trigger the download listener that can be set by calling the [modioSetDownloadListener](#modioSetDownloadListener) function, mods will be installed automatically on startup when calling `modioInit()` or by manually calling [modioInstallDownloadedMods](#modioInstallDownloadedMods).
 
 ## Function parameters
 
@@ -14,10 +14,26 @@ Adds the corresponding mod to download queue to be installed locally.
 | ---- | ---- | ----------- |
 | mod_id | `u32` | Mod's unique identifier. |
 
-## Examples
+## Example
 
 ```c++
-modioInstallMod(mod_id);
+modioDownloadMod(mod_id);
+```
+
+# modioInstallDownloadedMods
+
+```c++
+void modioInstallDownloadedMods();
+```
+
+C++ wrapper: [[Downloads#installdownloadedmods]]
+
+Extracts and installs all mods downloaded either by automatic installs or by calling [modioDownloadMod](#modioDownloadMod).
+
+## Example
+
+```c++
+modioInstallDownloadedMods();
 ```
 
 # modioUninstallMod
@@ -36,7 +52,7 @@ Removes the corresponding mod from the local storage.
 | ---- | ---- | ----------- |
 | mod_id | `u32` | Mod's unique identifier. |
 
-## Examples
+## Example
 
 ```c++
 modioUninstallMod(mod_id);
@@ -52,7 +68,7 @@ C++ wrapper: [[Downloads#pausedownloads]]
 
 Pauses the current downloads. The state of the download queue is stored to it can be continued even after the mod.io SDK is shutdown.
 
-## Examples
+## Example
 
 ```c++
 modioPauseDownloads();
@@ -68,7 +84,7 @@ C++ wrapper: [[Downloads#resumedownloads]]
 
 Resumes the downloads after a pause.
 
-## Examples
+## Example
 
 ```c++
 modioResumeDownloads();
@@ -90,7 +106,7 @@ Puts the corresponding mod download to the front of the download queue.
 | ---- | ---- | ----------- |
 | mod_id | `u32` | Mod's unique identifier. |
 
-## Examples
+## Example
 
 ```c++
 modioPrioritizeModDownload(mod_id);
@@ -119,7 +135,7 @@ Registers a function to be called every time a mod is installed.
 | response_code | `u32` | Response code from mod.io backend. See [[Response Codes]]. |
 | mod_id        | `u32` | Id of the mod that was just installed. |
 
-## Examples
+## Example
 
 ```c++
 void onModInstalled(u32 response_code, u32 mod_id)
@@ -145,7 +161,7 @@ C++ wrapper: n/a
 
 Returns the size of the download queue.
 
-## Examples
+## Example
 
 ```c++
 u32 queue_size = modioGetModDownloadQueueCount();
@@ -167,7 +183,7 @@ Returns an array of [[ModioQueuedModDownload]] objects which represents the mods
 | ---- | ---- | ----------- |
 | download_queue | `ModioQueuedModDownload*` | Array where the contents of the queue will be copied. |
 
-## Examples
+## Example
 
 ```c++
 u32 queue_size = modioGetModDownloadQueueCount();
@@ -189,7 +205,7 @@ C++ wrapper: [[Downloads#getallinstalledmodssize]]
 
 Returns the amounts of mods installed locally.
 
-## Examples
+## Example
 
 ```c++
 u32 installed_mods_size = modioGetAllInstalledModsCount();
@@ -211,7 +227,7 @@ Returns an array of [[ModioInstalledMod]] objects which represents the mods that
 | ---- | ---- | ----------- |
 | installed_mods | `ModioInstalledMod*` | Array where the contents of the installed mods data will be copied. |
 
-## Examples
+## Example
 
 ```c++
 u32 installed_mods_size = modioGetallInstalledModsCount();
@@ -239,7 +255,7 @@ Returns the state of the corresponding mod, see [[Mod states]].
 | ---- | ---- | ----------- |
 | mod_id | `u32` | Mod's unique identifier. |
 
-## Examples
+## Example
 
 ```c++
 u32 mod_state = modioGetModState(mod_id);
