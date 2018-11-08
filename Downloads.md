@@ -12,7 +12,7 @@ Adds the corresponding mod to download queue to be downloaded locally. Once down
 | ---- | ---- | ----------- |
 | mod_id | `u32` | Mod's unique identifier. |
 
-## Examples
+## Example
 
 ```c++
 modio_instance.downloadMod(mod_id);
@@ -26,7 +26,7 @@ void Instance::modioInstallDownloadedMods()
 
 Extracts and installs all mods downloaded either by automatic installs or by calling [[installMod]].
 
-## Examples
+## Example
 
 ```c++
 modio_instance.modioInstallDownloadedMods();
@@ -46,7 +46,7 @@ Removes the corresponding mod from the local storage.
 | ---- | ---- | ----------- |
 | mod_id | `u32` | Mod's unique identifier. |
 
-## Examples
+## Example
 
 ```c++
 modio_instance.uninstallMod(mod_id);
@@ -60,7 +60,7 @@ void Instance::pauseDownloads()
 
 Pauses the current downloads. The state of the download queue is stored to it can be continued even after the mod.io SDK is shutdown.
 
-## Examples
+## Example
 
 ```c++
 modio_instance.pauseDownloads();
@@ -74,7 +74,7 @@ void Instance::resumeDownloads()
 
 Resumes the downloads after a pause.
 
-## Examples
+## Example
 
 ```c++
 modio_instance.resumeDownloads();
@@ -94,7 +94,7 @@ Puts the corresponding mod download to the front of the download queue.
 | ---- | ---- | ----------- |
 | mod_id | `u32` | Mod's unique identifier. |
 
-## Examples
+## Example
 
 ```c++
 modio_instance.prioritizeModDownload(mod_id);
@@ -121,7 +121,7 @@ Registers a function to be called every time a mod is installed.
 | response_code | `u32` | Response code from mod.io backend. See [[Response Codes]]. |
 | mod_id        | `u32` | Id of the mod that was just installed. |
 
-## Examples
+## Example
 
 ```c++
 modio_instance.setDownloadListener([&](u32 response_code, u32 mod_id) {
@@ -140,7 +140,7 @@ std::list<QueuedModDownload*> Instance::getModDownloadQueue();
 
 Returns a `std::list` of [[modio::QueuedModDownload]] objects which represents the mods that are currently queued to be installed.
 
-## Examples
+## Example
 
 ```c++
 std::list<modio::QueuedModDownload *> mod_download_queue = modio_instance.getModDownloadQueue();
@@ -154,7 +154,7 @@ std::vector<modio::InstalledMod> Instance::getAllInstalledMods();
 
 Returns a `std::vector` of [[modio::InstalledMod]] objects which represents the mods that are locally installed.
 
-## Examples
+## Example
 
 ```c++
 std::vector installed_mods = modio_instance.getAllInstalledMods();
@@ -168,7 +168,7 @@ u32 Instance::getModState(u32 mod_id);
 
 Returns the state of the corresponding mod, see [[Mod states]].
 
-## Examples
+## Example
 
 ```c++
 u32 mod_state = modio_instance.getModState(mod_id);
