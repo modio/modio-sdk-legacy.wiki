@@ -4,7 +4,7 @@
 void Instance::downloadMod(u32 mod_id)
 ```
 
-Adds the corresponding mod to download queue to be downloaded locally. Once downloaded it will trigger the download listener that can be set by calling the [setDownloadListener](#setDownloadListener) function, mods will be installed automatically on startup when calling `modio_instance.init()` or by manually calling [modioInstallDownloadedMods](#modioInstallDownloadedMods).
+Adds the corresponding mod to download queue to be downloaded locally. Once downloaded it will trigger the download listener that can be set by calling the [setDownloadListener](#setDownloadListener) function, mods will be installed automatically on startup when calling `modio_instance.init()` or by manually calling [installDownloadedMods](#installDownloadedMods).
 
 ## Function parameters
 
@@ -18,7 +18,7 @@ Adds the corresponding mod to download queue to be downloaded locally. Once down
 modio_instance.downloadMod(mod_id);
 ```
 
-# modioInstallDownloadedMods
+# installDownloadedMods
 
 ```c++
 void Instance::installDownloadedMods()
