@@ -7,6 +7,7 @@
 | MODIO_MOD_DOWNLOADING             | 4 | The mod is being downloaded. |
 | MODIO_MOD_PAUSING                 | 5 | The mod download is being paused. |
 | MODIO_MOD_PAUSED                  | 6 | The mod download is paused. |
-| MODIO_MOD_EXTRACTING              | 7 | The mod download is finished, the installation is in progress. |
-| MODIO_MOD_INSTALLED               | 8 | The mod is installed locally. |
-| MODIO_PRIORITIZING_OTHER_DOWNLOAD | 9 | The mod is currently waiting for the current download to pause in order to get prioritized. |
+| MODIO_MOD_INSTALLED               | 7 | The mod is installed locally. |
+| MODIO_PRIORITIZING_OTHER_DOWNLOAD | 8 | The mod is currently waiting for the current download to pause in order to get prioritized. |
+| MODIO_MOD_STARTING_UPLOAD         | 9 | The mod upload just started. |
+| MODIO_MOD_UPLOADING               | 10 | The mod is currently being uploaded. |
