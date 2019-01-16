@@ -26,9 +26,9 @@ Browse mods on mod.io, can be filtered using the [[modio::FilterCreator]].
 
 ```c++
 modio::FilterCreator filter_creator;
-filter_creator.setFilterLimit(3);
-filter_creator.addFilterLikeField("name", "Example Mod");
-filter_creator.addFilterLikeField("description", "This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
+filter_creator.setLimit(3);
+filter_creator.addLikeField("name", "Example Mod");
+filter_creator.addLikeField("description", "This mod description was added via the SDK examples. This mod description was added via the SDK examples.");
 
 modio_instance.getAllMods(filter_creator, [&](const modio::Response& response, const std::vector<modio::Mod> & mods)
 {
