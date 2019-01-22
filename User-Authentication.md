@@ -2,7 +2,7 @@ We authenticate users via a simple email verification flow - which is used to ge
 
 # Email authentication flow
 
-To authenticate a user, you will have to ask for their email and then for the 5-digit security code sent to their email. To do so, first call [emailRequest](#emailrequest) to send the email and then [emailExchange](#emailexchange) to exchange the security code for an access token that will be handled internally by the SDK so you won't need to deal with it.
+Authentication occurs by asking for their email and then for the 5-digit security code sent to their email. To do so, first call [emailRequest](#emailrequest) to send the email and then [emailExchange](#emailexchange) to exchange the security code for an access token that will be handled internally by the SDK so you won't need to deal with it.
 
 ![](https://static.mod.io/v1/images/home/email.png)
 
