@@ -1,10 +1,10 @@
-This page explains how to setup mod.io SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for MacOS. Also, you can take a look at our [Sample Projects](https://github.com/DBolical/modioSDK/tree/master/examples/sample-projects) showing the minimum setup required to start using mod.io on specific compilers.
+This page explains how to setup mod.io SDK into your game. Visual C++ and MinGW are supported for Windows, GCC for Linux and Clang for MacOS. Also, you can take a look at our [Sample Projects](https://github.com/modio/SDK/tree/master/examples/sample-projects) showing the minimum setup required to start using mod.io on specific compilers.
 
 ![](https://static.mod.io/v1/images/home/sdk-setup-color.png)
 
 # Step 1: Download the SDK
 
-Download the latest version of the SDK from [the github releases page](https://github.com/DBolical/modioSDK/releases) or from the [mod.io website](https://apps.mod.io/sdk), it provides all the files needed to integrate mod.io into your game or modding tool.
+Download the latest version of the SDK from [the github releases page](https://github.com/modio/SDK/releases) or from the [mod.io website](https://apps.mod.io/sdk), it provides all the files needed to integrate mod.io into your game or modding tool.
 
 # Step 2: Link the Libraries
 
@@ -58,7 +58,7 @@ int main()
 }
 ```
 
-Now that mod.io has been integrated into your project, please refer to the [[mod.io documentation|Home]] and [Code Samples](https://github.com/DBolical/modioSDK/tree/master/examples/code-samples) in order to customize your integration.
+Now that mod.io has been integrated into your project, please refer to the [[mod.io documentation|Home]] and [Code Samples](https://github.com/modio/SDK/tree/master/examples/code-samples) in order to customize your integration.
 
 # Compliation Examples
 

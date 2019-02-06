@@ -68,7 +68,7 @@ Mods can not be permanently deleted but they can be archived so its only seen by
 
 # Examples
 
-Each method in the documentation displays an example but  If you want a complete working example you could go to the [official examples list](https://github.com/DBolical/modioSDK/tree/master/examples/code-samples/c%2B%2B).
+Each method in the documentation displays an example but  If you want a complete working example you could go to the [official examples list](https://github.com/modio/SDK/tree/master/examples/code-samples/c%2B%2B).
 
 # Errors and Logging
 
