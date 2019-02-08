@@ -76,7 +76,7 @@ modio_instance.emailExchange("50AD4", [&](const modio::Response& response)
 });
 ```
 
-## isLoggedIn
+# isLoggedIn
 
 Returns true if the user is logged in, otherwise returns false.
 
@@ -84,7 +84,7 @@ Returns true if the user is logged in, otherwise returns false.
 bool Instance::isLoggedIn()
 ```
 
-## getCurrentUser
+# getCurrentUser
 
 Returns a [[modio::User]] object corresponding to the current user logged in.
 
@@ -104,7 +104,7 @@ if(modio_instance.isLoggedIn())
 }
 ```
 
-## logout
+# logout
 
 Logs out the user from mod.io.
 
