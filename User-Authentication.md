@@ -84,6 +84,26 @@ Returns true if the user is logged in, otherwise returns false.
 bool Instance::isLoggedIn()
 ```
 
+## getCurrentUser
+
+Returns a [[modio::User]] object corresponding to the current user logged in.
+
+```c++
+modio::User Instance::getCurrentUser()
+```
+
+# Example
+
+```c++
+if(modio_instance.isLoggedIn())
+{
+  std::cout << "Logged in as " << modio_instance.getCurrentUser().username << std::endl;
+}else
+{
+  std::cout << "You are not logged in." << std::endl;    
+}
+```
+
 ## logout
 
 Logs out the user from mod.io.
