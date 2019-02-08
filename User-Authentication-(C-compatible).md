@@ -93,6 +93,26 @@ C++ wrapper: [[User Authentication#isloggedin]]
 
 Returns true if the user is logged in, otherwise returns false.
 
+# modioGetCurrentUser
+
+```c++
+const struct ModioUser modioGetCurrentUser();
+```
+
+Returns a [[ModioUser]] object corresponding to the current user logged in.
+
+## Example
+
+```c++
+if(modioIsLoggedIn())
+{
+    printf("Logged in as %s\n", modioGetCurrentUser().username);
+}else
+{
+  printf("You are not logged in.\n");    
+}
+```
+
 # modioLogout
 
 ```c++
