@@ -92,7 +92,7 @@ Returns a [[modio::User]] object corresponding to the current user logged in.
 modio::User Instance::getCurrentUser()
 ```
 
-# Example
+## Example
 
 ```c++
 if(modio_instance.isLoggedIn())
