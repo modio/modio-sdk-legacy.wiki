@@ -196,7 +196,6 @@ void onModEdited(void* object, ModioResponse response, ModioMod mod)
 
 ModioModEditor mod_editor;
 modioInitModEditor(&mod_editor);
-modioSetModEditorLogoPath(&mod_editor, (char*)"ModExample/logo.png");
 modioSetModEditorName(&mod_editor, (char*)"Update Example");
 modioSetModEditorHomepage(&mod_editor, (char*)"http://www.updated.com");
 modioSetModEditorSummary(&mod_editor, (char*)"Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples. Mod updated via the SDK examples.");
