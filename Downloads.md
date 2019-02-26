@@ -106,20 +106,20 @@ modio_instance.prioritizeModDownload(mod_id);
 void Instance::setDownloadListener(const std::function<void(u32 response_code, u32 mod_id)> &callback);
 ```
 
-Registers a function to be called every time a mod is installed.
+Registers a function to be called every time a mod finished downloading.
 
 ## Function parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| callback | const std::function<void(u32 response_code, u32 mod_id)>& | Function to be called every time a mod is installed. |
+| callback | const std::function<void(u32 response_code, u32 mod_id)>& | Function to be called every time a mod finished downloading. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response_code | `u32` | Response code from mod.io backend. See [[Response Codes]]. |
-| mod_id        | `u32` | Id of the mod that was just installed. |
+| mod_id        | `u32` | Id of the mod that was just downloaded. |
 
 ## Example
 
@@ -127,7 +127,7 @@ Registers a function to be called every time a mod is installed.
 modio_instance.setDownloadListener([&](u32 response_code, u32 mod_id) {
   if (response_code == 200)
   {
-    //Mod successfully installed
+    //Mod successfully downloaded
   }
 });
 ```
@@ -138,7 +138,7 @@ modio_instance.setDownloadListener([&](u32 response_code, u32 mod_id) {
 std::list<QueuedModDownload*> Instance::getModDownloadQueue();
 ```
 
-Returns a `std::list` of [[modio::QueuedModDownload]] objects which represents the mods that are currently queued to be installed.
+Returns a `std::list` of [[modio::QueuedModDownload]] objects which represents the mods that are currently queued to be downloaded.
 
 ## Example
 
