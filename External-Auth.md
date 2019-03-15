@@ -72,3 +72,40 @@ modio_instance.steamAuth(rgubTicket, cubTicket, [&](const modio::Response &respo
   }
 });
 ```
+
+# linkExternalAccount
+
+```c++
+void Instance::linkExternalAccount(u32 service, const std::string &service_id, const std::string &email, const std::function<void(const modio::Response &)> &callback)
+```
+
+API endpoint used: [Link External Account](https://docs.mod.io/#link-external-account)
+
+Connect an external account (i.e. Steam and GOG documented above) with the authenticated user's e-mail address. When calling this endpoint you must provide authenticated user's ID of their external account. If we have a matching external account saved for that user, a Successful request will which means the user will have to check the supplied e-mail address to link the external account to the respective e-mail address.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| service    | `u32` | The [[ExternalService]] constant where the user's account originates. |
+| service_id | `std::string` | The external service user id. |
+| email      | `std::string` | The e-mail address to link to the authenticated user's account. |
+| callback   | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+modio_instance.linkExternalAccount(MODIO_SERVICE_STEAM, "76561198071708793", "john@doe.com", [&](const modio::Response &response)
+{
+  if (response.code == 200)
+  {
+    //Account linked successfully
+  }
+});
+```
