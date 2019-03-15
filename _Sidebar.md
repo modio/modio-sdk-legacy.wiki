@@ -92,6 +92,7 @@
     * [[Downloads (C compatible)]]
     * [[Uploads (C compatible)]]
     * [[Logs (C compatible)]]
+    * [[External Auth (C compatible)]]
   * Creators
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
