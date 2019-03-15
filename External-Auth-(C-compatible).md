@@ -6,7 +6,7 @@ void modioGalaxyAuth(void* object, char* appdata, void (*callback)(void* object,
 
 API endpoint used: [Authenticate via GOG Galaxy](https://docs.mod.io/#authenticate-via-gog-galaxy)
 
-C++ wrapper: [[Exteral Auth#galaxyauth]]
+C++ wrapper: [[External Auth#galaxyauth]]
 
 Request an access token on behalf of a GOG Galaxy user. To use this functionality you must supply your games encrypted app ticket key supplied by GOG Galaxy, in the Edit > Options page of your games profile on mod.io.
 
@@ -48,7 +48,7 @@ void modioSteamAuth(void* object, unsigned char* rgubTicket, u32 cubTicket, void
 
 API endpoint used: [Authenticate via Steam](https://docs.mod.io/#authenticate-via-steam)
 
-C++ wrapper: [[Exteral Auth#steamauth]]
+C++ wrapper: [[External Auth#steamauth]]
 
 Request an access token on behalf of a Steam user. To use this functionality you must supply your games encrypted app ticket key supplied by Steamworks, in the Edit > Options page of your games profile on mod.io.
 
@@ -91,7 +91,7 @@ void modioLinkExternalAccount(void* object, u32 service, char* service_id, char*
 
 API endpoint used: [Link External Account](https://docs.mod.io/#link-external-account)
 
-C++ wrapper: [[Exteral Auth#linkexternalaccount]]
+C++ wrapper: [[External Auth#linkexternalaccount]]
 
 Connect an external account (i.e. Steam and GOG documented above) with the authenticated user's e-mail address. When calling this endpoint you must provide authenticated user's ID of their external account. If we have a matching external account saved for that user, a Successful request will which means the user will have to check the supplied e-mail address to link the external account to the respective e-mail address.
 
