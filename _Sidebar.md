@@ -21,6 +21,7 @@
   * [[Me]]
   * [[Downloads]]
   * [[Uploads]]
+  * [[External Auth]]
 * Creators
   * [[modio::FilterCreator]]
   * [[modio::ModCreator]]
