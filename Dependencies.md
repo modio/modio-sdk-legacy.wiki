@@ -20,7 +20,7 @@ Get all dependencies the chosen mod has selected. This is useful if a mod requir
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response     | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
-| dependencies | `const std::vector<modio::Dependency>&` | [[Dependency]] vector. |
+| dependencies | `const std::vector<modio::Dependency>&` | [[modio::Dependency]] vector. |
 
 ## Example
 
