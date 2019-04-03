@@ -80,3 +80,19 @@ modioGetModfileUploadQueue(upload_queue);
 
 free(upload_queue);
 ```
+
+# modioFreeQueuedModfileUpload
+
+```c++
+void modioFreeQueuedModfileUpload(ModioQueuedModfileUpload* queued_modfile_upload);
+```
+
+C++ wrapper: n/a
+
+Frees the privided [[ModioQueuedModfileUpload]], use this to free the returned queue from [modioGetModfileUploadQueue](#modiogetmodfileuploadqueue).
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queued_mod_download | `ModioQueuedModfileUpload` | [[ModioQueuedModfileUpload]] object to be freed. |
