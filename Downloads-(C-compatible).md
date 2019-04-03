@@ -276,3 +276,19 @@ Frees the privided [[ModioInstalledMod]], use this to free the returned queue fr
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | installed_mod | `ModioInstalledMod` | [[ModioInstalledMod]] object to be freed. |
+
+# modioFreeQueuedModDownload
+
+```c++
+void modioFreeQueuedModDownload(ModioQueuedModDownload* queued_mod_download);
+```
+
+C++ wrapper: n/a
+
+Frees the privided [[ModioQueuedModDownload]], use this to free the returned queue from [modioGetModDownloadQueue](#modiogetmoddownloadqueue).
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| queued_mod_download | `ModioQueuedModDownload` | [[ModioQueuedModDownload]] object to be freed. |
