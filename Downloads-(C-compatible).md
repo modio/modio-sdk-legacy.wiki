@@ -260,3 +260,19 @@ Returns the state of the corresponding mod, see [[Mod states]].
 ```c++
 u32 mod_state = modioGetModState(mod_id);
 ```
+
+# modioFreeInstalledMod
+
+```c++
+void modioFreeInstalledMod(ModioInstalledMod* installed_mod);
+```
+
+C++ wrapper: n/a
+
+Frees the privided [[ModioInstalledMod]], use this to free the returned queue from [modioGetAllInstalledMods](#modiogetallinstalledmods).
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| installed_mod | `ModioInstalledMod` | [[ModioInstalledMod]] object to be freed. |
