@@ -1,7 +1,7 @@
 The Event object is returned by the [[Events]] functions. They represent events triggered by mods.
 
 ```c++
-class Event
+class ModEvent
 {
 public:
   u32 id;
@@ -14,7 +14,7 @@ public:
 
 API schema: [Event Object](https://docs.mod.io/#event-object)
 
-C compatible base object: [[ModioEvent]]
+C compatible base object: [[ModioModEvent]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
