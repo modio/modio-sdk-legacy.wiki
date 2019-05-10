@@ -75,7 +75,7 @@ modio_instance.getUserSubscriptions(filter, [&](const modio::Response& response,
 # getUserEvents
 
 ```c++
-void getUserEvents(modio::FilterCreator& filter, const std::function<void(const modio::Response&, const std::vector<modio::Event> & events)>& callback);
+void getUserEvents(modio::FilterCreator& filter, const std::function<void(const modio::Response&, const std::vector<modio::ModEvent> & events)>& callback);
 ```
 
 API endpoint used: [Get User Events](https://docs.mod.io/#get-user-events)
@@ -87,19 +87,19 @@ Get events that have been fired specific to the user. The result can be filtered
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filter_creator | `modio::FilterCreator&` | [[modio::FilterCreator]] object to be customized. |
-| callback       | `const std::function<void(const modio::Response&, const std::vector<modio::Event> & events)>&` | Function called once the process finished. |
+| callback       | `const std::function<void(const modio::Response&, const std::vector<modio::ModEvent> & events)>&` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | response   | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
-| mod_events | `std::vector<modio::Event>` | Vector containing the [[modio::Event]] objects returned. |
+| mod_events | `std::vector<modio::ModEvent>` | Vector containing the [[modio::ModEvent]] objects returned. |
 
 ## Example
 
 ```c++
-modio_instance.getUserEvents(filter, [&](const modio::Response& response, const std::vector<modio::Event> & events)
+modio_instance.getUserEvents(filter, [&](const modio::Response& response, const std::vector<modio::ModEvent> & events)
 {
   if(response.code == 200)
   {
