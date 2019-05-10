@@ -1,7 +1,7 @@
 # modioGetAllModEvents
 
 ```c++
-void modioGetAllModEvents(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size));
+void modioGetAllModEvents(void* object, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModEvent* mod_events_array, u32 mod_events_array_size));
 ```
 
 Wrapped by: [[Events#getallmodevents]]
@@ -16,7 +16,7 @@ Get all mods events for the corresponding game sorted by latest event first. The
 | ---- | ---- | ----------- |
 | object   | `void*` | Context paramter. |
 | filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
-| callback | `void (*callback)(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size)` | Function called once the process finished. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioModEvent* mod_events_array, u32 mod_events_array_size)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -24,13 +24,13 @@ Get all mods events for the corresponding game sorted by latest event first. The
 | ---- | ---- | ----------- |
 | object                | `void*` | Context paramter. |
 | response              | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_events_array      | `ModioEvent*` | Array containing the [[ModioEvent]] objects returned. |
+| mod_events_array      | `ModioModEvent*` | Array containing the [[ModioModEvent]] objects returned. |
 | mod_events_array_size | `u32` | Mod events array size. |
 
 ## Example
 
 ```c++
-void onGetAllModEvents(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size)
+void onGetAllModEvents(void* object, ModioResponse response, ModioModEvent* mod_events_array, u32 mod_events_array_size)
 {
   if(response.code == 200)
   {
@@ -50,7 +50,7 @@ modioGetAllModEvents(NULL, filter, &onGetAllModEvents);
 # modioGetModEvents
 
 ```c++
-void modioGetModEvents(void* object, u32 mod_id, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size));
+void modioGetModEvents(void* object, u32 mod_id, ModioFilterCreator filter, void (*callback)(void* object, ModioResponse response, ModioModEvent* mod_events_array, u32 mod_events_array_size));
 ```
 
 Wrapped by: [[Events#getmodevents]]
@@ -66,7 +66,7 @@ Get the event log for a mod, showing changes made sorted by latest event first. 
 | object   | `void*` | Context paramter. |
 | mod_id   | `u32` | Mod's unique identifier. |
 | filter   | `ModioFilterCreator*` | [[ModioFilterCreator]] object to be customized. |
-| callback | `void (*callback)(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size)` | Function called once the process finished. |
+| callback | `void (*callback)(void* object, ModioResponse response, ModioModEvent* mod_events_array, u32 mod_events_array_size)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -74,13 +74,13 @@ Get the event log for a mod, showing changes made sorted by latest event first. 
 | ---- | ---- | ----------- |
 | object                | `void*` | Context paramter. |
 | response              | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status. |
-| mod_events_array      | `ModioEvent*` | Array containing the [[ModioEvent]] objects returned. |
+| mod_events_array      | `ModioModEvent*` | Array containing the [[ModioModEvent]] objects returned. |
 | mod_events_array_size | `u32` | Mod events array size. |
 
 ## Example
 
 ```c++
-void onGetModEvents(void* object, ModioResponse response, ModioEvent* mod_events_array, u32 mod_events_array_size)
+void onGetModEvents(void* object, ModioResponse response, ModioModEvent* mod_events_array, u32 mod_events_array_size)
 {
   if(response.code == 200)
   {
