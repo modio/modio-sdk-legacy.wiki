@@ -22,5 +22,5 @@ C compatible base object: [[ModioEvent]]
 | mod_id     | `u32` | Parrent Mod's unique identifier |
 | user_id    | `u32` | Unique id of the user who performed the action. |
 | user_id    | `u32` | User's unique identifier |
-| event_type | `std::string` | [[Event type]] value |
+| event_type | `u32` | [[Event type]] value |
 | date_added | `u32` | Unix timestamp of when the event occurred |
