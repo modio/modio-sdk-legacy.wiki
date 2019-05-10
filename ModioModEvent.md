@@ -1,7 +1,7 @@
-The ModioEvent object is returned by the [[Events (C compatible)]] functions. They represent events triggered by mods.
+The ModioModEvent object is returned by the [[Events (C compatible)]] functions. They represent events triggered by mods.
 
 ```c++
-struct ModioEvent
+struct ModioModEvent
 {
   u32 id;
   u32 mod_id;
