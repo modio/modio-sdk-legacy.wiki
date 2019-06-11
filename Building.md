@@ -16,10 +16,9 @@ We ship the Zlib and Curl binaries under the `lib/MSVC` directory but feel free 
 
 ### Build
 
-    cd src
     mkdir build
     cd build
-    cmake -G"NMake Makefiles" ../..
+    cmake -G"NMake Makefiles" ..
     nmake
 
 This will generate the import library `modio.lib` and the dynamic library `modio.dll`.
