@@ -6,7 +6,7 @@ void Instance::subscribeToMod(u32 mod_id, const std::function<void(const modio::
 
 API endpoint used: [Subscribe to Mod](https://docs.mod.io/#subscribe-to-mod)
 
-Subscribe the authenticated user to a corresponding mod.
+Subscribe the authenticated user to a corresponding mod. This will automatically download the mod locally.
 
 ## Function parameters
 
@@ -42,7 +42,7 @@ void Instance::unsubscribeFromMod(u32 mod_id, const std::function<void(const mod
 
 API endpoint used: [Unsubscribe from Mod](https://docs.mod.io/#unsubscribe-to-mod)
 
-Unsubscribe the authenticated user from the corresponding mod.
+Unsubscribe the authenticated user from the corresponding mod. This will automatically uninstall the mod locally.
 
 ## Function parameters
 
