@@ -28,4 +28,4 @@ public:
 | content        | `std::string` | Contents of the comment. |
 | submitted_by   | `User` | [[modio::User]] object. |
 
-See also: [Comment Object](https://docs.mod.io/#comment-object), [[ModioComment]]
+See also: [API](https://docs.mod.io/#comment-object), [[ModioComment]]
