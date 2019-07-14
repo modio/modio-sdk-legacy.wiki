@@ -1,4 +1,4 @@
-The Header class contained by the [[modio::Game]] object.
+Header image of a [[modio::Game]] object.
 
 ```c++
 class Header
@@ -9,11 +9,9 @@ public:
 };
 ```
 
-API schemas: [Header Object](https://docs.mod.io/#header-object)
-
-C compatible base object: [[ModioHeader]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filename | `std::string` | Header image filename including extension. |
 | original | `std::string` | URL to full-sized header. |
+
+See also: [API](https://docs.mod.io/#header-object), [[ModioHeader]]
