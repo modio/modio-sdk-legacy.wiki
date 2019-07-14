@@ -1,4 +1,4 @@
-The Game object represent games using the mod.io interface.
+Games using the mod.io interface.
 
 ```c++
 class Game
@@ -30,10 +30,6 @@ public:
 };
 ```
 
-API schemas: [Game Object](https://docs.mod.io/#game-object)
-
-C compatible base object: [[ModioGame]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id                  | `u32` | Unique modfile id. |
@@ -59,3 +55,5 @@ C compatible base object: [[ModioGame]]
 | logo                | `Logo` | [[modio::Logo]] object. |
 | header              | `Header` | [[modio::Header]] object. |
 | game_tag_options    | `std::vector<GameTagOption>` | [[modio::GameTagOption]] vector. Groups of tags configured by the game developer, that mods can select. |
+
+See also: [API](https://docs.mod.io/#game-object), [[ModioGame]]
