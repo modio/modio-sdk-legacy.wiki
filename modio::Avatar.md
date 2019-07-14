@@ -1,4 +1,4 @@
-The Avatar class contained by the [[modio::User]] object.
+Avatar image contained by the [[modio::User]] object.
 
 ```c++
 class Avatar
