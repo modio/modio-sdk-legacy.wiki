@@ -1,4 +1,4 @@
-The FileHash structure is returned by the [[Modfiles]] functions as a field of the [[modio::Modfile]] object. They help us verifying data integrity.
+The filehash help us verifying data integrity of [[modio::Modfile]] objects.
 
 ```c++
 class Filehash
@@ -8,10 +8,8 @@ public:
 };
 ```
 
-API schema: [Filehash Object](https://docs.mod.io/#filehash-object)
-
-C compatible base object: [[ModioFilehash]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | md5 | `std::string` | MD5 filehash of the parent file. |
+
+See also: [API](https://docs.mod.io/#filehash-object), [[ModioFilehash]]
