@@ -1,4 +1,4 @@
-The ModioAvatar structure contained by the [[ModioUser]] object.
+Avatar image contained by the [[ModioUser]] object.
 
 ```c++
 struct ModioAvatar
@@ -9,9 +9,6 @@ struct ModioAvatar
   char* thumb_100x100;
 };
 ```
-API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
-
-C++ wrapper: [[modio::Avatar]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -19,3 +16,5 @@ C++ wrapper: [[modio::Avatar]]
 | original | `char*` | URL to the full-sized avatar. |
 | thumb_50x50 | `char*` | URL to the small thumbnail image. |
 | thumb_100x100 | `char*` | URL to the medium thumbnail image. |
+
+See also: [API](https://docs.mod.io/#avatar-object), [[modio::Avatar]]
