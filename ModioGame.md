@@ -1,4 +1,4 @@
-The ModioGame strucutre represent games using the mod.io interface.
+Games using the mod.io interface.
 
 ```c++
 struct ModioGame
@@ -29,9 +29,6 @@ struct ModioGame
   u32 game_tag_option_array_size;
 };
 ```
-API schemas: [Game Object](https://docs.mod.io/#game-object)
-
-C++ wrapper: [[modio::Game]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -59,3 +56,5 @@ C++ wrapper: [[modio::Game]]
 | header                     | `ModioHeader` | [[ModioHeader]] object. |
 | game_tag_option_array      | `ModioGameTagOption*` | [[ModioGameTagOption]] array. Groups of tags configured by the game developer, that mods can select. |
 | game_tag_option_array_size | `u32` | Game tag option array size. |
+
+See also: [API](https://docs.mod.io/#game-object), [[modio::Game]]
