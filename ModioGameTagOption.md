@@ -1,4 +1,4 @@
-The ModioGameTagOption structure contained by the [[ModioGame]] object.
+Tag options allowed for all mods submitted to the corresponding game.
 
 ```c++
 struct ModioGameTagOption
@@ -10,9 +10,6 @@ struct ModioGameTagOption
   u32 tags_array_size;
 };
 ```
-API schemas: [Game Tag Option Object](https://docs.mod.io/#game-tag-option-object)
-
-C++ wrapper: [[modio::GameTagOption]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -21,3 +18,5 @@ C++ wrapper: [[modio::GameTagOption]]
 | type            | `char*` | Can multiple tags be selected via 'checkboxes' or should only a single tag be selected via a 'dropdown'. |
 | tags_array      | `char**` | Array of tags in this group. |
 | tags_array_size | `u32` | Tags array size. |
+
+See also: [API](https://docs.mod.io/#game-tag-option-object), [[modio::GameTagOption]]
