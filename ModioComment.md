@@ -1,4 +1,4 @@
-The ModioComment structure is returned by the [[Comments (C compatible)]] functions. They represent comments associated with mods.
+Mod comments submitted by users.
 
 ```c++
 struct ModioComment
@@ -15,10 +15,6 @@ struct ModioComment
 };
 ```
 
-API schema: [Comment Object](https://docs.mod.io/#comment-object)
-
-C++ Wrapper: [[modio::Comment]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id             | `u32` | Unique id of the comment. |
@@ -30,3 +26,5 @@ C++ Wrapper: [[modio::Comment]]
 | reply_position | `char*` | Levels of nesting in a comment thread. |
 | content        | `char*` | Contents of the comment. |
 | submitted_by   | `ModioUser` | [[ModioUser]] object. |
+
+See also: [API](https://docs.mod.io/#comment-object), [[modio::Comment]]
