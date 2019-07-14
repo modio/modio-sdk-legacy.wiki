@@ -1,4 +1,4 @@
-The Icon structure contained inside the [[modio::Game]] object.
+Icon image contained by the [[modio::Game]] object.
 
 ```c++
 class Icon
@@ -12,10 +12,6 @@ public:
 };
 ```
 
-API schemas: [Icon Object](https://docs.mod.io/#icon-object)
-
-C compatible base object: [[ModioIcon]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filename | `std::string` | Icon filename including extension. |
@@ -23,3 +19,5 @@ C compatible base object: [[ModioIcon]]
 | thumb_64x64 | `std::string` | URL to small thumbnail image |
 | thumb_128x128 | `std::string` | URL to medium thumbnail image |
 | thumb_256x256 | `std::string` | URL to large thumbnail image |
+
+See also: [API](https://docs.mod.io/#icon-object), [[ModioIcon]]
