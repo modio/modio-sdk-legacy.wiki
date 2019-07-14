@@ -1,4 +1,4 @@
-Games using the mod.io interface.
+Game using the mod.io interface.
 
 ```c++
 struct ModioGame
