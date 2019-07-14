@@ -1,4 +1,4 @@
-The Comment structure is returned by the [[Comments]] functions. They represent comments associated with mods.
+Mod comments submitted by users.
 
 ```c++
 class Comment
@@ -16,10 +16,6 @@ public:
 };
 ```
 
-API schema: [Comment Object](https://docs.mod.io/#comment-object)
-
-C compatible base object: [[ModioComment]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id             | `u32` | Unique id of the comment. |
@@ -31,3 +27,5 @@ C compatible base object: [[ModioComment]]
 | reply_position | `std::string` | Levels of nesting in a comment thread. |
 | content        | `std::string` | Contents of the comment. |
 | submitted_by   | `User` | [[modio::User]] object. |
+
+See also: [Comment Object](https://docs.mod.io/#comment-object), [[ModioComment]]
