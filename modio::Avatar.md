@@ -11,13 +11,11 @@ public:
 };
 ```
 
-API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
-
-C compatible base object: [[ModioAvatar]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filename | `std::string` | Avatar filename including extension. |
 | original | `std::string` | URL to full-sized avatar. |
 | thumb_50x50 | `std::string` | URL to the small thumbnail image. |
 | thumb_100x100 | `std::string` | URL to the medium thumbnail image. |
+
+See also: [Avatar Object](https://docs.mod.io/#avatar-object), [[ModioAvatar]]
