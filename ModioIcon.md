@@ -1,6 +1,4 @@
-API schemas: [Icon Object](https://docs.mod.io/#icon-object)
-
-C++ wrapper: [[modio::Icon]]
+Icon image contained by the [[ModioGame]] object.
 
 ```c++
 struct ModioIcon
@@ -13,8 +11,6 @@ struct ModioIcon
 };
 ```
 
-The ModioIcon structure represents images hosted on mod.io.
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filename | `char*` | Icon filename including extension. |
@@ -22,3 +18,5 @@ The ModioIcon structure represents images hosted on mod.io.
 | thumb_64x64 | `char*` | URL to the small thumbnail image. |
 | thumb_128x128 | `char*` | URL to the medium thumbnail image. |
 | thumb_256x256 | `char*` | URL to the large thumbnail image. |
+
+See also: [Icon Object](https://docs.mod.io/#icon-object), [[modio::Icon]]
