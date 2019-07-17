@@ -1,4 +1,4 @@
-The ModioMedia object is contained by the [[ModioMod]] object and lists links to videos, 3d models and images associated to a mod.
+Mod images, videos and 3d models.
 
 ```c++
 struct ModioMedia
@@ -12,10 +12,6 @@ struct ModioMedia
 };
 ```
 
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
-
-C++ wrapper: [[modio::Media]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | youtube_array   | `char**` | Youtube links array |
@@ -24,3 +20,5 @@ C++ wrapper: [[modio::Media]]
 | sketchfab_size  | `u32` | Sketchfab links array size |
 | images_array    | `ModioImage*` | [[ModioImage]] object array |
 | images_size     | `u32` | Images array size |
+
+See also: [Mod Object](https://docs.mod.io/#mod-object), [[modio::Media]]
