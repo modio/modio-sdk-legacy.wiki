@@ -1,4 +1,4 @@
-The ModioImage class contained by the [[ModioMedia]] object.
+Mod images submitted by modders.
 
 ```c++
 struct ModioImage
@@ -9,9 +9,7 @@ struct ModioImage
 };
 ```
 
-API schema: [Image Object](https://docs.mod.io/#image-object)
-
-C++ wrapper: [[Image]]
+See also: [API](https://docs.mod.io/#image-object), [[Image]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
