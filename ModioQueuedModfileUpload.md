@@ -1,4 +1,4 @@
-The ModioQueuedModDownload structure is handled by the [[Downloads (C compatible)]] functions. They represent mods to be locally installed.
+Modfile queued to be uploaded to mod.io.
 
 ```c++
 struct ModioQueuedModfileUpload
@@ -12,10 +12,6 @@ struct ModioQueuedModfileUpload
 };
 ```
 
-API schema: n/a
-
-C++ Wrapper: [[modio::QueuedModDownload]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | state                 | `u32` | See [[Mod States]] constants. |
@@ -24,3 +20,5 @@ C++ Wrapper: [[modio::QueuedModDownload]]
 | total_size            | `double` | Total number of bytes. |
 | path                  | `char*` | Mod's local path. |
 | modio_modfile_creator | `ModioModfileCreator` | [[ModioModfileCreator]] object. |
+
+See also: [[modio::QueuedModfileUpload]]
