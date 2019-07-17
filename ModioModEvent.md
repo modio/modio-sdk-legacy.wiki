@@ -1,4 +1,4 @@
-The ModioModEvent object is returned by the [[Events (C compatible)]] functions. They represent events triggered by mods.
+Event triggered when a mod changes.
 
 ```c++
 struct ModioModEvent
@@ -10,9 +10,6 @@ struct ModioModEvent
   long date_added;
 };
 ```
-API schema: [Event Object](https://docs.mod.io/#event-object)
-
-C++ wrapper: [[modio::ModEvent]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
