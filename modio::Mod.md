@@ -54,6 +54,6 @@ public:
 | media                 | `modio::Media` | [[modio::Media]] object containing media data |
 | stats                 | `modio::Stats` | [[modio::Stats]] object containing stats data. |
 | tags                  | `std::vector<modio::Tag>` | [[modio::Tag]] vector containing tags data |
-| metadata_kvps         | `std::vector<MetadataKVP>` | [[modio::MetadataKVP]] vector containing metadata key value pairs |
+| metadata_kvps         | `std::vector<modio::MetadataKVP>` | [[modio::MetadataKVP]] vector containing metadata key value pairs |
 
 See also: [API](https://docs.mod.io/#mod-object), [[ModioMod]]
