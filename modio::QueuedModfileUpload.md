@@ -1,4 +1,4 @@
-The QueuedModDownload structure is returned by the [[Upload]] functions. They represent mods to be uploaded to mod.io.
+Modfile queued to be uploaded to mod.io.
 
 ```c++
 class QueuedModfileUpload
@@ -13,10 +13,6 @@ public:
 };
 ```
 
-API schema: n/a
-
-C compatible base object: [[ModioQueuedModDownload]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | state            | `u32` | See [[Mod States]] constants. |
@@ -25,3 +21,5 @@ C compatible base object: [[ModioQueuedModDownload]]
 | total_size       | `double` | Total number of bytes. |
 | path             | `std::string` | Mod's local path. |
 | modfile_creator  | `modio::ModfileCreator` | [[ModfileCreator]] object. |
+
+See also: [[ModioQueuedModDownload]]
