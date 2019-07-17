@@ -1,4 +1,4 @@
-The ModioModfile structure is returned by the [[Modfiles (C compatible)]] and [[Mods (C compatible)]] functions. They represent modfiles associated to mod.io mods.
+Files attached to mod profiles.
 
 ```c++
 struct ModioModfile
@@ -20,10 +20,6 @@ struct ModioModfile
 };
 ```
 
-API schema: [Modfile Object](https://docs.mod.io/#modfile-object)
-
-C++ Wrapper: [[modio::Modfile]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id              | `u32` | Unique modfile identifier |
@@ -40,3 +36,5 @@ C++ Wrapper: [[modio::Modfile]]
 | metadata_blob   | `char*` | Metadata stored by the game developer for this file. |
 | filehash        | `ModioFilehash` | [[ModioFilehash]] object |
 | download        | `ModioDownload` | [[ModioDownload]] object |
+
+See also: [API](https://docs.mod.io/#modfile-object), [[modio::Modfile]]
