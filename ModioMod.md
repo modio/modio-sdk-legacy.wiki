@@ -1,4 +1,4 @@
-The ModioMod structure is returned by the [[Mods (C compatible)]] functions. They represent mods created by the mod.io users.
+Mod profile submitted by mod.io users.
 
 ```c++
 struct ModioMod
@@ -31,10 +31,6 @@ struct ModioMod
 };
 ```
 
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
-
-C++ Wrapper: [[modio::Mod]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id                      | `u32` | Unique mod identifier |
@@ -63,3 +59,5 @@ C++ Wrapper: [[modio::Mod]]
 | tags_array_size         | `u32` | Size of the tags_array |
 | metadata_kvp_array      | `ModioMetadataKVP*` | [[ModioMetadataKVP]] object containing metadata key value pairs |
 | metadata_kvp_array_size | `u32` | Size of the metadata_kvp_array |
+
+See also: [API](https://docs.mod.io/#mod-object), [[modio::Mod]]
