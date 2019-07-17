@@ -1,4 +1,4 @@
-The Stats structure is returned by the [[Mods]] functions as part of the [[modio::Mod]] schema. They offer mod's statistics data.
+Mod statistics data.
 
 ```c++
 class Stats
@@ -21,10 +21,6 @@ public:
 };
 ```
 
-API schema: [Stats](https://docs.mod.io/#stats-object)
-
-C compatible base object: [[ModioStats]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id                      | `u32` | Unique mod id. | 
@@ -39,3 +35,5 @@ C compatible base object: [[ModioStats]]
 | ratings_weighted_aggregate  | `double` | Overall rating of this item. |
 | ratings_display_text        | `std::string` | Textual representation of the rating. |
 | date_expires                | `u32` | Unix timestamp until this mods's statistics are considered stale. |
+
+See also: [API](https://docs.mod.io/#stats-object), [[ModioStats]]
