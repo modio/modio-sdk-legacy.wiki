@@ -1,4 +1,4 @@
-Event types are returned from the [[Events]] methods under the [[modio::Event]] schema.
+Event types are returned from the [[Events]] methods under the [[modio::ModioEvent]] schema.
 
 | Name | Value | Description |
 | ---- | ---- | ----------- |
