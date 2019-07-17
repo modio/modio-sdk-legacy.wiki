@@ -1,4 +1,4 @@
-Game and mod logo image.
+Game or mod logo image.
 
 ```c++
 class Logo
@@ -14,10 +14,10 @@ public:
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filename | `std::string` | Logo filename including extension. |
-| original | `std::string` | URL to the full-sized logo. |
-| thumb_320x180 | `std::string` | URL to the small logo thumbnail. |
-| thumb_640x360 | `std::string` | URL to the small logo thumbnail. |
+| filename       | `std::string` | Logo filename including extension. |
+| original       | `std::string` | URL to the full-sized logo. |
+| thumb_320x180  | `std::string` | URL to the small logo thumbnail. |
+| thumb_640x360  | `std::string` | URL to the small logo thumbnail. |
 | thumb_1280x720 | `std::string` | URL to the small logo thumbnail. |
 
 See also: [API](https://docs.mod.io/#logo-object), [[ModioLogo]]
