@@ -12,7 +12,7 @@ struct ModioModEvent
 ```
 API schema: [Event Object](https://docs.mod.io/#event-object)
 
-C++ wrapper: [[modio::Event]]
+C++ wrapper: [[modio::ModEvent]]
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
