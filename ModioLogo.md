@@ -1,4 +1,4 @@
-The ModioLogo structure represents images hosted on mod.io.
+Game and mod logo image.
 
 ```c++
 struct ModioLogo
@@ -11,10 +11,6 @@ struct ModioLogo
 };
 ```
 
-API schemas: [Logo Object](https://docs.mod.io/#logo-object)
-
-C++ wrapper: [[modio::Logo]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filename | `char*` | Logo filename including extension. |
@@ -22,3 +18,5 @@ C++ wrapper: [[modio::Logo]]
 | thumb_320x180 | `char*` | URL to the small logo thumbnail. |
 | thumb_640x360 | `char*` | URL to the medium logo thumbnail. |
 | thumb_1280x720 | `char*` | URL to the large logo thumbnail. |
+
+See also: [API](https://docs.mod.io/#logo-object), [[modio::Logo]]
