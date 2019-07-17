@@ -1,4 +1,4 @@
-The ModioInstalledMod structure is handled by the [[Downloads (C compatible)]] functions. They represent mods locally installed.
+Mods installed on user's local storage.
 
 ```c++
 struct ModioInstalledMod
@@ -11,10 +11,6 @@ struct ModioInstalledMod
 };
 ```
 
-API schema: n/a
-
-C++ Wrapper: [[modio::InstalledMod]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id     | `u32` | Unique mod identifier. |
@@ -22,3 +18,5 @@ C++ Wrapper: [[modio::InstalledMod]]
 | updated_at | `u32` | Unix timestamp of date mod was updated. |
 | path       | `char*` | Local directory installation path. |
 | mod        | `ModioMod` | [[ModioMod]] object stored on cache. |
+
+See also: [[modio::InstalledMod]]
