@@ -1,4 +1,4 @@
-The Event object is returned by the [[Events]] functions. They represent events triggered by mods.
+Event triggered when a mod changes.
 
 ```c++
 class ModEvent
@@ -12,10 +12,6 @@ public:
 };
 ```
 
-API schema: [Event Object](https://docs.mod.io/#event-object)
-
-C compatible base object: [[ModioModEvent]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id         | `u32` | Event's unique identifier |
@@ -24,3 +20,5 @@ C compatible base object: [[ModioModEvent]]
 | user_id    | `u32` | User's unique identifier |
 | event_type | `u32` | [[Event type]] value |
 | date_added | `u32` | Unix timestamp of when the event occurred |
+
+See also: [API](https://docs.mod.io/#event-object), [[ModioModEvent]]
