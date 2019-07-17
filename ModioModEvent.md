@@ -19,3 +19,5 @@ struct ModioModEvent
 | user_id    | `u32` | User's unique identifier |
 | event_type | `std::string` | [[Event type]] value |
 | date_added | `long` | Unix timestamp of when the event occurred |
+
+See also: [Event Object](https://docs.mod.io/#event-object), [[modio::ModEvent]]
