@@ -13,4 +13,4 @@ struct ModioMetadataKVP
 | metakey   | `char*` | The key of the key-value pair. |
 | metavalue | `char*` | The value of the key-value pair. |
 
-See also: [Metadata KVP Object](https://docs.mod.io/#metadata-kvp-object), [[modio::MetadataKVP]]
+See also: [API](https://docs.mod.io/#metadata-kvp-object), [[modio::MetadataKVP]]
