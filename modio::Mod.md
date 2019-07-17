@@ -1,4 +1,4 @@
-The Mod structure is returned by the [[Mods]] functions. They represent mods created by the mod.io users.
+Mod profile submitted by mod.io users.
 
 ```c++
 class Mod
@@ -30,10 +30,6 @@ public:
 };
 ```
 
-API schema: [Mod Object](https://docs.mod.io/#mod-object)
-
-C compatible base object: [[ModioMod]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | id                    | `u32` | Unique mod identifier |
@@ -59,3 +55,5 @@ C compatible base object: [[ModioMod]]
 | stats                 | `modio::Stats` | [[modio::Stats]] object containing stats data. |
 | tags                  | `std::vector<modio::Tag>` | [[modio::Tag]] vector containing tags data |
 | metadata_kvps         | `std::vector<MetadataKVP>` | [[modio::MetadataKVP]] vector containing metadata key value pairs |
+
+See also: [API](https://docs.mod.io/#mod-object), [[ModioMod]]
