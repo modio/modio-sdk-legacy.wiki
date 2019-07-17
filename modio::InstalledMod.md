@@ -1,4 +1,4 @@
-The InstalledMod structure is returned by the [[Downloads]] functions. They represent mods locally installed by the mod.io users.
+Mods installed on user's local storage.
 
 ```c++
 class InstalledMod
@@ -12,10 +12,6 @@ public:
 };
 ```
 
-API schema: n/a
-
-C compatible base object: [[ModioInstalledMod]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id     | `u32` | Unique mod identifier. |
@@ -23,3 +19,5 @@ C compatible base object: [[ModioInstalledMod]]
 | updated_at | `u32` | Unix timestamp of date mod was updated. |
 | path       | `std::string` | Local directory installation path. |
 | mod        | `modio::Mod` | [[modio::Mod]] object stored on cache. |
+
+See also: [[ModioInstalledMod]]
