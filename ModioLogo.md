@@ -1,4 +1,4 @@
-Game and mod logo image.
+Game or mod logo image.
 
 ```c++
 struct ModioLogo
@@ -13,10 +13,10 @@ struct ModioLogo
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| filename | `char*` | Logo filename including extension. |
-| original | `char*` | URL to the full-sized logo. |
-| thumb_320x180 | `char*` | URL to the small logo thumbnail. |
-| thumb_640x360 | `char*` | URL to the medium logo thumbnail. |
+| filename       | `char*` | Logo filename including extension. |
+| original       | `char*` | URL to the full-sized logo. |
+| thumb_320x180  | `char*` | URL to the small logo thumbnail. |
+| thumb_640x360  | `char*` | URL to the medium logo thumbnail. |
 | thumb_1280x720 | `char*` | URL to the large logo thumbnail. |
 
 See also: [API](https://docs.mod.io/#logo-object), [[modio::Logo]]
