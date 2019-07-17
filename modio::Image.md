@@ -1,4 +1,4 @@
-The Image class contained by the [[modio::Media]] object.
+Mod images submitted by modders.
 
 ```c++
 class Image
@@ -10,12 +10,10 @@ public:
 };
 ```
 
-API schemas: [Image Object](https://docs.mod.io/#image-object)
-
-C compatible base object: [[ModioImage]]
-
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | filename | `std::string` | Image filename, with file extension included |
 | original | `std::string` | URL to full-sized image |
 | thumb_320x180 | `std::string` | URL to the image thumbnail |
+
+See also: [API](https://docs.mod.io/#image-object), [[ModioImage]]
