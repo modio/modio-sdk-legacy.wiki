@@ -29,7 +29,7 @@ Additionally does the following work behinds the scenes:
 * Installs mods when the logged user subscribed.
 * Uninstalls mods when the logged user unsubscribed.
 * Reinstalls modfiles when a new version is available regardless if the user is logged in.
-* Redownloads installed mods cache regardless if the user is logged in. Mod cache information is accessible through the [getIntalledMods](Downloads#getinstalledmods) function.
+* Redownloads installed mods cache regardless if the user is logged in. Mod cache information is accessible through the [getInstalledMods](Downloads#getinstalledmods) function.
 
 This functionality is achieved by polling the [API events](https://docs.mod.io/#events) endpoints. Polling occur every 15s by default so it should take about that amount of time to reflect the changes.
 
