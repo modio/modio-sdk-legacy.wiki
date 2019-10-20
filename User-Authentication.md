@@ -76,6 +76,26 @@ modio_instance.emailExchange("50AD4", [&](const modio::Response& response)
 });
 ```
 
+# authenticateViaToken
+
+```c++
+void Instance::authenticateViaToken(const std::string &access_token);
+```
+
+Authenticates the user by directly providing a valid mod.io token.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| access_token | `const std::string&` | mod.io user authentication token. |
+
+## Example
+
+```c++
+modio_instance.authenticateViaToken("eykger...lkw421");
+```
+
 # isLoggedIn
 
 Returns true if the user is logged in, otherwise returns false.
