@@ -45,7 +45,7 @@ void Instance::steamAuth(const unsigned char* rgubTicket, u32 cubTicket, const s
 
 API endpoint used: [Authenticate via Steam](https://docs.mod.io/#authenticate-via-steam)
 
-Request an access token on behalf of a Steam user. To use this functionality you must supply your games encrypted app ticket key supplied by Steamworks, in the Edit > Options page of your games profile on mod.io.
+Request an access token on behalf of a Steam user. To use this functionality you must supply your games encrypted app ticket key supplied by Steamworks, in the Edit > Options page of your games profile on mod.io. Additionally connect to the Steamworks SDK to retrieve an authentication ticket.
 
 ## Function parameters
 
@@ -53,6 +53,41 @@ Request an access token on behalf of a Steam user. To use this functionality you
 | ---- | ---- | ----------- |
 | rgubTicket | `const unsigned char*` | The Steam Encrypted App Ticket provided by the Steamworks SDK. |
 | cubTicket  | `u32` | The Steam Encrypted App Ticket size provided by the Steamworks SDK. |
+| callback   | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+modio_instance.steamAuth(rgubTicket, cubTicket, [&](const modio::Response &response)
+{
+  if (response.code == 200)
+  {
+    //Successful Steam authentication
+  }
+});
+```
+
+# steamAuthEncoded
+
+```c++
+void Instance::steamAuth(const std::string &base64_token, const std::function<void(const modio::Response &)> &callback)
+```
+
+API endpoint used: [Authenticate via Steam](https://docs.mod.io/#authenticate-via-steam)
+
+Request an access token on behalf of a Steam user. To use this functionality you must supply your games encrypted app ticket key supplied by Steamworks, in the Edit > Options page of your games profile on mod.io. Additionally connect to the Steamworks SDK to retrieve an authentication ticket.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| base64_token | `const unsigned char*` | The Steam Encrypted App Ticket provided by the Steamworks SDK and encrypted on base 64 format. |
 | callback   | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
 
 ## Callback parameters
