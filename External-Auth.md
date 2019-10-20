@@ -99,7 +99,7 @@ Request an access token on behalf of a Steam user. To use this functionality you
 ## Example
 
 ```c++
-modio_instance.steamAuth(rgubTicket, cubTicket, [&](const modio::Response &response)
+modio_instance.steamAuth(base64_token, [&](const modio::Response &response)
 {
   if (response.code == 200)
   {
