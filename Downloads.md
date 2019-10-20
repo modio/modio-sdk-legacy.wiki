@@ -157,7 +157,7 @@ Returns a `std::vector` of [[modio::InstalledMod]] objects which represents the 
 ## Example
 
 ```c++
-std::vector installed_mods = modio_instance.getAllInstalledMods();
+std::vector<modio::InstalledMod> installed_mods = modio_instance.getAllInstalledMods();
 ```
 
 # getInstalledMod
@@ -172,6 +172,20 @@ Returns a [[modio::InstalledMod]] object which represents a mod installed locall
 
 ```c++
 modio::InstalledMod installed_mod = modio_instance.getInstalledMod(mod_id);
+```
+
+# getAllDownloadedMods
+
+```c++
+std::vector<u32> Instance::getAllDownloadedMods();
+```
+
+Returns a `std::vector` of mod ids which represents the mods that were downloaded but they are still not extracted and installed. To install them use the [installDownloadedMods](#installDownloadedMods).
+
+## Example
+
+```c++
+std::vector<int> downloaded_mods = modio_instance.getAllDownloadedMods();
 ```
 
 # getModState
