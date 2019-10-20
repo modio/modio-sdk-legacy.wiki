@@ -160,6 +160,20 @@ Returns a `std::vector` of [[modio::InstalledMod]] objects which represents the 
 std::vector installed_mods = modio_instance.getAllInstalledMods();
 ```
 
+# getInstalledMod
+
+```c++
+modio::InstalledMod Instance::getInstalledMod();
+```
+
+Returns a [[modio::InstalledMod]] object which represents a mod installed locally.
+
+## Example
+
+```c++
+modio::InstalledMod installed_mod = modio_instance.getInstalledMod(mod_id);
+```
+
 # getModState
 
 ```c++
