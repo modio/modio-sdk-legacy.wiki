@@ -1,14 +1,16 @@
 # modioInit
 
 ```c++
-void modioInit(u32 environment, u32 game_id, char* api_key);
+void modioInit(u32 environment, u32 game_id, bool retrieve_mods_from_other_games, char const *api_key, char const *root_path);
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| environment | `u32` | Server [[Environment]]. |
-| game_id     | `u32` | Your game unique identifier |
-| api_key | `char*` | Your game unique API key, grab this from the [mod.io](https://mod.io/apikey) website |
+| environment                    | `u32`   | Server [[Environment]]. |
+| game_id                        | `u32`   | Your game unique identifier. |
+| retrieve_mods_from_other_games | `bool`  | If set to true, mods from other games will also be retrieved in the User's functions |
+| api_key                        | `char*` | Your game unique API key, grab this from the [mod.io](https://mod.io/apikey) website. |
+| game_id                        | `char*` | Optional parameter: You can change the root path where the .modio directory will reside. The ./modio directory contains the installed mods as well as all the files the mod.io handles behind the scene. The root path will be the working directory if not explicitly defined. |
 
 Initializes mod.io SDK on your project to access API functionality. This will setup a `.modio/` directory as mod.io working directory in your project path. This must be called before any other mod.io function.
 
