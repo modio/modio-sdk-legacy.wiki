@@ -68,3 +68,31 @@ modio_instance.unsubscribeFromMod(mod_id, [&](const modio::Response& response)
   }
 });
 ```
+
+# isCurrentUserSubscribed
+
+```c++
+bool Instance::isCurrentUserSubscribed(u32 mod_id)
+```
+
+Returns true if the authenticated user is subscribed to the corresponding mod.
+
+## Example
+
+```c++
+bool is_subscribed = isCurrentUserSubscribed(mod_id);
+```
+
+# getCurrentUserSubscriptions
+
+```c++
+const std::vector<u32> getCurrentUserSubscriptions();
+```
+
+Returns a `std::vector` of the mod ids that the current user has subscribed.
+
+## Example
+
+```c++
+std::vector<modio::InstalledMod> installed_mods = mod_instance.getCurrentUserSubscriptions();
+```
