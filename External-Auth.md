@@ -37,6 +37,44 @@ modio_instance.galaxyAuth(appdata, [&](const modio::Response &response)
 });
 ```
 
+# oculusAuth
+
+```c++
+void Instance::oculusAuth(const std::string &nonce, const std::string &oculus_user_id, const std::string &access_token, const std::string &email, u32 date_expires, const std::function<void(const modio::Response &)> &callback);
+```
+
+API endpoint used: [Authenticate via GOG Galaxy](https://docs.mod.io/#authenticate-via-oculus)
+
+Request an access token on behalf of an Oculus user. To use this functionality you must supply your games encrypted app ticket key supplied by GOG Galaxy, in the Edit > Options page of your games profile on mod.io. Additionally you have to retrieve the nonce, user id and token from the Oculus SDK.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| nonce          | `const std::string&` | The nonce provided by calling ovr_User_GetUserProof() from the Oculus SDK. |
+| oculus_user_id | `const std::string&` | The user's Oculus id providing by calling ovr_GetLoggedInUserID() from the Oculus SDK. |
+| access_token   | `const std::string&` | The user's access token, providing by calling ovr_User_GetAccessToken() from the Oculus SDK. mod.io uses this access token on the first login only to obtain the user's username and is not saved on our servers. |
+| email          | `const std::string&` | The users email address. This is recommended but optional. |
+| date_expires   | `u32` | Unix timestamp of date in which the returned token will expire. |
+| callback       | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `const modio::Response&` | [[modio::Response]] object that contains the mod.io response status. |
+
+## Example
+
+```c++
+modio_instance.oculusAuth(nonce, oculus_user_id, access_token, email, date_expires, [&](const modio::Response &response) {
+  if (response.code == 200)
+  {
+    //Successful Oculus authentication
+  }
+});
+```
+
 # steamAuth
 
 ```c++
