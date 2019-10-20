@@ -146,20 +146,6 @@ Returns a `std::list` of [[modio::QueuedModDownload]] objects which represents t
 std::list<modio::QueuedModDownload *> mod_download_queue = modio_instance.getModDownloadQueue();
 ```
 
-# getAllInstalledMods
-
-```c++
-std::vector<modio::InstalledMod> Instance::getAllInstalledMods();
-```
-
-Returns a `std::vector` of [[modio::InstalledMod]] objects which represents the mods that are locally installed.
-
-## Example
-
-```c++
-std::vector<modio::InstalledMod> installed_mods = modio_instance.getAllInstalledMods();
-```
-
 # getInstalledMod
 
 ```c++
@@ -172,6 +158,20 @@ Returns a [[modio::InstalledMod]] object which represents a mod installed locall
 
 ```c++
 modio::InstalledMod installed_mod = modio_instance.getInstalledMod(mod_id);
+```
+
+# getAllInstalledMods
+
+```c++
+std::vector<modio::InstalledMod> Instance::getAllInstalledMods();
+```
+
+Returns a `std::vector` of [[modio::InstalledMod]] objects which represents the mods that are locally installed.
+
+## Example
+
+```c++
+std::vector<modio::InstalledMod> installed_mods = modio_instance.getAllInstalledMods();
 ```
 
 # getAllDownloadedMods
