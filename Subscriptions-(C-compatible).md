@@ -116,7 +116,7 @@ bool is_subscribed = modioIsCurrentUserSubscribed(mod_id);
 u32 modioGetCurrentUserSubscriptionsCount();
 ```
 
-Wrapped by: [[Subscriptions#getcurrentusersubscriptionscount]]
+Wrapped by: [[Subscriptions#getcurrentusersubscriptions]]
 
 API endpoint used: [Get User Subscriptions](https://docs.mod.io/#get-user-subscriptions)
 
