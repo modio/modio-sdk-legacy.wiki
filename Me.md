@@ -263,25 +263,3 @@ modio_instance.getUserRatings(filter, [&](const modio::Response& response, const
   }
 });
 ```
-
-# getCurrentUserModRating
-
-```c++
-u32 Instance::getCurrentUserModRating(u32 mod_id);
-```
-
-API endpoint used: [Get User Ratings](https://docs.mod.io/#get-user-ratings)
-
-Get a mod rating submitted by the authenticated user by providing the mod id.
-
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| mod_id | `u32` | `-1` means negative rating, `1` positive and `0` no rating. |
-
-## Example
-
-```c++
-int rating_result = getCurrentUserModRating(mod_id);
-```
