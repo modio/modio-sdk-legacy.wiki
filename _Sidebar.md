@@ -22,6 +22,7 @@
   * [[Downloads]]
   * [[Uploads]]
   * [[External Auth]]
+  * [[Configuration]]
 * Creators
   * [[modio::FilterCreator]]
   * [[modio::ModCreator]]
@@ -93,6 +94,7 @@
     * [[Uploads (C compatible)]]
     * [[Logs (C compatible)]]
     * [[External Auth (C compatible)]]
+    * [[Configuration (C compatible)]]
   * Creators
     * [[ModioFilterCreator]]
     * [[ModioModCreator]]
