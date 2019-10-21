@@ -256,6 +256,50 @@ modioGetallInstalledMods(installed_mods);
 free(installed_mods);
 ```
 
+# modioGetAllDownloadedModsCount
+
+```c++
+u32 modioGetAllDownloadedModsCount();
+```
+
+C++ wrapper: [[Downloads#getalldownloadedmodssize]]
+
+Returns the amount of mods that are downloaded locally but are still not extracted and installed. To install them use [modioInstallDownloadedMods](#modioInstallDownloadedMods).
+
+## Example
+
+```c++
+u32 downloaded_mods_count = modioGetAllDownloadedModsCount();
+```
+
+# modioGetAllDownloadedMods
+
+```c++
+void modioGetAllDownloadedMods(u32* downloaded_mods);
+```
+
+C++ wrapper: [[Downloads#getalldownloadedmods]]
+
+Returns an array of ids of mods that are downloaded locally but are still not extracted and installed. To install them use [modioInstallDownloadedMods](#modioInstallDownloadedMods).
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| installed_mods | `ModioInstalledMod*` | Array where the contents of the installed mods data will be copied. |
+
+## Example
+
+```c++
+u32 installed_mods_size = modioGetallInstalledModsCount();
+ModioInstalledMod* installed_mods = malloc(installed_mods_size * sizeof(*installed_mods));
+modioGetallInstalledMods(installed_mods);
+
+[...]
+
+free(installed_mods);
+```
+
 # modioGetModState
 
 ```c++
