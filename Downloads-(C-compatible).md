@@ -195,6 +195,23 @@ modioGetModDownloadQueue(download_queue);
 free(download_queue);
 ```
 
+# modioGetInstalledMod
+
+```c++
+void modioGetInstalledMod(u32 mod_id, ModioInstalledMod *installed_mod);
+```
+
+C++ wrapper: [[Downloads#getinstalledmod]]
+
+Returns a [[ModioInstalledMod]] object which represents a mod installed locally.
+
+## Example
+
+```c++
+ModioInstalledMod installed_mod;
+modioGetInstalledMod(mod_id, &installed_mod);
+```
+
 # modioGetAllInstalledModsCount
 
 ```c++
