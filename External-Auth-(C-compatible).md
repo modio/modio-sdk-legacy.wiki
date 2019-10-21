@@ -83,6 +83,49 @@ void onSteamAuth(void *object, ModioResponse response)
 modioSteamAuth(NULL, rgubTicket, cubTicket, &onSteamAuth);
 ```
 
+# modioSteamAuthEncoded
+
+```c++
+void modioSteamAuthEncoded(void* object, char const* base64_ticket, void (*callback)(void* object, ModioResponse response))
+
+```
+
+API endpoint used: [Authenticate via Steam](https://docs.mod.io/#authenticate-via-steam)
+
+C++ wrapper: [[External Auth#steamauthencoded]]
+
+Request an access token on behalf of a Steam user. To use this functionality you must supply your games encrypted app ticket key supplied by Steamworks, in the Edit > Options page of your games profile on mod.io. Additionally connect to the Steamworks SDK to retrieve an authentication ticket.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object        | `void*` | Context parameter. |
+| base64_ticket | `char const*` | The Steam Encrypted App Ticket provided by the Steamworks SDK and encrypted on base 64 format. |
+| callback      | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status |
+
+## Example
+
+```c++
+void onSteamAuth(void *object, ModioResponse response)
+{
+  if (response.code == 200)
+  {
+    // Successful Steam authentication
+  }
+}
+
+[...]
+
+modioSteamAuthEncoded(NULL, base64_ticket, &onSteamAuth);
+```
+
 # modioLinkExternalAccount
 
 ```c++
