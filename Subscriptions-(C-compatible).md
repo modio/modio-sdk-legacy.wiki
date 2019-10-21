@@ -85,3 +85,27 @@ void onUsubscribeFromMod(void* object, ModioResponse response)
 
 modioUnsubscribeFromMod(NULL, mod_id, &onUsubscribeFromMod);
 ```
+
+# modioIsCurrentUserSubscribed
+
+```c++
+bool modioIsCurrentUserSubscribed(u32 mod_id);
+```
+
+Wrapped by: [[Subscriptions#iscurrentusersubscribed]]
+
+API endpoint used: [Get User Subscriptions](https://docs.mod.io/#get-user-subscriptions)
+
+Returns true if the authenticated user is subscribed to the corresponding mod.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `u32` | Id of the corresponding mod |
+
+## Example
+
+```c++
+bool is_subscribed = modioIsCurrentUserSubscribed(mod_id);
+```
