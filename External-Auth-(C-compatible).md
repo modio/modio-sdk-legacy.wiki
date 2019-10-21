@@ -8,7 +8,7 @@ API endpoint used: [Authenticate via GOG Galaxy](https://docs.mod.io/#authentica
 
 C++ wrapper: [[External Auth#galaxyauth]]
 
-Request an access token on behalf of a GOG Galaxy user. To use this functionality you must supply your games encrypted app ticket key supplied by GOG Galaxy, in the Edit > Options page of your games profile on mod.io.
+Request an access token on behalf of a GOG Galaxy user. To use this functionality you must supply your games encrypted app ticket key supplied by GOG Galaxy, in the Edit > Options page of your games profile on mod.io. Additionally you have to retrieve the appdata from the Galaxy SDK.
 
 ## Function parameters
 
@@ -38,6 +38,52 @@ void onGalaxyAuth(void *object, ModioResponse response)
 [...]
 
 modioGalaxyAuth(NULL, "GALAXY APPDATA HERE", &onGalaxyAuth);
+```
+
+# modioOculusAuth
+
+```c++
+void modioOculusAuth(void* object, char const* nonce, char const* oculus_user_id, char const* access_token, char const* email, u32 date_expires, void (*callback)(void* object, ModioResponse response));
+```
+
+API endpoint used: [Authenticate via Oculus](https://docs.mod.io/#authenticate-via-oculus)
+
+C++ wrapper: [[External Auth#oculusauth]]
+
+Request an access token on behalf of an Oculus user. To use this functionality you must supply your games encrypted app ticket key supplied by GOG Galaxy, in the Edit > Options page of your games profile on mod.io. Additionally you have to retrieve the nonce, user id and token from the Oculus SDK.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| object         | `void*` | Context parameter. |
+| nonce          | `char const*` | The nonce provided by calling ovr_User_GetUserProof() from the Oculus SDK. |
+| oculus_user_id | `char const*` | The user's Oculus id providing by calling ovr_GetLoggedInUserID() from the Oculus SDK. |
+| access_token   | `char const*` | The user's access token, providing by calling ovr_User_GetAccessToken() from the Oculus SDK. mod.io uses this access token on the first login only to obtain the user's username and is not saved on our servers. |
+| email          | `char const*` | The users email address. This is recommended but optional. |
+| date_expires   | `u32` | Unix timestamp of date in which the returned token will expire. |
+| callback | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response | `ModioResponse` | [[ModioResponse]] object that contains the mod.io response status |
+
+## Example
+
+```c++
+void onOculusAuth(void *object, ModioResponse response)
+{
+  if (response.code == 200)
+  {
+    // Successful Oculus authentication
+  }
+}
+
+[...]
+
+modioOculusAuth(&wait, nonce, oculus_user_id, access_token, email, date_expires, &onOculusAuth);
 ```
 
 # modioSteamAuth
