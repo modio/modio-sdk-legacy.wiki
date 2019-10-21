@@ -82,7 +82,7 @@ modio_instance.emailExchange("50AD4", [&](const modio::Response& response)
 void Instance::authenticateViaToken(const std::string &access_token);
 ```
 
-Authenticates the user by directly providing a valid mod.io token.
+Authenticates the user by providing a valid mod.io token directly.
 
 ## Function parameters
 
