@@ -49,7 +49,7 @@ Get a mod rating submitted by the authenticated user by providing the mod id. It
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id | `u32` | Id if the corresponding mod |
+| mod_id | `u32` | Id of the corresponding mod |
 
 ## Example
 
