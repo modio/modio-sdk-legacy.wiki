@@ -83,6 +83,28 @@ void onExchange(void* object, ModioResponse response)
 modioEmailExchange(NULL, "5UI23", &onExchange);
 ```
 
+# modioAuthenticateViaToken
+
+```c++
+void modioAuthenticateViaToken(char const* access_token);
+```
+
+C++ wrapper: [[User Authentication#authenticateviatoken]]
+
+Authenticates the user by providing a valid mod.io token directly.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| access_token | `char const*` | mod.io user authentication token. |
+
+## Example
+
+```c++
+modioAuthenticateViaToken("eykger...lkw421");
+```
+
 # modioIsLoggedIn
 
 ```c++
