@@ -180,7 +180,7 @@ std::vector<modio::InstalledMod> installed_mods = modio_instance.getAllInstalled
 std::vector<u32> Instance::getAllDownloadedMods();
 ```
 
-Returns a `std::vector` of mod ids which represents the mods that were downloaded but they are still not extracted and installed. To install them use the [installDownloadedMods](#installDownloadedMods).
+Returns a `std::vector` of ids of mods that are downloaded locally but are still not extracted and installed. To install them use the [installDownloadedMods](#installDownloadedMods).
 
 ## Example
 
