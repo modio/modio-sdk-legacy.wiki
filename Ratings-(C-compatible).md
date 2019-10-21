@@ -40,3 +40,27 @@ void onAddModRating(void *object, ModioResponse response)
 
 modioAddModRating(NULL, mod_id, true, &onAddModRating);
 ```
+
+# modioGetCurrentUserModRating
+
+```c++
+u32 modioGetCurrentUserModRating(u32 mod_id);
+```
+
+Wrapped by: [[Ratings#getcurrentusermodrating]]
+
+API endpoint used: [Get User Ratings](https://docs.mod.io/#get-user-ratings)
+
+Get a mod rating submitted by the authenticated user by providing the mod id. It returns an `u32`: `-1` means negative rating, `1` positive and `0` no rating.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `u32` | Id of the corresponding mod |
+
+## Example
+
+```c++
+int rating_result = getCurrentUserModRating(mod_id);
+```
