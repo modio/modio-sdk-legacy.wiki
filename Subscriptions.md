@@ -91,6 +91,12 @@ const std::vector<u32> getCurrentUserSubscriptions();
 
 Returns a `std::vector` of the mod ids that the current user has subscribed.
 
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `u32` | Id of the corresponding mod |
+
 ## Example
 
 ```c++
