@@ -77,6 +77,12 @@ bool Instance::isCurrentUserSubscribed(u32 mod_id)
 
 Returns true if the authenticated user is subscribed to the corresponding mod.
 
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `u32` | Id of the corresponding mod |
+
 ## Example
 
 ```c++
@@ -90,12 +96,6 @@ const std::vector<u32> getCurrentUserSubscriptions();
 ```
 
 Returns a `std::vector` of the mod ids that the current user has subscribed.
-
-## Function parameters
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| mod_id | `u32` | Id of the corresponding mod |
 
 ## Example
 
