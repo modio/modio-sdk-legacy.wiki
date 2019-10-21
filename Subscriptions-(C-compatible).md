@@ -109,3 +109,51 @@ Returns true if the authenticated user is subscribed to the corresponding mod.
 ```c++
 bool is_subscribed = modioIsCurrentUserSubscribed(mod_id);
 ```
+
+# modioGetCurrentUserSubscriptionsCount
+
+```c++
+u32 modioGetCurrentUserSubscriptionsCount();
+```
+
+Wrapped by: [[Subscriptions#getcurrentusersubscriptionscount]]
+
+API endpoint used: [Get User Subscriptions](https://docs.mod.io/#get-user-subscriptions)
+
+Returns the amount of mods the current user has subscribed.
+
+## Example
+
+```c++
+u32 subscription_count = modioGetCurrentUserSubscriptionsCount();
+```
+
+# modioGetCurrentUserSubscriptions
+
+```c++
+void modioGetCurrentUserSubscriptions(u32 *mod_id_array);
+```
+
+Wrapped by: [[Subscriptions#getcurrentusersubscriptions]]
+
+API endpoint used: [Get User Subscriptions](https://docs.mod.io/#get-user-subscriptions)
+
+Returns an array containing the mod ids that the current user has subscribed.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id_array | `u32*` | Array where the contents of the list will be copied. |
+
+## Example
+
+```c++
+u32 array_size = modioGetCurrentUserSubscriptionsCount();
+u32 *user_subscriptions = malloc(array_size * sizeof(u32));
+modioGetCurrentUserSubscriptions(user_subscriptions);
+
+[...]
+
+free(user_subscriptions);
+```
