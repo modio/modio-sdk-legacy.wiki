@@ -149,7 +149,7 @@ std::list<modio::QueuedModDownload *> mod_download_queue = modio_instance.getMod
 # getInstalledMod
 
 ```c++
-modio::InstalledMod Instance::getInstalledMod();
+modio::InstalledMod Instance::getInstalledMod(u32 mod_id);
 ```
 
 Returns a [[modio::InstalledMod]] object which represents a mod installed locally.
