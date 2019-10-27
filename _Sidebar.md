@@ -64,6 +64,7 @@
   * [[Curation option]]
   * [[Debug level]]
   * [[Environment]]
+  * [[Event Polling]]
   * [[Event type]]
   * [[Maturity option]]
   * [[Mod states]]
