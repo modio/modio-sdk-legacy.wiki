@@ -16,10 +16,12 @@ We ship the Curl binaries under the `lib/MSVC` directory but feel free to build 
 
 ### Build
 
+```bash
     mkdir build
     cd build
     cmake -G"NMake Makefiles" ..
     nmake
+```
 
 This will generate the import library `modio.lib` and the dynamic library `modio.dll`.
 
@@ -29,18 +31,22 @@ This will generate the import library `modio.lib` and the dynamic library `modio
 
 Install the following dependencies:
 
+```bash
     #Debian, Ubuntu
     apt install cmake g++ libcurl4-gnutls-dev
 
     #Fedora
     dnf install cmake gcc-c++ libcurl-devel
+```
 
 ### Build
 
+```bash
     mkdir build
     cd build
     cmake ..
     make
+```
 
 This will generate the shared library `libmodio.so` library.
 
@@ -52,10 +58,12 @@ Install the build essentials shipped with XCode.
 
 ### Build
 
+```bash
     mkdir build
     cd build
     cmake ..
     make
+```
 
 This will generate the shared library `libmodio.dylib` library.
 
@@ -65,6 +73,8 @@ This article refers to building mod.io as a static library. If instead you want 
 
 The CMake will build the SDK dynamically by default. To build it statically you have to set the `BUILD_SHARED_LIBS` cache variable to `OFF`.
 
+```bash
     cmake -D BUILD_SHARED_LIBS=OFF ..
+```
 
 This will generate the `modio.lib` or `libmodio.a` static library depending on your target.
