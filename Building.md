@@ -4,7 +4,9 @@ mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [min
 
 # Windows
 
-In order to compile using the [Visual C++ Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=48145).
+## Dependencies
+
+Install Visual Studio 2017 and the [Visual C++ Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=48145).
 
 Run the following in your command prompt:
 
@@ -30,7 +32,7 @@ This will generate the import library `modio.lib` and the dynamic library `modio
 
 # Linux
 
-### Dependencies
+## Dependencies
 
 ```bash
 #Debian, Ubuntu
@@ -40,7 +42,7 @@ apt install cmake g++ libcurl4-gnutls-dev
 dnf install cmake gcc-c++ libcurl-devel
 ```
 
-### Build
+## Build
 
 ```bash
 mkdir build
@@ -53,11 +55,11 @@ The library is now located at `build/libmodio.so`.
 
 # OSX
 
-### Setup
+## Dependencies
 
 Install the build essentials shipped with XCode.
 
-### Build
+## Build
 
 ```bash
 mkdir build
