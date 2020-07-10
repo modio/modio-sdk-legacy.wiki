@@ -1,6 +1,6 @@
 This page shows how to compile the mod.io SDK library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started]] guide instead.
 
-mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [miniz](https://github.com/richgel999/miniz) and [JSON for Modern C++](https://github.com/nlohmann/json). VisualC++, GCC and Clang are supported.
+mod.io SDK is built on the top of [libCurl](https://curl.haxx.se/libcurl/), [miniz](https://github.com/richgel999/miniz) and [JSON for Modern C++](https://github.com/nlohmann/json). VisualC++, GCC and Clang are supported.
 
 # Windows
 
