@@ -8,6 +8,8 @@ mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [min
 
 Install Visual Studio 2017 and the [Visual C++ Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=48145).
 
+## Build
+
 Run the following in your command prompt:
 
 ```bash
