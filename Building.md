@@ -1,7 +1,5 @@
 This page shows how to compile the mod.io SDK library. If you are a Game Developer seeking to add mod.io functionality to your project please refer to the [[Getting Started]] guide instead.
 
-VisualC++, GCC and Clang are supported.
-
 # Windows
 
 ## Dependencies
