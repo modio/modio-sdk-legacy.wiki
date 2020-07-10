@@ -4,8 +4,6 @@ mod.io SDK is built on the top of [LibCurl](https://curl.haxx.se/libcurl/), [min
 
 # Windows
 
-## Build
-
 In order to compile using the [Visual C++ Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=48145).
 
 Run the following in your command prompt:
@@ -20,7 +18,7 @@ Now open `modio.sln` in Visual Studio, select `Release` mode and click the Build
 
 The library is now located at `build/modio.lib` and binary at `build/modio.dll`
 
-### Alternative builds
+## Alternative builds
 
 Our preferred way of building mod.io is with `Visual Studio 15 2017 Win64` selection for CMake because it's compatible with UE4.24 and downwards. However, it's also possible to build it the following ways:
 
