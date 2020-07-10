@@ -74,12 +74,10 @@ The library is now located at `build/libmodio.dylib`.
 
 # Static linking
 
-This article refers to building mod.io as a static library. If instead you want to link a precompiled static library please refer to the [Getting Started Guide](https://github.com/modio/SDK/wiki/Getting-Started#static-linking).
-
-The CMake will build the SDK dynamically by default. To build it statically you have to set the `BUILD_SHARED_LIBS` cache variable to `OFF`.
+CMake will build the SDK dynamically by default. To build it statically you have to add the `BUILD_SHARED_LIBS` variable flag set to `OFF`.
 
 ```bash
-    cmake -D BUILD_SHARED_LIBS=OFF ..
+cmake -D BUILD_SHARED_LIBS=OFF ..
 ```
 
-This will generate the `modio.lib` or `libmodio.a` static library depending on your target.
+Continue the rest of the building process normally and the `modio.lib` or `libmodio.a` static library will be generated instead of the dynamic library.
