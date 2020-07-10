@@ -24,9 +24,9 @@ The library is now located at `build/modio.lib` and binary at `build/modio.dll`
 
 Our preferred way of building mod.io is with `Visual Studio 15 2017 Win64` selection for CMake because it's compatible with UE4.24 and downwards. However, it's also possible to build it the following ways:
 
-Visual Studio 15 32bits: `Visual Studio 15 2017`
-Visual Studio 16 64bits: `Visual Studio 16 2019 Win64`
-Visual Studio 16 32bits: `Visual Studio 16 2019`
+* Visual Studio 15 32bits: `Visual Studio 15 2017`
+* Visual Studio 16 64bits: `Visual Studio 16 2019 Win64`
+* Visual Studio 16 32bits: `Visual Studio 16 2019`
 
 This will generate the import library `modio.lib` and the dynamic library `modio.dll`.
 
