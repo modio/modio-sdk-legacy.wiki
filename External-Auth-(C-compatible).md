@@ -1,7 +1,7 @@
 # modioGalaxyAuth
 
 ```c++
-void modioGalaxyAuth(void* object, char* appdata, void (*callback)(void* object, ModioResponse response))
+void modioGalaxyAuth(void* object, char* appdata, bool terms_agreed, void (*callback)(void* object, ModioResponse response))
 ```
 
 API endpoint used: [Authenticate via GOG Galaxy](https://docs.mod.io/#authenticate-via-gog-galaxy)
@@ -16,6 +16,7 @@ Request an access token on behalf of a GOG Galaxy user. To use this functionalit
 | ---- | ---- | ----------- |
 | object   | `void*` | Context parameter. |
 | appdata  | `char*` | The GOG Galaxy users Encrypted App Ticket provided by the GOG Galaxy SDK. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
 
 ## Callback parameters
@@ -37,13 +38,13 @@ void onGalaxyAuth(void *object, ModioResponse response)
 
 [...]
 
-modioGalaxyAuth(NULL, "GALAXY APPDATA HERE", &onGalaxyAuth);
+modioGalaxyAuth(NULL, "GALAXY APPDATA HERE", terms_agreed, &onGalaxyAuth);
 ```
 
 # modioOculusAuth
 
 ```c++
-void modioOculusAuth(void* object, char const* nonce, char const* oculus_user_id, char const* access_token, char const* email, u32 date_expires, void (*callback)(void* object, ModioResponse response));
+void modioOculusAuth(void* object, char const* nonce, char const* oculus_user_id, char const* access_token, char const* email, u32 date_expires, bool terms_agreed, void (*callback)(void* object, ModioResponse response));
 ```
 
 API endpoint used: [Authenticate via Oculus](https://docs.mod.io/#authenticate-via-oculus)
@@ -62,6 +63,7 @@ Request an access token on behalf of an Oculus user. To use this functionality y
 | access_token   | `char const*` | The user's access token, providing by calling ovr_User_GetAccessToken() from the Oculus SDK. mod.io uses this access token on the first login only to obtain the user's username and is not saved on our servers. |
 | email          | `char const*` | The users email address. This is recommended but optional. |
 | date_expires   | `u32` | Unix timestamp of date in which the returned token will expire. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
 
 ## Callback parameters
@@ -83,13 +85,13 @@ void onOculusAuth(void *object, ModioResponse response)
 
 [...]
 
-modioOculusAuth(&wait, nonce, oculus_user_id, access_token, email, date_expires, &onOculusAuth);
+modioOculusAuth(&wait, nonce, oculus_user_id, access_token, email, date_expires, terms_agreed, &onOculusAuth);
 ```
 
 # modioSteamAuth
 
 ```c++
-void modioSteamAuth(void* object, unsigned char* rgubTicket, u32 cubTicket, void (*callback)(void* object, ModioResponse response))
+void modioSteamAuth(void* object, unsigned char* rgubTicket, u32 cubTicket, bool terms_agreed, void (*callback)(void* object, ModioResponse response))
 ```
 
 API endpoint used: [Authenticate via Steam](https://docs.mod.io/#authenticate-via-steam)
@@ -105,6 +107,7 @@ Request an access token on behalf of a Steam user. To use this functionality you
 | object   | `void*` | Context parameter. |
 | rgubTicket  | `const unsigned char*` | The Steam Encrypted App Ticket provided by the Steamworks SDK. |
 | cubTicket  | `u32` | The Steam Encrypted App Ticket size provided by the Steamworks SDK. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
 
 ## Callback parameters
@@ -126,13 +129,13 @@ void onSteamAuth(void *object, ModioResponse response)
 
 [...]
 
-modioSteamAuth(NULL, rgubTicket, cubTicket, &onSteamAuth);
+modioSteamAuth(NULL, rgubTicket, cubTicket, terms_agreed, &onSteamAuth);
 ```
 
 # modioSteamAuthEncoded
 
 ```c++
-void modioSteamAuthEncoded(void* object, char const* base64_ticket, void (*callback)(void* object, ModioResponse response))
+void modioSteamAuthEncoded(void* object, char const* base64_ticket, bool terms_agreed, void (*callback)(void* object, ModioResponse response))
 
 ```
 
@@ -148,6 +151,7 @@ Request an access token on behalf of a Steam user. To use this functionality you
 | ---- | ---- | ----------- |
 | object        | `void*` | Context parameter. |
 | base64_ticket | `char const*` | The Steam Encrypted App Ticket provided by the Steamworks SDK and encrypted on base 64 format. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback      | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
 
 ## Callback parameters
@@ -169,7 +173,7 @@ void onSteamAuth(void *object, ModioResponse response)
 
 [...]
 
-modioSteamAuthEncoded(NULL, base64_ticket, &onSteamAuth);
+modioSteamAuthEncoded(NULL, base64_ticket, terms_agreed, &onSteamAuth);
 ```
 
 # modioLinkExternalAccount
@@ -192,6 +196,7 @@ Connect an external account (i.e. Steam and GOG documented above) with the authe
 | service    | `u32` | The [[ExternalService]] constant where the user's account originates. |
 | service_id | `char*` | The external service user id. |
 | email      | `char*` | The e-mail address to link to the authenticated user's account. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback   | `void (*callback)(void* object, ModioResponse response)` | Function called once the process finished. |
 
 ## Callback parameters
