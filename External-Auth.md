@@ -5,7 +5,7 @@
 # galaxyAuth
 
 ```c++
-void Instance::galaxyAuth(const std::string &appdata, const std::function<void(const modio::Response &)> &callback)
+void Instance::galaxyAuth(const std::string &appdata, bool terms_agreed, const std::function<void(const modio::Response &)> &callback)
 ```
 
 API endpoint used: [Authenticate via GOG Galaxy](https://docs.mod.io/#authenticate-via-gog-galaxy)
@@ -17,6 +17,7 @@ Request an access token on behalf of a GOG Galaxy user. To use this functionalit
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | appdata  | `const std::string&` | The GOG Galaxy users Encrypted App Ticket provided by the GOG Galaxy SDK. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
 
 ## Callback parameters
@@ -28,7 +29,7 @@ Request an access token on behalf of a GOG Galaxy user. To use this functionalit
 ## Example
 
 ```c++
-modio_instance.galaxyAuth(appdata, [&](const modio::Response &response)
+modio_instance.galaxyAuth(appdata, terms_agreed, [&](const modio::Response &response)
 {
   if (response.code == 200)
   {
@@ -40,7 +41,7 @@ modio_instance.galaxyAuth(appdata, [&](const modio::Response &response)
 # oculusAuth
 
 ```c++
-void Instance::oculusAuth(const std::string &nonce, const std::string &oculus_user_id, const std::string &access_token, const std::string &email, u32 date_expires, const std::function<void(const modio::Response &)> &callback);
+void Instance::oculusAuth(const std::string &nonce, const std::string &oculus_user_id, const std::string &access_token, const std::string &email, u32 date_expires, bool terms_agreed, const std::function<void(const modio::Response &)> &callback);
 ```
 
 API endpoint used: [Authenticate via GOG Galaxy](https://docs.mod.io/#authenticate-via-oculus)
@@ -56,6 +57,7 @@ Request an access token on behalf of an Oculus user. To use this functionality y
 | access_token   | `const std::string&` | The user's access token, providing by calling ovr_User_GetAccessToken() from the Oculus SDK. mod.io uses this access token on the first login only to obtain the user's username and is not saved on our servers. |
 | email          | `const std::string&` | The users email address. This is recommended but optional. |
 | date_expires   | `u32` | Unix timestamp of date in which the returned token will expire. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback       | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
 
 ## Callback parameters
@@ -67,7 +69,7 @@ Request an access token on behalf of an Oculus user. To use this functionality y
 ## Example
 
 ```c++
-modio_instance.oculusAuth(nonce, oculus_user_id, access_token, email, date_expires, [&](const modio::Response &response) {
+modio_instance.oculusAuth(nonce, oculus_user_id, access_token, email, date_expires, terms_agreed, [&](const modio::Response &response) {
   if (response.code == 200)
   {
     //Successful Oculus authentication
@@ -78,7 +80,7 @@ modio_instance.oculusAuth(nonce, oculus_user_id, access_token, email, date_expir
 # steamAuth
 
 ```c++
-void Instance::steamAuth(const unsigned char* rgubTicket, u32 cubTicket, const std::function<void(const modio::Response &)> &callback)
+void Instance::steamAuth(const unsigned char* rgubTicket, u32 cubTicket, terms_agreed, const std::function<void(const modio::Response &)> &callback)
 ```
 
 API endpoint used: [Authenticate via Steam](https://docs.mod.io/#authenticate-via-steam)
@@ -91,6 +93,7 @@ Request an access token on behalf of a Steam user. To use this functionality you
 | ---- | ---- | ----------- |
 | rgubTicket | `const unsigned char*` | The Steam Encrypted App Ticket provided by the Steamworks SDK. |
 | cubTicket  | `u32` | The Steam Encrypted App Ticket size provided by the Steamworks SDK. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback   | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
 
 ## Callback parameters
@@ -102,7 +105,7 @@ Request an access token on behalf of a Steam user. To use this functionality you
 ## Example
 
 ```c++
-modio_instance.steamAuth(rgubTicket, cubTicket, [&](const modio::Response &response)
+modio_instance.steamAuth(rgubTicket, cubTicket, terms_agreed, [&](const modio::Response &response)
 {
   if (response.code == 200)
   {
@@ -114,7 +117,7 @@ modio_instance.steamAuth(rgubTicket, cubTicket, [&](const modio::Response &respo
 # steamAuthEncoded
 
 ```c++
-void Instance::steamAuth(const std::string &base64_token, const std::function<void(const modio::Response &)> &callback)
+void Instance::steamAuth(const std::string &base64_token, bool terms_agreed, const std::function<void(const modio::Response &)> &callback)
 ```
 
 API endpoint used: [Authenticate via Steam](https://docs.mod.io/#authenticate-via-steam)
@@ -126,6 +129,7 @@ Request an access token on behalf of a Steam user. To use this functionality you
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | base64_token | `const unsigned char*` | The Steam Encrypted App Ticket provided by the Steamworks SDK and encrypted on base 64 format. |
+| terms_agreed | `bool` | This MUST be set to false unless you have collected the users agreement prior to calling this endpoint in which case it can be set to true and will be recorded. |
 | callback   | `const std::function<void(const modio::Response&)>&` | Function called once the process finished. |
 
 ## Callback parameters
@@ -137,7 +141,7 @@ Request an access token on behalf of a Steam user. To use this functionality you
 ## Example
 
 ```c++
-modio_instance.steamAuth(base64_token, [&](const modio::Response &response)
+modio_instance.steamAuth(base64_token, terms_agreed, [&](const modio::Response &response)
 {
   if (response.code == 200)
   {
